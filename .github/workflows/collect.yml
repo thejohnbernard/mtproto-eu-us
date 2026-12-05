@@ -1,0 +1,45 @@
+name: mtproto-eu-us
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "تست بدون پست در کانال"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mtproto-eu-us
+  cancel-in-progress: false
+
+jobs:
+  collect-test-post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Collect, test and post proxies
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          CHANNEL: "@danhiil"
+          DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+        run: python collect_and_post.py
+      - name: Commit latest output
+        if: ${{ !inputs.dry_run }}
+        run: |
+          mkdir -p output
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add output/
+          git diff --cached --quiet || git commit -m "Update latest proxies"
+          git push
