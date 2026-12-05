@@ -317,51 +317,74 @@ async def _handshake_dd(proxy: Proxy) -> float:
 
 
 def _client_hello(domain: str, secret_key: bytes) -> tuple[bytes, bytes]:
-    """ClientHello فیک‌TLS با HMAC سکرت در فیلد random."""
+    """ClientHello فیک‌TLS شبیه tdlib با HMAC سکرت در فیلد random."""
     session_id = os.urandom(32)
     key_share = os.urandom(32)
     sni = domain.encode()
-    extensions = b""
-    # server_name
-    sni_body = struct.pack(">H", len(sni) + 3) + b"\x00" + struct.pack(">H", len(sni)) + sni
-    extensions += struct.pack(">HH", 0x0000, len(sni_body)) + sni_body
-    # supported_groups: x25519, secp256r1
-    extensions += struct.pack(">HHH", 0x000A, 6, 4) + struct.pack(">HH", 0x001D, 0x0017)
-    # ec_point_formats
-    extensions += struct.pack(">HH", 0x000B, 2) + b"\x01\x00"
-    # signature_algorithms
-    sig = struct.pack(">HHHHHH", 0x0403, 0x0804, 0x0401, 0x0503, 0x0805, 0x0501)
-    extensions += struct.pack(">HHH", 0x000D, len(sig) + 2, len(sig)) + sig
-    # ALPN: h2, http/1.1
-    alpn = b"\x02h2\x08http/1.1"
-    extensions += struct.pack(">HHH", 0x0010, len(alpn) + 2, len(alpn)) + alpn
-    # supported_versions: TLS 1.3, 1.2
-    extensions += struct.pack(">HH", 0x002B, 5) + b"\x04\x03\x04\x03\x03"
-    # key_share: x25519
-    share = struct.pack(">HH", 0x001D, 32) + key_share
-    extensions += struct.pack(">HHH", 0x0033, len(share) + 2, len(share)) + share
+    grease = random.choice([0x0A0A, 0x1A1A, 0x2A2A, 0x3A3A, 0x4A4A, 0x5A5A,
+                            0x6A6A, 0x7A7A, 0x8A8A, 0x9A9A, 0xAAAA, 0xBABA,
+                            0xCACA, 0xDADA, 0xEAEA, 0xFAFA])
 
-    ciphers = struct.pack(">HHHHHH", 0x1301, 0x1302, 0x1303, 0xC02B, 0xC02F, 0xCCA9)
-    body = (
-        b"\x03\x03"
-        + b"\x00" * 32  # random؛ بعد با HMAC پر می‌شود
-        + bytes([len(session_id)])
-        + session_id
-        + struct.pack(">H", len(ciphers))
-        + ciphers
-        + b"\x01\x00"
-        + struct.pack(">H", len(extensions))
-        + extensions
+    def ext(kind: int, body: bytes) -> bytes:
+        return struct.pack(">HH", kind, len(body)) + body
+
+    extensions = b""
+    sni_body = struct.pack(">H", len(sni) + 3) + b"\x00" + struct.pack(">H", len(sni)) + sni
+    extensions += ext(0x0000, sni_body)
+    extensions += ext(0x0017, b"")  # extended_master_secret
+    extensions += ext(0xFF01, b"\x00")  # renegotiation_info
+    groups = struct.pack(">HHHH", grease, 0x001D, 0x0017, 0x0018)
+    extensions += ext(0x000A, struct.pack(">H", len(groups)) + groups)
+    extensions += ext(0x000B, b"\x03\x00\x01\x02")  # ec_point_formats
+    extensions += ext(0x0023, b"")  # session_ticket
+    alpn = b"\x02h2\x08http/1.1"
+    extensions += ext(0x0010, struct.pack(">H", len(alpn)) + alpn)
+    extensions += ext(0x0005, b"\x01\x00\x00\x00\x00")  # status_request
+    sig = struct.pack(">HHHHHHHH", 0x0403, 0x0804, 0x0401, 0x0503,
+                      0x0805, 0x0501, 0x0806, 0x0601)
+    extensions += ext(0x000D, struct.pack(">H", len(sig)) + sig)
+    extensions += ext(0x0012, b"")  # signed_certificate_timestamp
+    share = struct.pack(">HH", grease, 1) + b"\x00"
+    share += struct.pack(">HH", 0x001D, 32) + key_share
+    extensions += ext(0x0033, struct.pack(">H", len(share)) + share)
+    extensions += ext(0x002D, b"\x01\x01")  # psk_key_exchange_modes
+    versions = struct.pack(">HHH", grease, 0x0304, 0x0303)
+    extensions += ext(0x002B, bytes([len(versions)]) + versions)
+    extensions += ext(0x001B, b"\x02\x00\x02")  # compress_certificate
+
+    ciphers = struct.pack(
+        ">HHHHHHHHHHHHH", grease, 0x1301, 0x1302, 0x1303, 0xC02B, 0xC02F,
+        0xCCA9, 0xCCA8, 0xC013, 0xC014, 0x009C, 0x009D, 0x002F,
     )
-    handshake = b"\x01" + len(body).to_bytes(3, "big") + body
-    record = b"\x16\x03\x01" + struct.pack(">H", len(handshake)) + handshake
+
+    def build(ext_bytes: bytes) -> bytes:
+        body = (
+            b"\x03\x03"
+            + b"\x00" * 32  # random؛ بعد با HMAC پر می‌شود
+            + bytes([len(session_id)])
+            + session_id
+            + struct.pack(">H", len(ciphers))
+            + ciphers
+            + b"\x01\x00"
+            + struct.pack(">H", len(ext_bytes))
+            + ext_bytes
+        )
+        handshake = b"\x01" + len(body).to_bytes(3, "big") + body
+        return b"\x16\x03\x01" + struct.pack(">H", len(handshake)) + handshake
+
+    record = build(extensions)
+    # پدینگ تا طول رکورد مثل tdlib شود
+    target = 517
+    if len(record) < target:
+        pad_len = target - len(record) - 4
+        if pad_len >= 0:
+            record = build(extensions + ext(0x0015, b"\x00" * pad_len))
 
     digest = hmac.new(secret_key, record, hashlib.sha256).digest()
     timestamp = struct.pack("<i", int(time.time()))
     client_random = digest[:28] + bytes(
         a ^ b for a, b in zip(digest[28:32], timestamp)
     )
-    # random در آفست ثابت رکورد: هدر رکورد(5) + هدر هندشیک(4) + نسخه(2)
     record = record[:11] + client_random + record[43:]
     return record, client_random
 
