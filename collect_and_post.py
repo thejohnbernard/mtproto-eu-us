@@ -408,22 +408,23 @@ async def _handshake_ee(proxy: Proxy) -> float:
         await writer.drain()
 
         # ServerHello و بررسی HMAC سرور؛ اثبات داشتن سکرت
+        # HMAC سرور روی client_random و هر سه رکورد پاسخ با random صفر است
         kind, server_hello = await _read_tls_record(reader)
         if kind != 0x16 or len(server_hello) < 43:
             raise ConnectionError("no server hello")
+        flight = b""
+        for _ in range(10):
+            kind, record = await _read_tls_record(reader)
+            flight += record
+            if kind == 0x17:
+                break
         server_random = server_hello[11:43]
         zeroed = server_hello[:11] + b"\x00" * 32 + server_hello[43:]
         expected = hmac.new(
-            proxy.secret_key, client_random + zeroed, hashlib.sha256
+            proxy.secret_key, client_random + zeroed + flight, hashlib.sha256
         ).digest()
         if not hmac.compare_digest(server_random, expected):
             raise ConnectionError("server hmac mismatch")
-
-        # رکوردهای پرواز سرور (CCS و ApplicationData) خوانده و دور ریخته می‌شوند
-        for _ in range(10):
-            kind, record = await _read_tls_record(reader)
-            if kind == 0x17:
-                break
         # CCS + ApplicationData حاوی obfuscated2 و req_pq
         nonce = os.urandom(16)
         wire_init, enc, dec = _obfuscated_init(proxy.secret_key, b"\xdd\xdd\xdd\xdd")
