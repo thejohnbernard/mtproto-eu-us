@@ -436,6 +436,7 @@ async def _handshake_ee(proxy: Proxy) -> float:
 
 async def test_proxies(proxies: list[Proxy]) -> list[Proxy]:
     semaphore = asyncio.Semaphore(CONCURRENCY)
+    failures: dict[str, int] = {}
 
     async def test(proxy: Proxy) -> Proxy | None:
         async with semaphore:
@@ -444,13 +445,17 @@ async def test_proxies(proxies: list[Proxy]) -> list[Proxy]:
                     proxy.ping_ms = await _handshake_ee(proxy)
                 else:
                     proxy.ping_ms = await _handshake_dd(proxy)
-            except Exception:
+            except Exception as exc:
+                reason = f"{proxy.kind}:{type(exc).__name__}:{exc}"
+                failures[reason] = failures.get(reason, 0) + 1
                 return None
             if proxy.ping_ms > MAX_PING_MS:
                 return None
             return proxy
 
     results = await asyncio.gather(*(test(p) for p in proxies))
+    for reason, count in sorted(failures.items(), key=lambda item: -item[1])[:10]:
+        print(f"fail {reason} x{count}")
     passed = [p for p in results if p is not None]
     passed.sort(key=lambda p: (p.tier, p.ping_ms or 9e9))
     return passed
@@ -576,6 +581,8 @@ async def main() -> None:
         print(f"europe/americas: {len(located)}")
         passed = await test_proxies(located)
         print(f"handshake passed: {len(passed)}")
+        for kind in ("ee", "dd"):
+            print(f"passed {kind}: {sum(1 for p in passed if p.kind == kind)}")
         for proxy in passed[:15]:
             print(
                 f"  {proxy.country_code} {proxy.ip}:{proxy.port} "
