@@ -1,66 +1,46 @@
 {
-  "generated_at": "2026-12-05T10:41:33.041720+00:00",
-  "passed": 183,
+  "generated_at": "2026-12-05T11:38:11.700933+00:00",
+  "passed": 205,
   "selected": [
     {
-      "server": "reboot.tikla.info",
+      "server": "54.93.154.243",
       "port": 443,
-      "ip": "213.202.255.41",
+      "ip": "54.93.154.243",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 412,
+      "ping_ms": 418,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=reboot.tikla.info&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d"
+      "link": "https://t.me/proxy?server=54.93.154.243&port=443&secret=eea960c627c9977dcc34bf38a92785a1d97777772e6177732e636f6d"
     },
     {
-      "server": "ams2.tlgfast.com",
+      "server": "yastatic.co.uk",
       "port": 443,
-      "ip": "51.158.213.119",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 416,
+      "ip": "93.189.90.147",
+      "country": "Spain",
+      "country_code": "ES",
+      "ping_ms": 450,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=ams2.tlgfast.com&port=443&secret=ee2a4905e52c0b5fa1b009ec835de0e9b6616d73322e746c67666173742e636f6d"
+      "link": "https://t.me/proxy?server=yastatic.co.uk&port=443&secret=ee4d529b445ca1cfa716b340ef99877570727a796d68702e79617374617469632e6e6574"
     },
     {
-      "server": "217.138.215.102",
+      "server": "quackton.life",
       "port": 443,
-      "ip": "217.138.215.102",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 417,
+      "ip": "94.177.122.180",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 455,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=217.138.215.102&port=443&secret=ee8357954a3df5c26e32a7b8a7978c3f107777772e636974696c696e6b2e7275"
+      "link": "https://t.me/proxy?server=quackton.life&port=443&secret=ee65fc7553a1f5ca8b50b71c015b38722479616e6465782e7275"
     },
     {
-      "server": "190.2.144.63",
+      "server": "suodbo.co.uk",
       "port": 443,
-      "ip": "190.2.144.63",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 417,
+      "ip": "65.109.191.23",
+      "country": "Finland",
+      "country_code": "FI",
+      "ping_ms": 506,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=190.2.144.63&port=443&secret=eea3c15217ac9f487f3a9c2a1cab661ebb7777772e676f6f676c652e636f6d"
-    },
-    {
-      "server": "45.67.217.181",
-      "port": 443,
-      "ip": "45.67.217.181",
-      "country": "France",
-      "country_code": "FR",
-      "ping_ms": 436,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=45.67.217.181&port=443&secret=ee3b9d9072bf6fde24084b8f73fc2a13c97777772e636c6f7564666c6172652e636f6d"
-    },
-    {
-      "server": "77.68.127.249",
-      "port": 443,
-      "ip": "77.68.127.249",
-      "country": "United Kingdom",
-      "country_code": "GB",
-      "ping_ms": 453,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=77.68.127.249&port=443&secret=eedc71b3ae61f57a23d2e9d5de575d388f7474742e676f6f646d632e6f7267"
+      "link": "https://t.me/proxy?server=suodbo.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
     },
     {
       "server": "po.lock1.app",
@@ -68,19 +48,49 @@
       "ip": "194.195.95.123",
       "country": "Latvia",
       "country_code": "LV",
-      "ping_ms": 530,
+      "ping_ms": 527,
       "kind": "ee",
       "link": "https://t.me/proxy?server=po.lock1.app&port=443&secret=ee1c770940ea7b3d67be7ecd6e24b8ca54706574726f766963682e7275"
     },
     {
-      "server": "135.126.43.249",
+      "server": "parts.kemerovo.online",
       "port": 443,
-      "ip": "135.126.43.249",
-      "country": "Poland",
-      "country_code": "PL",
+      "ip": "185.188.146.177",
+      "country": "Luxembourg",
+      "country_code": "LU",
+      "ping_ms": 535,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=parts.kemerovo.online&port=443&secret=ee1111222233334444555566667777888874342e6d79726b612e6469676974616c"
+    },
+    {
+      "server": "newshound.preoccupation.zymase.teleseryeme.com",
+      "port": 443,
+      "ip": "188.40.167.64",
+      "country": "Germany",
+      "country_code": "DE",
       "ping_ms": 553,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=135.126.43.249&port=443&secret=eeb9164a6d41fac22b4c88cc4c47e93000616e74656e6e612d6d7a742e6c697665"
+      "link": "https://t.me/proxy?server=newshound.preoccupation.zymase.teleseryeme.com&port=443&secret=eed206530067b67e52d66c1b7ee9b481ef647a656e2e7275"
+    },
+    {
+      "server": "lynette.myrka.digital",
+      "port": 443,
+      "ip": "85.234.66.220",
+      "country": "Portugal",
+      "country_code": "PT",
+      "ping_ms": 594,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=lynette.myrka.digital&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c"
+    },
+    {
+      "server": "cdnsurf.org",
+      "port": 443,
+      "ip": "139.100.194.216",
+      "country": "Russia",
+      "country_code": "RU",
+      "ping_ms": 904,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=cdnsurf.org&port=443&secret=ee1fb41676342ac3d3d3435e63f9d09b35686f66662e7275"
     },
     {
       "server": "shared2.ddproxy.xyz",
@@ -88,19 +98,9 @@
       "ip": "141.133.195.42",
       "country": "Russia",
       "country_code": "RU",
-      "ping_ms": 949,
+      "ping_ms": 969,
       "kind": "ee",
       "link": "https://t.me/proxy?server=shared2.ddproxy.xyz&port=443&secret=eedddddddddddddddddddddddddddddddd6d2e6265626f6f2e7275"
-    },
-    {
-      "server": "manginess.northwestern.pimple.teleseryestv.com",
-      "port": 443,
-      "ip": "188.40.167.64",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 1258,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=manginess.northwestern.pimple.teleseryestv.com&port=443&secret=eec6d0feff492259e8e6b8e2bd223b63b0647a656e2e7275"
     }
   ]
 }
