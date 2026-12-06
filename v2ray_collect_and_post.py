@@ -573,7 +573,8 @@ def build_message(selected, total_passed):
     for i, n in enumerate(selected, 1):
         lines.append(f"{i}. {flag(n['cc'])} {COUNTRY_FA.get(n['cc'], n['cc'])}"
                      f" | {n['scheme'].upper()} | پینگ {n['ping_ms']:.0f}ms")
-        lines.append(f"<code>{html.escape(n['link'])}</code>")
+    lines += ["", "👇 روی کادر زیر بزن تا هر ده کانفیگ با هم کپی شوند:",
+              "<code>" + "\n".join(html.escape(n['link']) for n in selected) + "</code>"]
     lines += ["", "نهایت امنیت: TLS امن، تست واقعی، کشور واقعی آی‌پی و پینگ تست‌شده.",
               "کانفیگ عمومی است؛ برای کار حساس از آن استفاده نکنید.", "",
               "#کانفیگ #وی‌پی‌ان #پروکسی #امنیت #اروپا #آمریکا #کانادا", "@danhiil"]
