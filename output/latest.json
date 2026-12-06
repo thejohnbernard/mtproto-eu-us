@@ -1,76 +1,26 @@
 {
-  "generated_at": "2026-12-06T17:49:31.571828+00:00",
-  "passed": 251,
+  "generated_at": "2026-12-06T17:54:23.040727+00:00",
+  "passed": 240,
   "selected": [
     {
-      "server": "217.138.215.102",
+      "server": "static.b-telega.shop",
       "port": 443,
-      "ip": "217.138.215.102",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 469,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=217.138.215.102&port=443&secret=ee8357954a3df5c26e32a7b8a7978c3f107777772e636974696c696e6b2e7275"
-    },
-    {
-      "server": "85.17.89.193",
-      "port": 443,
-      "ip": "85.17.89.193",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 481,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=85.17.89.193&port=443&secret=ee76f6583e6b509d946c56287a9ca59dc362726f7773696e672e79616e6465782e636f6d"
-    },
-    {
-      "server": "109.206.182.45",
-      "port": 443,
-      "ip": "109.206.182.45",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 497,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=109.206.182.45&port=443&secret=ee2c900b86eb17e4d96361ded4fb40bf5a73657276696365706970652e7275"
-    },
-    {
-      "server": "yastatic.co.uk",
-      "port": 443,
-      "ip": "185.253.152.82",
-      "country": "Spain",
-      "country_code": "ES",
-      "ping_ms": 519,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=yastatic.co.uk&port=443&secret=ee4d529b445ca1cfa716b340ef99877570727a796d68702e79617374617469632e6e6574"
-    },
-    {
-      "server": "167.233.158.211",
-      "port": 443,
-      "ip": "167.233.158.211",
+      "ip": "85.234.69.78",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 538,
+      "ping_ms": 306,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=167.233.158.211&port=443&secret=ee75697eb1d5af1c6eeef31a41ccf7d77369722e70726f61736973742e636c"
+      "link": "https://t.me/proxy?server=static.b-telega.shop&port=443&secret=eec9f4da3fdfbfccdb13cd63d487b4804273746f72652e737465616d706f77657265642e636f6d"
     },
     {
-      "server": "t1.lava-pro.ru",
+      "server": "77.68.127.249",
       "port": 443,
-      "ip": "217.60.30.225",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 544,
+      "ip": "77.68.127.249",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "ping_ms": 318,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=t1.lava-pro.ru&port=443&secret=eeee8a146043897a2cc8789f98227f3ae774312e6c6176612d70726f2e7275"
-    },
-    {
-      "server": "212.147.241.136",
-      "port": 443,
-      "ip": "212.147.241.136",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 554,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=212.147.241.136&port=443&secret=eeed0542373d8297f689458ff7dd1a4ba87777772e636c6f7564666c6172652e636f6d"
+      "link": "https://t.me/proxy?server=77.68.127.249&port=443&secret=eedc71b3ae61f57a23d2e9d5de575d388f7474742e676f6f646d632e6f7267"
     },
     {
       "server": "89.127.201.206",
@@ -78,29 +28,79 @@
       "ip": "89.127.201.206",
       "country": "Sweden",
       "country_code": "SE",
-      "ping_ms": 559,
+      "ping_ms": 365,
       "kind": "ee",
       "link": "https://t.me/proxy?server=89.127.201.206&port=443&secret=ee02ad2cb059cc54486e3499efc3170e2c7777772e617669746f2e7275"
     },
     {
-      "server": "45.67.217.181",
+      "server": "87.58.149.247",
       "port": 443,
-      "ip": "45.67.217.181",
-      "country": "France",
-      "country_code": "FR",
-      "ping_ms": 625,
+      "ip": "87.58.149.247",
+      "country": "Finland",
+      "country_code": "FI",
+      "ping_ms": 369,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=45.67.217.181&port=443&secret=ee3b9d9072bf6fde24084b8f73fc2a13c97777772e636c6f7564666c6172652e636f6d"
+      "link": "https://t.me/proxy?server=87.58.149.247&port=443&secret=eeaaa7b0dbdfce2f2a3e7bc5563c900e297777772e636c6f7564666c6172652e636f6d"
     },
     {
-      "server": "boxwood.calash.saveloy.wowteleserye.com",
+      "server": "suodbo.co.uk",
       "port": 443,
-      "ip": "188.40.167.64",
+      "ip": "65.109.219.107",
+      "country": "Finland",
+      "country_code": "FI",
+      "ping_ms": 391,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=suodbo.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
+    },
+    {
+      "server": "awd.subaru-volga.com",
+      "port": 443,
+      "ip": "85.234.66.107",
+      "country": "Portugal",
+      "country_code": "PT",
+      "ping_ms": 470,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=awd.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c"
+    },
+    {
+      "server": "redflag.cc.tspu.top",
+      "port": 443,
+      "ip": "80.47.31.34",
+      "country": "Poland",
+      "country_code": "PL",
+      "ping_ms": 471,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=redflag.cc.tspu.top&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363"
+    },
+    {
+      "server": "proxtstar.live",
+      "port": 443,
+      "ip": "84.201.159.64",
+      "country": "Russia",
+      "country_code": "RU",
+      "ping_ms": 479,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=proxtstar.live&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275"
+    },
+    {
+      "server": "core.proxynet.one",
+      "port": 443,
+      "ip": "193.23.212.46",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 658,
+      "ping_ms": 490,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=boxwood.calash.saveloy.wowteleserye.com&port=443&secret=ee60e9f1a0f3ead71d8a1acf875e9c32a3647a656e2e7275"
+      "link": "https://t.me/proxy?server=core.proxynet.one&port=443&secret=ee4979a9ce2ee71a636dcf3b305825745a636f72652e70726f78796e65742e6f6e65"
+    },
+    {
+      "server": "plus.telehelp.top",
+      "port": 443,
+      "ip": "193.23.212.46",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 511,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=plus.telehelp.top&port=443&secret=ee8ab0b621e12d316cde00c994b7802b05706c75732e74656c6568656c702e746f70"
     }
   ]
 }
