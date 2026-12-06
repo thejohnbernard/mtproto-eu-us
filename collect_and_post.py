@@ -620,11 +620,17 @@ async def main() -> None:
         slot = int(time.time()) // 300  # چرخش هر پنج دقیقه
         selected = select_ten(passed, slot)
         save_output(passed, selected)
-        message = build_message(selected, len(passed))
         if os.environ.get("DRY_RUN") == "1":
+            message = build_message(selected, len(passed))
             print("--- DRY RUN message ---")
             print(re.sub(r"<[^>]+>", "", message))
             return
+        # صبر تا دقیقه رند بعدی تا پست سر ساعت رند بیاید
+        wait = 300 - (int(time.time()) % 300)
+        if wait < 300:
+            print(f"waiting {wait}s for round minute")
+            await asyncio.sleep(wait)
+        message = build_message(selected, len(passed))
         await post_to_channel(client, message)
         print(f"posted {len(selected)} proxies to channel")
 
