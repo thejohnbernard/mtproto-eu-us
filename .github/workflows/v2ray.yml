@@ -1,0 +1,38 @@
+name: v2ray-eu-us-ca
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "تست بدون پست در کانال"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: v2ray-eu-us-ca
+  cancel-in-progress: false
+
+jobs:
+  collect-test-post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install sing-box
+        run: |
+          curl -sL -o /tmp/sb.tgz https://github.com/SagerNet/sing-box/releases/download/v1.11.0/sing-box-1.11.0-linux-amd64.tar.gz
+          tar xzf /tmp/sb.tgz -C /tmp
+          sudo install -m 755 /tmp/sing-box-1.11.0-linux-amd64/sing-box /usr/local/bin/sing-box
+          sing-box version
+      - name: Collect, test and post configs
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          CHANNEL: "@danhiil"
+          DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+        run: python v2ray_collect_and_post.py
