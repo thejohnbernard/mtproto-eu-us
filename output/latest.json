@@ -1,76 +1,76 @@
 {
-  "generated_at": "2026-12-06T13:44:23.220266+00:00",
-  "passed": 250,
+  "generated_at": "2026-12-06T13:49:29.230782+00:00",
+  "passed": 251,
   "selected": [
     {
-      "server": "2.27.12.116",
+      "server": "t1.lava-pro.ru",
       "port": 443,
-      "ip": "2.27.12.116",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 281,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=2.27.12.116&port=443&secret=ee19130c695cf699d93f5a31ecf380d4426d742e736b6f746f62617a2e7275"
-    },
-    {
-      "server": "static.b-telega.shop",
-      "port": 443,
-      "ip": "93.114.56.206",
+      "ip": "217.60.30.225",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 294,
+      "ping_ms": 314,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=static.b-telega.shop&port=443&secret=eec9f4da3fdfbfccdb13cd63d487b4804273746f72652e737465616d706f77657265642e636f6d"
+      "link": "https://t.me/proxy?server=t1.lava-pro.ru&port=443&secret=eeee8a146043897a2cc8789f98227f3ae774312e6c6176612d70726f2e7275"
     },
     {
-      "server": "shared2.ddproxy.xyz",
+      "server": "167.233.158.211",
       "port": 443,
-      "ip": "147.45.71.183",
-      "country": "Austria",
-      "country_code": "AT",
-      "ping_ms": 340,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=shared2.ddproxy.xyz&port=443&secret=eedddddddddddddddddddddddddddddddd6d2e6265626f6f2e7275"
-    },
-    {
-      "server": "45.67.217.181",
-      "port": 443,
-      "ip": "45.67.217.181",
-      "country": "France",
-      "country_code": "FR",
-      "ping_ms": 369,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=45.67.217.181&port=443&secret=ee3b9d9072bf6fde24084b8f73fc2a13c97777772e636c6f7564666c6172652e636f6d"
-    },
-    {
-      "server": "intercom.mope.stoppage.teleseryestv.com",
-      "port": 443,
-      "ip": "188.40.167.64",
+      "ip": "167.233.158.211",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 378,
+      "ping_ms": 331,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=intercom.mope.stoppage.teleseryestv.com&port=443&secret=eee9b3d6538064741ec64e9611e309065a647a656e2e7275"
+      "link": "https://t.me/proxy?server=167.233.158.211&port=443&secret=ee75697eb1d5af1c6eeef31a41ccf7d77369722e70726f61736973742e636c"
     },
     {
-      "server": "po.lock1.app",
+      "server": "46.62.132.241",
       "port": 443,
-      "ip": "13.140.193.143",
+      "ip": "46.62.132.241",
       "country": "Finland",
       "country_code": "FI",
-      "ping_ms": 380,
+      "ping_ms": 332,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=po.lock1.app&port=443&secret=ee1c770940ea7b3d67be7ecd6e24b8ca54706574726f766963682e7275"
+      "link": "https://t.me/proxy?server=46.62.132.241&port=443&secret=eeae762d0e4d199c7a7085525d37e230c97777772e636c6f7564666c6172652e636f6d"
     },
     {
-      "server": "heliophobic.radiotelephone.surreptitious.teleseryegroup.com",
+      "server": "212.147.241.136",
       "port": 443,
-      "ip": "188.40.167.64",
+      "ip": "212.147.241.136",
+      "country": "Finland",
+      "country_code": "FI",
+      "ping_ms": 341,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=212.147.241.136&port=443&secret=eeed0542373d8297f689458ff7dd1a4ba87777772e636c6f7564666c6172652e636f6d"
+    },
+    {
+      "server": "teledomen.lol",
+      "port": 443,
+      "ip": "92.38.137.38",
+      "country": "Russia",
+      "country_code": "RU",
+      "ping_ms": 456,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=teledomen.lol&port=443&secret=ee47865459ee8e60d17b7374b5c7b53d086d6170792e636f6d"
+    },
+    {
+      "server": "n391810.tidalcache.com",
+      "port": 443,
+      "ip": "82.22.132.164",
+      "country": "France",
+      "country_code": "FR",
+      "ping_ms": 465,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=n391810.tidalcache.com&port=443&secret=ee5c89ab20266ce759f96a0745b63d7cdf656467652e746964616c63616368652e636f6d"
+    },
+    {
+      "server": "vimika15.tidelark.cc",
+      "port": 443,
+      "ip": "193.23.212.139",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 388,
+      "ping_ms": 492,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=heliophobic.radiotelephone.surreptitious.teleseryegroup.com&port=443&secret=ee0f26619fbe2ac1789e3c9c8f30436c2f647a656e2e7275"
+      "link": "https://t.me/proxy?server=vimika15.tidelark.cc&port=443&secret=ee4abe44348ba405ac59448f7f9fe6353c706574726f766963682e7275"
     },
     {
       "server": "stargarden.ashwren.xyz",
@@ -78,29 +78,29 @@
       "ip": "191.44.90.238",
       "country": "Finland",
       "country_code": "FI",
-      "ping_ms": 456,
+      "ping_ms": 527,
       "kind": "ee",
       "link": "https://t.me/proxy?server=stargarden.ashwren.xyz&port=443&secret=ee2b12b38a52dd2f28634ffe2c615f7165617669746f2e7275"
     },
     {
-      "server": "malopo59.ashwren.xyz",
+      "server": "awd.subaru-volga.com",
       "port": 443,
-      "ip": "191.44.90.238",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 477,
+      "ip": "85.234.66.132",
+      "country": "Portugal",
+      "country_code": "PT",
+      "ping_ms": 570,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=malopo59.ashwren.xyz&port=443&secret=ee7f5e771494e85b136c03fd8ed176b77b62726f777365722e79616e6465782e7275"
+      "link": "https://t.me/proxy?server=awd.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c"
     },
     {
-      "server": "cdnsurf.org",
+      "server": "cdnbarrel.org",
       "port": 443,
-      "ip": "87.228.112.230",
+      "ip": "136.234.82.149",
       "country": "Russia",
       "country_code": "RU",
-      "ping_ms": 551,
+      "ping_ms": 588,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=cdnsurf.org&port=443&secret=ee1fb41676342ac3d3d3435e63f9d09b35686f66662e7275"
+      "link": "https://t.me/proxy?server=cdnbarrel.org&port=443&secret=ee7e417407b715ff26d9fafff34e31a33b686f66662e7275"
     }
   ]
 }
