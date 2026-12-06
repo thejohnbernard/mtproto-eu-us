@@ -1,16 +1,26 @@
 {
-  "generated_at": "2026-12-06T11:49:26.219667+00:00",
-  "passed": 219,
+  "generated_at": "2026-12-06T11:54:26.411856+00:00",
+  "passed": 209,
   "selected": [
     {
-      "server": "mtproto.online",
+      "server": "217.138.215.102",
       "port": 443,
-      "ip": "51.75.206.235",
-      "country": "France",
-      "country_code": "FR",
-      "ping_ms": 382,
+      "ip": "217.138.215.102",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 292,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=mtproto.online&port=443&secret=ee139e0ee36150c1ea3bf299796586b5457777772e7674622e7275"
+      "link": "https://t.me/proxy?server=217.138.215.102&port=443&secret=ee8357954a3df5c26e32a7b8a7978c3f107777772e636974696c696e6b2e7275"
+    },
+    {
+      "server": "167.233.158.211",
+      "port": 443,
+      "ip": "167.233.158.211",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 293,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=167.233.158.211&port=443&secret=ee75697eb1d5af1c6eeef31a41ccf7d77369722e70726f61736973742e636c"
     },
     {
       "server": "t1.lava-pro.ru",
@@ -18,29 +28,19 @@
       "ip": "217.60.30.225",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 405,
+      "ping_ms": 296,
       "kind": "ee",
       "link": "https://t.me/proxy?server=t1.lava-pro.ru&port=443&secret=eeee8a146043897a2cc8789f98227f3ae774312e6c6176612d70726f2e7275"
     },
     {
-      "server": "217.138.215.102",
+      "server": "77.68.127.249",
       "port": 443,
-      "ip": "217.138.215.102",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 416,
+      "ip": "77.68.127.249",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "ping_ms": 330,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=217.138.215.102&port=443&secret=ee8357954a3df5c26e32a7b8a7978c3f107777772e636974696c696e6b2e7275"
-    },
-    {
-      "server": "95.179.255.101",
-      "port": 443,
-      "ip": "95.179.255.101",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 422,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=95.179.255.101&port=443&secret=ee7a6047adf345e77b0fcb75c92485211a7777772e6d6f7a696c6c612e6f7267"
+      "link": "https://t.me/proxy?server=77.68.127.249&port=443&secret=eedc71b3ae61f57a23d2e9d5de575d388f7474742e676f6f646d632e6f7267"
     },
     {
       "server": "yostavpn.casacam.net",
@@ -48,7 +48,7 @@
       "ip": "82.148.251.242",
       "country": "Austria",
       "country_code": "AT",
-      "ping_ms": 459,
+      "ping_ms": 338,
       "kind": "ee",
       "link": "https://t.me/proxy?server=yostavpn.casacam.net&port=443&secret=eefd53c37c26a2c41b56660286b32ee590796f73746176706e2e6361736163616d2e6e6574"
     },
@@ -58,39 +58,39 @@
       "ip": "87.58.149.247",
       "country": "Finland",
       "country_code": "FI",
-      "ping_ms": 476,
+      "ping_ms": 364,
       "kind": "ee",
       "link": "https://t.me/proxy?server=87.58.149.247&port=443&secret=eeaaa7b0dbdfce2f2a3e7bc5563c900e297777772e636c6f7564666c6172652e636f6d"
     },
     {
-      "server": "46.62.132.241",
+      "server": "212.147.241.136",
       "port": 443,
-      "ip": "46.62.132.241",
+      "ip": "212.147.241.136",
       "country": "Finland",
       "country_code": "FI",
-      "ping_ms": 480,
+      "ping_ms": 370,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=46.62.132.241&port=443&secret=eeae762d0e4d199c7a7085525d37e230c97777772e636c6f7564666c6172652e636f6d"
+      "link": "https://t.me/proxy?server=212.147.241.136&port=443&secret=eeed0542373d8297f689458ff7dd1a4ba87777772e636c6f7564666c6172652e636f6d"
     },
     {
-      "server": "po.lock1.app",
+      "server": "194.67.65.203",
       "port": 443,
-      "ip": "13.140.193.143",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 512,
+      "ip": "194.67.65.203",
+      "country": "Russia",
+      "country_code": "RU",
+      "ping_ms": 516,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=po.lock1.app&port=443&secret=ee1c770940ea7b3d67be7ecd6e24b8ca54706574726f766963682e7275"
+      "link": "https://t.me/proxy?server=194.67.65.203&port=443&secret=ee0c928886ffbc1501abee382d6e9306fc74672e6465767374616b652e7370616365"
     },
     {
-      "server": "awd.subaru-volga.com",
+      "server": "max.kimt.click",
       "port": 443,
-      "ip": "85.234.66.187",
-      "country": "Portugal",
-      "country_code": "PT",
-      "ping_ms": 656,
+      "ip": "141.229.38.16",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 610,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=awd.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c"
+      "link": "https://t.me/proxy?server=max.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b"
     },
     {
       "server": "ratteen.spotting.whirly.gmateleserye.com",
@@ -98,7 +98,7 @@
       "ip": "188.40.167.64",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 1257,
+      "ping_ms": 1460,
       "kind": "ee",
       "link": "https://t.me/proxy?server=ratteen.spotting.whirly.gmateleserye.com&port=443&secret=eea60b7acf2dafd3003483abcb4aa347bd647a656e2e7275"
     }
