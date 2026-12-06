@@ -1,26 +1,56 @@
 {
-  "generated_at": "2026-12-06T23:24:27.620190+00:00",
-  "passed": 275,
+  "generated_at": "2026-12-06T23:29:26.097415+00:00",
+  "passed": 279,
   "selected": [
     {
-      "server": "77.68.127.249",
+      "server": "envoy1-tel.tunnelwizard.net",
       "port": 443,
-      "ip": "77.68.127.249",
-      "country": "United Kingdom",
-      "country_code": "GB",
-      "ping_ms": 279,
+      "ip": "23.165.104.135",
+      "country": "United States",
+      "country_code": "US",
+      "ping_ms": 434,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=77.68.127.249&port=443&secret=eedc71b3ae61f57a23d2e9d5de575d388f7474742e676f6f646d632e6f7267"
+      "link": "https://t.me/proxy?server=envoy1-tel.tunnelwizard.net&port=443&secret=ee5a59edb6abaa45497b2396a03195c111646172746e6f64652e636f6d"
     },
     {
-      "server": "109.206.182.45",
+      "server": "85.17.89.193",
       "port": 443,
-      "ip": "109.206.182.45",
+      "ip": "85.17.89.193",
       "country": "The Netherlands",
       "country_code": "NL",
-      "ping_ms": 293,
+      "ping_ms": 434,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=109.206.182.45&port=443&secret=ee2c900b86eb17e4d96361ded4fb40bf5a73657276696365706970652e7275"
+      "link": "https://t.me/proxy?server=85.17.89.193&port=443&secret=ee76f6583e6b509d946c56287a9ca59dc362726f7773696e672e79616e6465782e636f6d"
+    },
+    {
+      "server": "217.138.215.102",
+      "port": 443,
+      "ip": "217.138.215.102",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 435,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=217.138.215.102&port=443&secret=ee8357954a3df5c26e32a7b8a7978c3f107777772e636974696c696e6b2e7275"
+    },
+    {
+      "server": "2.27.12.116",
+      "port": 443,
+      "ip": "2.27.12.116",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 441,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=2.27.12.116&port=443&secret=ee19130c695cf699d93f5a31ecf380d4426d742e736b6f746f62617a2e7275"
+    },
+    {
+      "server": "mtproto.online",
+      "port": 443,
+      "ip": "51.178.87.87",
+      "country": "France",
+      "country_code": "FR",
+      "ping_ms": 469,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=mtproto.online&port=443&secret=ee139e0ee36150c1ea3bf299796586b5457777772e7674622e7275"
     },
     {
       "server": "yastatic.co.uk",
@@ -28,19 +58,29 @@
       "ip": "185.253.153.222",
       "country": "Spain",
       "country_code": "ES",
-      "ping_ms": 296,
+      "ping_ms": 503,
       "kind": "ee",
       "link": "https://t.me/proxy?server=yastatic.co.uk&port=443&secret=ee4d529b445ca1cfa716b340ef99877570727a796d68702e79617374617469632e6e6574"
     },
     {
-      "server": "abstemious.impeded.rotterdam.pilipinoteleserye.com",
+      "server": "sensitizer.unparted.upscale.gmateleserye.com",
       "port": 443,
       "ip": "188.40.167.64",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 342,
+      "ping_ms": 523,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=abstemious.impeded.rotterdam.pilipinoteleserye.com&port=443&secret=eebb3723cc058b9df1acaa96371c46f494647a656e2e7275"
+      "link": "https://t.me/proxy?server=sensitizer.unparted.upscale.gmateleserye.com&port=443&secret=eec7aee1f820ac1fc748444dfe1bc8132b647a656e2e7275"
+    },
+    {
+      "server": "max.kimt.click",
+      "port": 443,
+      "ip": "23.164.244.219",
+      "country": "United States",
+      "country_code": "US",
+      "ping_ms": 524,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=max.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b"
     },
     {
       "server": "manginess.northwestern.pimple.teleseryestv.com",
@@ -48,59 +88,19 @@
       "ip": "188.40.167.64",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 346,
+      "ping_ms": 569,
       "kind": "ee",
       "link": "https://t.me/proxy?server=manginess.northwestern.pimple.teleseryestv.com&port=443&secret=eec6d0feff492259e8e6b8e2bd223b63b0647a656e2e7275"
     },
     {
-      "server": "nyakawai.shop",
+      "server": "tg.danvork.su",
       "port": 443,
-      "ip": "84.201.134.153",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 440,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=nyakawai.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275"
-    },
-    {
-      "server": "freeconnect.lol",
-      "port": 443,
-      "ip": "62.84.118.175",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 441,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=freeconnect.lol&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275"
-    },
-    {
-      "server": "connect.lero.one",
-      "port": 443,
-      "ip": "138.124.109.7",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 446,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=connect.lero.one&port=443&secret=ee2f25099ee2913cd5796afa4482c0bca46d2e6265626f6f2e7275"
-    },
-    {
-      "server": "redflag.cc.tspu.top",
-      "port": 443,
-      "ip": "80.47.31.58",
-      "country": "Poland",
-      "country_code": "PL",
-      "ping_ms": 463,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=redflag.cc.tspu.top&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363"
-    },
-    {
-      "server": "otter.ashwren.xyz",
-      "port": 443,
-      "ip": "193.23.213.188",
+      "ip": "166.0.28.182",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 469,
+      "ping_ms": 575,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=otter.ashwren.xyz&port=443&secret=eea82a786ec952abcb4fe6929c6263cce36f7a6f6e2e7275"
+      "link": "https://t.me/proxy?server=tg.danvork.su&port=443&secret=ee91c2a0aabb2de7154e28b743607b92b074672e64616e766f726b2e7375"
     }
   ]
 }
