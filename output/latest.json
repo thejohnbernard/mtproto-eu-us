@@ -1,66 +1,76 @@
 {
-  "generated_at": "2026-12-06T12:34:27.423176+00:00",
-  "passed": 210,
+  "generated_at": "2026-12-06T12:39:24.727898+00:00",
+  "passed": 217,
   "selected": [
     {
-      "server": "109.206.182.45",
+      "server": "mtproto.online",
       "port": 443,
-      "ip": "109.206.182.45",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 438,
+      "ip": "57.129.189.186",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "ping_ms": 260,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=109.206.182.45&port=443&secret=ee2c900b86eb17e4d96361ded4fb40bf5a73657276696365706970652e7275"
+      "link": "https://t.me/proxy?server=mtproto.online&port=443&secret=ee139e0ee36150c1ea3bf299796586b5457777772e7674622e7275"
     },
     {
-      "server": "quackton.life",
+      "server": "t1.lava-pro.ru",
       "port": 443,
-      "ip": "94.177.122.180",
+      "ip": "217.60.30.225",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 478,
+      "ping_ms": 302,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=quackton.life&port=443&secret=ee65fc7553a1f5ca8b50b71c015b38722479616e6465782e7275"
+      "link": "https://t.me/proxy?server=t1.lava-pro.ru&port=443&secret=eeee8a146043897a2cc8789f98227f3ae774312e6c6176612d70726f2e7275"
     },
     {
-      "server": "5.231.223.143",
+      "server": "45.67.217.181",
       "port": 443,
-      "ip": "5.231.223.143",
+      "ip": "45.67.217.181",
+      "country": "France",
+      "country_code": "FR",
+      "ping_ms": 310,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=45.67.217.181&port=443&secret=ee3b9d9072bf6fde24084b8f73fc2a13c97777772e636c6f7564666c6172652e636f6d"
+    },
+    {
+      "server": "yostavpn.casacam.net",
+      "port": 443,
+      "ip": "82.148.251.242",
+      "country": "Austria",
+      "country_code": "AT",
+      "ping_ms": 347,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=yostavpn.casacam.net&port=443&secret=eefd53c37c26a2c41b56660286b32ee590796f73746176706e2e6361736163616d2e6e6574"
+    },
+    {
+      "server": "stargarden.ashwren.xyz",
+      "port": 443,
+      "ip": "193.23.213.47",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 504,
+      "ping_ms": 385,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=5.231.223.143&port=443&secret=ee148b1a33caf4cee0db22e25afc3fe94664652d6369782e6e6574"
+      "link": "https://t.me/proxy?server=stargarden.ashwren.xyz&port=443&secret=ee2b12b38a52dd2f28634ffe2c615f7165617669746f2e7275"
     },
     {
-      "server": "speed-speed.co.uk",
+      "server": "suodbo.co.uk",
       "port": 443,
-      "ip": "65.109.218.46",
+      "ip": "65.109.218.213",
       "country": "Finland",
       "country_code": "FI",
-      "ping_ms": 522,
+      "ping_ms": 396,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=speed-speed.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
+      "link": "https://t.me/proxy?server=suodbo.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
     },
     {
-      "server": "212.147.241.136",
+      "server": "esplanade.poker.unconsecrated.pinoywebtv.com",
       "port": 443,
-      "ip": "212.147.241.136",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 523,
+      "ip": "188.40.167.64",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 472,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=212.147.241.136&port=443&secret=eeed0542373d8297f689458ff7dd1a4ba87777772e636c6f7564666c6172652e636f6d"
-    },
-    {
-      "server": "89.127.201.206",
-      "port": 443,
-      "ip": "89.127.201.206",
-      "country": "Sweden",
-      "country_code": "SE",
-      "ping_ms": 527,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=89.127.201.206&port=443&secret=ee02ad2cb059cc54486e3499efc3170e2c7777772e617669746f2e7275"
+      "link": "https://t.me/proxy?server=esplanade.poker.unconsecrated.pinoywebtv.com&port=443&secret=ee8704bc882dc9454091bf7b21ea16e76c647a656e2e7275"
     },
     {
       "server": "awd.subaru-volga.com",
@@ -68,39 +78,29 @@
       "ip": "85.234.66.27",
       "country": "Portugal",
       "country_code": "PT",
-      "ping_ms": 618,
+      "ping_ms": 524,
       "kind": "ee",
       "link": "https://t.me/proxy?server=awd.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c"
     },
     {
-      "server": "crocus.ostrogoth.pediment.pinoyteleseryeonline.com",
+      "server": "matrixxx.wtf",
       "port": 443,
-      "ip": "188.40.167.64",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 768,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=crocus.ostrogoth.pediment.pinoyteleseryeonline.com&port=443&secret=ee8c97ed759de7fecd4028237e8639fa6a647a656e2e7275"
-    },
-    {
-      "server": "cdnsurf.org",
-      "port": 443,
-      "ip": "178.72.185.14",
+      "ip": "93.77.168.125",
       "country": "Russia",
       "country_code": "RU",
-      "ping_ms": 960,
+      "ping_ms": 566,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=cdnsurf.org&port=443&secret=ee1fb41676342ac3d3d3435e63f9d09b35686f66662e7275"
+      "link": "https://t.me/proxy?server=matrixxx.wtf&port=443&secret=ee9250b2b65b8921d01a306376fc2dd2ca6d617472697878782e777466"
     },
     {
-      "server": "as.mkim.click",
+      "server": "95.163.236.56",
       "port": 443,
-      "ip": "2.27.171.82",
-      "country": "Poland",
-      "country_code": "PL",
-      "ping_ms": 1005,
+      "ip": "95.163.236.56",
+      "country": "Russia",
+      "country_code": "RU",
+      "ping_ms": 666,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=as.mkim.click&port=443&secret=ee2dfa3526fc70b7abd7a09eade6ccea1f61732e6d6b696d2e636c69636b"
+      "link": "https://t.me/proxy?server=95.163.236.56&port=443&secret=ee90f3ca65ce6606b319b500da14b0de0874676261736531382e64796e752e6e6574"
     }
   ]
 }
