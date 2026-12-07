@@ -1,106 +1,106 @@
 {
-  "generated_at": "2026-12-07T12:04:28.420039+00:00",
-  "passed": 260,
+  "generated_at": "2026-12-07T12:09:20.967491+00:00",
+  "passed": 278,
   "selected": [
     {
-      "server": "85.17.89.193",
+      "server": "109.206.182.45",
       "port": 443,
-      "ip": "85.17.89.193",
+      "ip": "109.206.182.45",
       "country": "The Netherlands",
       "country_code": "NL",
-      "ping_ms": 428,
+      "ping_ms": 270,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=85.17.89.193&port=443&secret=ee76f6583e6b509d946c56287a9ca59dc362726f7773696e672e79616e6465782e636f6d"
+      "link": "https://t.me/proxy?server=109.206.182.45&port=443&secret=ee2c900b86eb17e4d96361ded4fb40bf5a73657276696365706970652e7275"
     },
     {
-      "server": "139.162.185.240",
+      "server": "37.114.37.93",
       "port": 443,
-      "ip": "139.162.185.240",
+      "ip": "37.114.37.93",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 465,
+      "ping_ms": 278,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=139.162.185.240&port=443&secret=ee0c19d0d9e710accc359cdc2b1b3939ef3133392d3136322d3138352d3234302e6261636b6e616d652e696f"
+      "link": "https://t.me/proxy?server=37.114.37.93&port=443&secret=ee100bf723c989ac93cf96a44e108fe87e6769746875622e636f6d"
+    },
+    {
+      "server": "190.2.144.63",
+      "port": 443,
+      "ip": "190.2.144.63",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 280,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=190.2.144.63&port=443&secret=eea3c15217ac9f487f3a9c2a1cab661ebb7777772e676f6f676c652e636f6d"
+    },
+    {
+      "server": "5.231.223.143",
+      "port": 443,
+      "ip": "5.231.223.143",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 339,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=5.231.223.143&port=443&secret=ee148b1a33caf4cee0db22e25afc3fe94664652d6369782e6e6574"
+    },
+    {
+      "server": "suodbo.co.uk",
+      "port": 443,
+      "ip": "65.109.219.107",
+      "country": "Finland",
+      "country_code": "FI",
+      "ping_ms": 378,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=suodbo.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
     },
     {
       "server": "hel-hi.co.uk",
       "port": 443,
-      "ip": "65.109.217.108",
+      "ip": "65.109.184.240",
       "country": "Finland",
       "country_code": "FI",
-      "ping_ms": 533,
+      "ping_ms": 406,
       "kind": "ee",
       "link": "https://t.me/proxy?server=hel-hi.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
     },
     {
-      "server": "rudmoain.co.uk",
-      "port": 443,
-      "ip": "65.109.219.43",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 535,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=rudmoain.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
-    },
-    {
-      "server": "barsik.subaru-volga.com",
-      "port": 443,
-      "ip": "109.61.125.178",
-      "country": "Luxembourg",
-      "country_code": "LU",
-      "ping_ms": 537,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=barsik.subaru-volga.com&port=443&secret=ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c"
-    },
-    {
-      "server": "awd.subaru-volga.com",
+      "server": "valenki.kemerovo.online",
       "port": 443,
       "ip": "85.234.66.37",
       "country": "Portugal",
       "country_code": "PT",
-      "ping_ms": 624,
+      "ping_ms": 449,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=awd.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c"
+      "link": "https://t.me/proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65"
     },
     {
-      "server": "ultraproxy.shop",
+      "server": "191.44.90.11",
       "port": 443,
-      "ip": "153.51.185.45",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 656,
+      "ip": "191.44.90.11",
+      "country": "Finland",
+      "country_code": "FI",
+      "ping_ms": 449,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=ultraproxy.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275"
+      "link": "https://t.me/proxy?server=191.44.90.11&port=443&secret=eef767ebee5708dadc985d58ad6e04560664726976652e676f6f676c652e636f6d"
     },
     {
-      "server": "gardengrove.heronglade.space",
+      "server": "nemazo76.larchmere.xyz",
       "port": 443,
-      "ip": "193.23.212.178",
+      "ip": "193.23.212.10",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 662,
+      "ping_ms": 458,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=gardengrove.heronglade.space&port=443&secret=ee4b3ecc7b48923619850027d5ea669824786170692e6f7a6f6e2e7275"
+      "link": "https://t.me/proxy?server=nemazo76.larchmere.xyz&port=443&secret=ee44f33295547b09ac13649a4c51c296f6706574726f766963682e7275"
     },
     {
-      "server": "194.67.65.203",
+      "server": "freeconnect.lol",
       "port": 443,
-      "ip": "194.67.65.203",
+      "ip": "153.51.176.67",
       "country": "Russia",
       "country_code": "RU",
-      "ping_ms": 708,
+      "ping_ms": 475,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=194.67.65.203&port=443&secret=ee0c928886ffbc1501abee382d6e9306fc74672e6465767374616b652e7370616365"
-    },
-    {
-      "server": "rimira82.ashwren.xyz",
-      "port": 443,
-      "ip": "193.23.212.24",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 716,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=rimira82.ashwren.xyz&port=443&secret=eed9f17e3daed2eba291d36ea30d9aded862726f777365722e79616e6465782e7275"
+      "link": "https://t.me/proxy?server=freeconnect.lol&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275"
     }
   ]
 }
