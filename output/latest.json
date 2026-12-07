@@ -1,16 +1,56 @@
 {
-  "generated_at": "2026-12-07T04:34:22.817504+00:00",
-  "passed": 275,
+  "generated_at": "2026-12-07T04:39:24.044611+00:00",
+  "passed": 270,
   "selected": [
     {
-      "server": "5.34.181.123",
+      "server": "envoy1-tel.tunnelwizard.net",
       "port": 443,
-      "ip": "5.34.181.123",
+      "ip": "23.165.104.135",
+      "country": "United States",
+      "country_code": "US",
+      "ping_ms": 302,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=envoy1-tel.tunnelwizard.net&port=443&secret=ee5a59edb6abaa45497b2396a03195c111646172746e6f64652e636f6d"
+    },
+    {
+      "server": "2.27.12.116",
+      "port": 443,
+      "ip": "2.27.12.116",
       "country": "The Netherlands",
       "country_code": "NL",
-      "ping_ms": 265,
+      "ping_ms": 361,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=5.34.181.123&port=443&secret=ee2768df4356cae0044cde30ec33928cfa7777772e676f6f676c652e636f6d"
+      "link": "https://t.me/proxy?server=2.27.12.116&port=443&secret=ee19130c695cf699d93f5a31ecf380d4426d742e736b6f746f62617a2e7275"
+    },
+    {
+      "server": "79.137.196.223",
+      "port": 443,
+      "ip": "79.137.196.223",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 374,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=79.137.196.223&port=443&secret=eeee525b778775d1c3b1e2beb8af08e2017777772e636c6f7564666c6172652e636f6d"
+    },
+    {
+      "server": "t1.lava-pro.ru",
+      "port": 443,
+      "ip": "217.60.30.225",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 389,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=t1.lava-pro.ru&port=443&secret=eeee8a146043897a2cc8789f98227f3ae774312e6c6176612d70726f2e7275"
+    },
+    {
+      "server": "yastatic.co.uk",
+      "port": 443,
+      "ip": "185.166.212.59",
+      "country": "Spain",
+      "country_code": "ES",
+      "ping_ms": 399,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=yastatic.co.uk&port=443&secret=ee4d529b445ca1cfa716b340ef99877570727a796d68702e79617374617469632e6e6574"
     },
     {
       "server": "he.de-fa.1.mtproto.ru",
@@ -18,89 +58,49 @@
       "ip": "149.202.227.152",
       "country": "France",
       "country_code": "FR",
-      "ping_ms": 304,
+      "ping_ms": 405,
       "kind": "ee",
       "link": "https://t.me/proxy?server=he.de-fa.1.mtproto.ru&port=443&secret=ee2111222233334444555566667777888862726f777365722e79616e6465782e636f6d"
     },
     {
-      "server": "139.162.185.240",
+      "server": "46.62.132.241",
       "port": 443,
-      "ip": "139.162.185.240",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 307,
+      "ip": "46.62.132.241",
+      "country": "Finland",
+      "country_code": "FI",
+      "ping_ms": 438,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=139.162.185.240&port=443&secret=ee0c19d0d9e710accc359cdc2b1b3939ef3133392d3136322d3138352d3234302e6261636b6e616d652e696f"
+      "link": "https://t.me/proxy?server=46.62.132.241&port=443&secret=eeae762d0e4d199c7a7085525d37e230c97777772e636c6f7564666c6172652e636f6d"
     },
     {
-      "server": "159.195.209.67",
-      "port": 443,
-      "ip": "159.195.209.67",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 316,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=159.195.209.67&port=443&secret=ee4fb200efee69e1483217f47443884045706574726f766963682e7275"
-    },
-    {
-      "server": "envoy1-tel.tunnelwizard.net",
-      "port": 443,
-      "ip": "23.165.104.135",
-      "country": "United States",
-      "country_code": "US",
-      "ping_ms": 345,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=envoy1-tel.tunnelwizard.net&port=443&secret=ee5a59edb6abaa45497b2396a03195c111646172746e6f64652e636f6d"
-    },
-    {
-      "server": "sensitizer.unparted.upscale.gmateleserye.com",
+      "server": "cheater.nosy.yawningly.teleseryeshd.com",
       "port": 443,
       "ip": "188.40.167.64",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 361,
+      "ping_ms": 488,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=sensitizer.unparted.upscale.gmateleserye.com&port=443&secret=eec7aee1f820ac1fc748444dfe1bc8132b647a656e2e7275"
+      "link": "https://t.me/proxy?server=cheater.nosy.yawningly.teleseryeshd.com&port=443&secret=eee3b01fd16836a459f83deca3c18dd0fb647a656e2e7275"
     },
     {
-      "server": "135.126.43.249",
+      "server": "tnnls.k.vu",
       "port": 443,
-      "ip": "135.126.43.249",
-      "country": "Poland",
-      "country_code": "PL",
-      "ping_ms": 376,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=135.126.43.249&port=443&secret=eeb9164a6d41fac22b4c88cc4c47e93000616e74656e6e612d6d7a742e6c697665"
-    },
-    {
-      "server": "89.127.201.206",
-      "port": 443,
-      "ip": "89.127.201.206",
+      "ip": "144.31.230.138",
       "country": "Sweden",
       "country_code": "SE",
-      "ping_ms": 380,
+      "ping_ms": 488,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=89.127.201.206&port=443&secret=ee02ad2cb059cc54486e3499efc3170e2c7777772e617669746f2e7275"
+      "link": "https://t.me/proxy?server=tnnls.k.vu&port=443&secret=eefcbdb7ddc543db19046e07a2861cf5ee746e6e6c732e6b2e7675"
     },
     {
-      "server": "65.109.218.46",
+      "server": "raleto69.fernlark.xyz",
       "port": 443,
-      "ip": "65.109.218.46",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 383,
+      "ip": "193.23.212.8",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 523,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=65.109.218.46&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
-    },
-    {
-      "server": "connect.lero.one",
-      "port": 443,
-      "ip": "138.124.109.7",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 422,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=connect.lero.one&port=443&secret=ee2f25099ee2913cd5796afa4482c0bca46d2e6265626f6f2e7275"
+      "link": "https://t.me/proxy?server=raleto69.fernlark.xyz&port=443&secret=ee8ac4f89d6036e07f6ff9e00b1699819e706574726f766963682e7275"
     }
   ]
 }
