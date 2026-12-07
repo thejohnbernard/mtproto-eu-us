@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-07T23:09:24.956083+00:00",
-  "passed": 257,
+  "generated_at": "2026-12-07T23:14:33.362038+00:00",
+  "passed": 258,
   "selected": [
     {
-      "server": "reboot.tikla.info",
+      "server": "142.93.38.53",
       "port": 443,
-      "ip": "213.202.255.41",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 429,
+      "ip": "142.93.38.53",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "ping_ms": 464,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=reboot.tikla.info&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d"
+      "link": "https://t.me/proxy?server=142.93.38.53&port=443&secret=ee3713766cc275f0e2777575fbff5005953134322d39332d33382d35332e73736c69702e696f"
     },
     {
       "server": "mtproto.online",
@@ -18,29 +18,19 @@
       "ip": "37.59.127.96",
       "country": "France",
       "country_code": "FR",
-      "ping_ms": 451,
+      "ping_ms": 495,
       "kind": "ee",
       "link": "https://t.me/proxy?server=mtproto.online&port=443&secret=ee139e0ee36150c1ea3bf299796586b5457777772e7674622e7275"
     },
     {
-      "server": "77.68.127.249",
+      "server": "speed-speed.co.uk",
       "port": 443,
-      "ip": "77.68.127.249",
-      "country": "United Kingdom",
-      "country_code": "GB",
-      "ping_ms": 458,
+      "ip": "65.109.217.1",
+      "country": "Finland",
+      "country_code": "FI",
+      "ping_ms": 526,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=77.68.127.249&port=443&secret=eedc71b3ae61f57a23d2e9d5de575d388f7474742e676f6f646d632e6f7267"
-    },
-    {
-      "server": "static.b-telega.shop",
-      "port": 443,
-      "ip": "93.114.56.145",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 458,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=static.b-telega.shop&port=443&secret=ee9a3f90be73d8392fd072f9860a2699de7374617469632e622d74656c6567612e73686f70"
+      "link": "https://t.me/proxy?server=speed-speed.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
     },
     {
       "server": "79.137.196.223",
@@ -48,59 +38,69 @@
       "ip": "79.137.196.223",
       "country": "The Netherlands",
       "country_code": "NL",
-      "ping_ms": 485,
+      "ping_ms": 529,
       "kind": "ee",
       "link": "https://t.me/proxy?server=79.137.196.223&port=443&secret=eeee525b778775d1c3b1e2beb8af08e2017777772e636c6f7564666c6172652e636f6d"
     },
     {
-      "server": "jtproxy.life",
+      "server": "crocus.ostrogoth.pediment.pinoyteleseryeonline.com",
       "port": 443,
-      "ip": "94.177.122.253",
+      "ip": "188.40.167.64",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 487,
+      "ping_ms": 563,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=jtproxy.life&port=443&secret=eef0050d30441bab41f60acae779df0c40766473696e612e7275"
+      "link": "https://t.me/proxy?server=crocus.ostrogoth.pediment.pinoyteleseryeonline.com&port=443&secret=ee8c97ed759de7fecd4028237e8639fa6a647a656e2e7275"
     },
     {
-      "server": "max.kimt.click",
+      "server": "teledomen.lol",
       "port": 443,
-      "ip": "23.164.244.235",
-      "country": "United States",
-      "country_code": "US",
-      "ping_ms": 518,
+      "ip": "92.38.137.169",
+      "country": "Russia",
+      "country_code": "RU",
+      "ping_ms": 613,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=max.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b"
+      "link": "https://t.me/proxy?server=teledomen.lol&port=443&secret=ee47865459ee8e60d17b7374b5c7b53d086d6170792e636f6d"
     },
     {
-      "server": "rudmoain.co.uk",
+      "server": "awd.subaru-volga.com",
       "port": 443,
-      "ip": "65.109.217.118",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 534,
+      "ip": "45.82.160.50",
+      "country": "Luxembourg",
+      "country_code": "LU",
+      "ping_ms": 625,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=rudmoain.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
+      "link": "https://t.me/proxy?server=awd.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c"
     },
     {
-      "server": "speed-speed.co.uk",
+      "server": "ultraproxy.shop",
       "port": 443,
-      "ip": "65.109.219.150",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 535,
+      "ip": "84.201.150.163",
+      "country": "Russia",
+      "country_code": "RU",
+      "ping_ms": 629,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=speed-speed.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
+      "link": "https://t.me/proxy?server=ultraproxy.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275"
     },
     {
-      "server": "download.antenna-mzt.live",
+      "server": "neri21.sorrelbay.xyz",
       "port": 443,
-      "ip": "135.126.42.55",
-      "country": "Poland",
-      "country_code": "PL",
-      "ping_ms": 584,
+      "ip": "193.23.212.43",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 683,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=download.antenna-mzt.live&port=443&secret=ee1c6761642b274970692424d6ee5dc05e646f776e6c6f61642e616e74656e6e612d6d7a742e6c697665"
+      "link": "https://t.me/proxy?server=neri21.sorrelbay.xyz&port=443&secret=eee1d528d13649f8288c1ea7898787b486786170692e6f7a6f6e2e7275"
+    },
+    {
+      "server": "neka18.ashwren.xyz",
+      "port": 443,
+      "ip": "193.23.212.121",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 683,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=neka18.ashwren.xyz&port=443&secret=ee0a3c55c05f348a0fc2c17b373f9a9157786170692e6f7a6f6e2e7275"
     }
   ]
 }
