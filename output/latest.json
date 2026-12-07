@@ -1,106 +1,106 @@
 {
-  "generated_at": "2026-12-07T16:54:31.963756+00:00",
-  "passed": 214,
+  "generated_at": "2026-12-07T16:59:31.027103+00:00",
+  "passed": 205,
   "selected": [
     {
-      "server": "134.209.179.191",
+      "server": "142.93.38.53",
       "port": 443,
-      "ip": "134.209.179.191",
+      "ip": "142.93.38.53",
       "country": "United Kingdom",
       "country_code": "GB",
-      "ping_ms": 363,
+      "ping_ms": 422,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=134.209.179.191&port=443&secret=eed47c55c3c8a7d3e27f361602410b6a583133342d3230392d3137392d3139312e73736c69702e696f"
+      "link": "https://t.me/proxy?server=142.93.38.53&port=443&secret=ee3713766cc275f0e2777575fbff5005953134322d39332d33382d35332e73736c69702e696f"
     },
     {
-      "server": "85.17.89.193",
+      "server": "rastegar.rastapor.org",
       "port": 443,
-      "ip": "85.17.89.193",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 386,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=85.17.89.193&port=443&secret=ee76f6583e6b509d946c56287a9ca59dc362726f7773696e672e79616e6465782e636f6d"
-    },
-    {
-      "server": "77.68.127.249",
-      "port": 443,
-      "ip": "77.68.127.249",
-      "country": "United Kingdom",
-      "country_code": "GB",
-      "ping_ms": 408,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=77.68.127.249&port=443&secret=eedc71b3ae61f57a23d2e9d5de575d388f7474742e676f6f646d632e6f7267"
-    },
-    {
-      "server": "37.114.37.93",
-      "port": 443,
-      "ip": "37.114.37.93",
+      "ip": "213.202.255.41",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 414,
+      "ping_ms": 438,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=37.114.37.93&port=443&secret=ee100bf723c989ac93cf96a44e108fe87e6769746875622e636f6d"
+      "link": "https://t.me/proxy?server=rastegar.rastapor.org&port=443&secret=ee1603010200010001fc030386e24c3add6d656469612e737465616d706f77657265642e636f6d"
     },
     {
-      "server": "5.34.181.123",
+      "server": "190.2.144.63",
       "port": 443,
-      "ip": "5.34.181.123",
+      "ip": "190.2.144.63",
       "country": "The Netherlands",
       "country_code": "NL",
-      "ping_ms": 457,
+      "ping_ms": 442,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=5.34.181.123&port=443&secret=ee2768df4356cae0044cde30ec33928cfa7777772e676f6f676c652e636f6d"
+      "link": "https://t.me/proxy?server=190.2.144.63&port=443&secret=eea3c15217ac9f487f3a9c2a1cab661ebb7777772e676f6f676c652e636f6d"
+    },
+    {
+      "server": "109.206.182.45",
+      "port": 443,
+      "ip": "109.206.182.45",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 442,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=109.206.182.45&port=443&secret=ee2c900b86eb17e4d96361ded4fb40bf5a73657276696365706970652e7275"
+    },
+    {
+      "server": "rudmoain.co.uk",
+      "port": 443,
+      "ip": "65.109.218.95",
+      "country": "Finland",
+      "country_code": "FI",
+      "ping_ms": 549,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=rudmoain.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
     },
     {
       "server": "speed-speed.co.uk",
       "port": 443,
-      "ip": "65.109.217.1",
+      "ip": "65.109.218.46",
       "country": "Finland",
       "country_code": "FI",
-      "ping_ms": 479,
+      "ping_ms": 556,
       "kind": "ee",
       "link": "https://t.me/proxy?server=speed-speed.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
     },
     {
-      "server": "135.126.43.249",
+      "server": "shared2.ddproxy.xyz",
       "port": 443,
-      "ip": "135.126.43.249",
-      "country": "Poland",
-      "country_code": "PL",
-      "ping_ms": 523,
+      "ip": "83.141.80.4",
+      "country": "Austria",
+      "country_code": "AT",
+      "ping_ms": 584,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=135.126.43.249&port=443&secret=eeb9164a6d41fac22b4c88cc4c47e93000616e74656e6e612d6d7a742e6c697665"
+      "link": "https://t.me/proxy?server=shared2.ddproxy.xyz&port=443&secret=eedddddddddddddddddddddddddddddddd6d2e6265626f6f2e7275"
     },
     {
-      "server": "redflag.cc.tspu.top",
+      "server": "tnnls.k.vu",
       "port": 443,
-      "ip": "80.47.31.8",
-      "country": "Poland",
-      "country_code": "PL",
-      "ping_ms": 609,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=redflag.cc.tspu.top&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363"
-    },
-    {
-      "server": "vivi73.sorrelbay.xyz",
-      "port": 443,
-      "ip": "193.23.212.100",
-      "country": "Germany",
-      "country_code": "DE",
+      "ip": "144.31.230.138",
+      "country": "Sweden",
+      "country_code": "SE",
       "ping_ms": 612,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=vivi73.sorrelbay.xyz&port=443&secret=ee2d41dffff1a709fab3857583bca0c360617669746f2e7275"
+      "link": "https://t.me/proxy?server=tnnls.k.vu&port=443&secret=eefcbdb7ddc543db19046e07a2861cf5ee746e6e6c732e6b2e7675"
     },
     {
-      "server": "deny72.ashwren.xyz",
+      "server": "raleto69.fernlark.xyz",
       "port": 443,
-      "ip": "193.23.212.100",
+      "ip": "193.23.212.10",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 614,
+      "ping_ms": 701,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=deny72.ashwren.xyz&port=443&secret=eea642c4bcbaceb5aa415464da57a03a37706574726f766963682e7275"
+      "link": "https://t.me/proxy?server=raleto69.fernlark.xyz&port=443&secret=ee8ac4f89d6036e07f6ff9e00b1699819e706574726f766963682e7275"
+    },
+    {
+      "server": "over.telehelp.top",
+      "port": 443,
+      "ip": "193.23.212.10",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 726,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=over.telehelp.top&port=443&secret=ee878e7aac944cd93088afc502214a1f7b6f7665722e74656c6568656c702e746f70"
     }
   ]
 }
