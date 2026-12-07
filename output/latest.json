@@ -1,56 +1,76 @@
 {
-  "generated_at": "2026-12-07T21:34:21.147232+00:00",
+  "generated_at": "2026-12-07T21:39:24.359345+00:00",
   "passed": 256,
   "selected": [
-    {
-      "server": "134.209.179.191",
-      "port": 443,
-      "ip": "134.209.179.191",
-      "country": "United Kingdom",
-      "country_code": "GB",
-      "ping_ms": 270,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=134.209.179.191&port=443&secret=eed47c55c3c8a7d3e27f361602410b6a583133342d3230392d3137392d3139312e73736c69702e696f"
-    },
-    {
-      "server": "po.lock1.app",
-      "port": 443,
-      "ip": "95.182.116.98",
-      "country": "France",
-      "country_code": "FR",
-      "ping_ms": 285,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=po.lock1.app&port=443&secret=ee1c770940ea7b3d67be7ecd6e24b8ca54706574726f766963682e7275"
-    },
-    {
-      "server": "2.27.12.116",
-      "port": 443,
-      "ip": "2.27.12.116",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 296,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=2.27.12.116&port=443&secret=ee19130c695cf699d93f5a31ecf380d4426d742e736b6f746f62617a2e7275"
-    },
-    {
-      "server": "annexationist.barometrically.rudderpost.pinoywebtv.com",
-      "port": 443,
-      "ip": "188.40.167.64",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 330,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=annexationist.barometrically.rudderpost.pinoywebtv.com&port=443&secret=ee08a86cc796e4874ed8a451a8f7f00964647a656e2e7275"
-    },
     {
       "server": "envoy1-tel.tunnelwizard.net",
       "port": 443,
       "ip": "23.165.104.135",
       "country": "United States",
       "country_code": "US",
-      "ping_ms": 354,
+      "ping_ms": 372,
       "kind": "ee",
       "link": "https://t.me/proxy?server=envoy1-tel.tunnelwizard.net&port=443&secret=ee5a59edb6abaa45497b2396a03195c111646172746e6f64652e636f6d"
+    },
+    {
+      "server": "94.237.5.204",
+      "port": 443,
+      "ip": "94.237.5.204",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 417,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=94.237.5.204&port=443&secret=eee52cb5da0aa1b455398ca3d22b2bd07573332e616d617a6f6e6177732e636f6d"
+    },
+    {
+      "server": "134.209.179.191",
+      "port": 443,
+      "ip": "134.209.179.191",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "ping_ms": 427,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=134.209.179.191&port=443&secret=eed47c55c3c8a7d3e27f361602410b6a583133342d3230392d3137392d3139312e73736c69702e696f"
+    },
+    {
+      "server": "85.17.89.193",
+      "port": 443,
+      "ip": "85.17.89.193",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 431,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=85.17.89.193&port=443&secret=ee76f6583e6b509d946c56287a9ca59dc362726f7773696e672e79616e6465782e636f6d"
+    },
+    {
+      "server": "as.mkim.click",
+      "port": 443,
+      "ip": "23.164.244.235",
+      "country": "United States",
+      "country_code": "US",
+      "ping_ms": 436,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=as.mkim.click&port=443&secret=ee2dfa3526fc70b7abd7a09eade6ccea1f61732e6d6b696d2e636c69636b"
+    },
+    {
+      "server": "167.233.158.211",
+      "port": 443,
+      "ip": "167.233.158.211",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 456,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=167.233.158.211&port=443&secret=ee75697eb1d5af1c6eeef31a41ccf7d77369722e70726f61736973742e636c"
+    },
+    {
+      "server": "159.195.209.67",
+      "port": 443,
+      "ip": "159.195.209.67",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 473,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=159.195.209.67&port=443&secret=ee4fb200efee69e1483217f47443884045706574726f766963682e7275"
     },
     {
       "server": "speed-speed.co.uk",
@@ -58,49 +78,29 @@
       "ip": "65.109.218.46",
       "country": "Finland",
       "country_code": "FI",
-      "ping_ms": 392,
+      "ping_ms": 524,
       "kind": "ee",
       "link": "https://t.me/proxy?server=speed-speed.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
     },
     {
-      "server": "n391810.tidalcache.com",
+      "server": "135.126.43.249",
       "port": 443,
-      "ip": "46.17.99.28",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 444,
+      "ip": "135.126.43.249",
+      "country": "Poland",
+      "country_code": "PL",
+      "ping_ms": 597,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=n391810.tidalcache.com&port=443&secret=ee5c89ab20266ce759f96a0745b63d7cdf656467652e746964616c63616368652e636f6d"
+      "link": "https://t.me/proxy?server=135.126.43.249&port=443&secret=eeb9164a6d41fac22b4c88cc4c47e93000616e74656e6e612d6d7a742e6c697665"
     },
     {
-      "server": "teledomen.lol",
-      "port": 443,
-      "ip": "92.38.137.56",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 449,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=teledomen.lol&port=443&secret=ee47865459ee8e60d17b7374b5c7b53d086d6170792e636f6d"
-    },
-    {
-      "server": "gapolo64.kelpmoor.xyz",
-      "port": 443,
-      "ip": "193.23.212.63",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 463,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=gapolo64.kelpmoor.xyz&port=443&secret=eefa048bc9fcc498244c3c7c8b2c2388d562726f777365722e79616e6465782e7275"
-    },
-    {
-      "server": "ext.telehelp.top",
+      "server": "misu42.copperwren.click",
       "port": 443,
       "ip": "193.23.212.185",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 466,
+      "ping_ms": 671,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=ext.telehelp.top&port=443&secret=eeee6346afab025548078bd2a057243f0f64726976652e676f6f676c652e636f6d"
+      "link": "https://t.me/proxy?server=misu42.copperwren.click&port=443&secret=eebeb3cc6e60d47ebe83eccee3c0475a47786170692e6f7a6f6e2e7275"
     }
   ]
 }
