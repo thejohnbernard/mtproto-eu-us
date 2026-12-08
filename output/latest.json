@@ -1,86 +1,86 @@
 {
-  "generated_at": "2026-12-08T20:34:23.500560+00:00",
-  "passed": 227,
+  "generated_at": "2026-12-08T20:39:26.338848+00:00",
+  "passed": 224,
   "selected": [
+    {
+      "server": "torobchesho.co.uk",
+      "port": 443,
+      "ip": "172.105.29.124",
+      "country": "Canada",
+      "country_code": "CA",
+      "ping_ms": 322,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=torobchesho.co.uk&port=443&secret=ee5f7ce28a2c4816c6c923dfd4d5630e01746f726f6263686573686f2e636f2e756b"
+    },
+    {
+      "server": "envoy1-tel.tunnelwizard.net",
+      "port": 443,
+      "ip": "23.165.104.135",
+      "country": "United States",
+      "country_code": "US",
+      "ping_ms": 422,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=envoy1-tel.tunnelwizard.net&port=443&secret=ee5a59edb6abaa45497b2396a03195c111646172746e6f64652e636f6d"
+    },
     {
       "server": "85.17.89.193",
       "port": 443,
       "ip": "85.17.89.193",
       "country": "The Netherlands",
       "country_code": "NL",
-      "ping_ms": 438,
+      "ping_ms": 470,
       "kind": "ee",
       "link": "https://t.me/proxy?server=85.17.89.193&port=443&secret=ee76f6583e6b509d946c56287a9ca59dc362726f7773696e672e79616e6465782e636f6d"
     },
     {
-      "server": "94.237.5.204",
+      "server": "85.9.203.208",
       "port": 443,
-      "ip": "94.237.5.204",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 445,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=94.237.5.204&port=443&secret=eee52cb5da0aa1b455398ca3d22b2bd07573332e616d617a6f6e6177732e636f6d"
-    },
-    {
-      "server": "yastatic.co.uk",
-      "port": 443,
-      "ip": "103.23.61.33",
-      "country": "Spain",
-      "country_code": "ES",
-      "ping_ms": 502,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=yastatic.co.uk&port=443&secret=ee4d529b445ca1cfa716b340ef99877570727a796d68702e79617374617469632e6e6574"
-    },
-    {
-      "server": "apple.kelpmoor.xyz",
-      "port": 443,
-      "ip": "193.23.212.137",
+      "ip": "85.9.203.208",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 521,
+      "ping_ms": 480,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=apple.kelpmoor.xyz&port=443&secret=ee4de8688eb87423566f7282cf0fa9545262726f777365722e79616e6465782e7275"
+      "link": "https://t.me/proxy?server=85.9.203.208&port=443&secret=eef7e60295a84a0e725ea8ec96e46ef67a73332e616d617a6f6e6177732e636f6d"
     },
     {
-      "server": "89.127.201.206",
+      "server": "5.34.181.123",
       "port": 443,
-      "ip": "89.127.201.206",
-      "country": "Sweden",
-      "country_code": "SE",
-      "ping_ms": 550,
+      "ip": "5.34.181.123",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 481,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=89.127.201.206&port=443&secret=ee02ad2cb059cc54486e3499efc3170e2c7777772e617669746f2e7275"
+      "link": "https://t.me/proxy?server=5.34.181.123&port=443&secret=ee2768df4356cae0044cde30ec33928cfa7777772e676f6f676c652e636f6d"
     },
     {
-      "server": "suodbo.co.uk",
+      "server": "sudega30.ashwren.xyz",
       "port": 443,
-      "ip": "65.109.219.107",
+      "ip": "193.23.212.162",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 512,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=sudega30.ashwren.xyz&port=443&secret=eee1d528d13649f8288c1ea7898787b48662726f777365722e79616e6465782e7275"
+    },
+    {
+      "server": "gakany71.ashwren.xyz",
+      "port": 443,
+      "ip": "193.23.212.162",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 515,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=gakany71.ashwren.xyz&port=443&secret=eef17c22a56cac8bd46d12b91f8f9e102f786170692e6f7a6f6e2e7275"
+    },
+    {
+      "server": "hel-hi.co.uk",
+      "port": 443,
+      "ip": "65.109.184.240",
       "country": "Finland",
       "country_code": "FI",
-      "ping_ms": 554,
+      "ping_ms": 601,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=suodbo.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
-    },
-    {
-      "server": "65.109.218.46",
-      "port": 443,
-      "ip": "65.109.218.46",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 557,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=65.109.218.46&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
-    },
-    {
-      "server": "max.kimt.click",
-      "port": 443,
-      "ip": "23.164.244.195",
-      "country": "United States",
-      "country_code": "US",
-      "ping_ms": 569,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=max.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b"
+      "link": "https://t.me/proxy?server=hel-hi.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
     },
     {
       "server": "135.126.43.249",
@@ -88,19 +88,19 @@
       "ip": "135.126.43.249",
       "country": "Poland",
       "country_code": "PL",
-      "ping_ms": 642,
+      "ping_ms": 622,
       "kind": "ee",
       "link": "https://t.me/proxy?server=135.126.43.249&port=443&secret=eeb9164a6d41fac22b4c88cc4c47e93000616e74656e6e612d6d7a742e6c697665"
     },
     {
-      "server": "logapo72.kelpmoor.xyz",
+      "server": "download.antenna-mzt.live",
       "port": 443,
-      "ip": "193.23.212.137",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 663,
+      "ip": "135.126.43.75",
+      "country": "Poland",
+      "country_code": "PL",
+      "ping_ms": 630,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=logapo72.kelpmoor.xyz&port=443&secret=ee2ad112aa3c927eb2ebec44fd1733cc496f7a6f6e2e7275"
+      "link": "https://t.me/proxy?server=download.antenna-mzt.live&port=443&secret=ee1c6761642b274970692424d6ee5dc05e646f776e6c6f61642e616e74656e6e612d6d7a742e6c697665"
     }
   ]
 }
