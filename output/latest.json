@@ -1,26 +1,36 @@
 {
-  "generated_at": "2026-12-08T07:04:26.014521+00:00",
-  "passed": 232,
+  "generated_at": "2026-12-08T07:09:34.887332+00:00",
+  "passed": 238,
   "selected": [
     {
-      "server": "94.237.5.204",
+      "server": "217.138.215.102",
       "port": 443,
-      "ip": "94.237.5.204",
+      "ip": "217.138.215.102",
       "country": "The Netherlands",
       "country_code": "NL",
-      "ping_ms": 300,
+      "ping_ms": 479,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=94.237.5.204&port=443&secret=eee52cb5da0aa1b455398ca3d22b2bd07573332e616d617a6f6e6177732e636f6d"
+      "link": "https://t.me/proxy?server=217.138.215.102&port=443&secret=ee8357954a3df5c26e32a7b8a7978c3f107777772e636974696c696e6b2e7275"
     },
     {
-      "server": "85.17.89.193",
+      "server": "139.162.185.240",
       "port": 443,
-      "ip": "85.17.89.193",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 326,
+      "ip": "139.162.185.240",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 481,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=85.17.89.193&port=443&secret=ee76f6583e6b509d946c56287a9ca59dc362726f7773696e672e79616e6465782e636f6d"
+      "link": "https://t.me/proxy?server=139.162.185.240&port=443&secret=ee0c19d0d9e710accc359cdc2b1b3939ef3133392d3136322d3138352d3234302e6261636b6e616d652e696f"
+    },
+    {
+      "server": "mtproto.online",
+      "port": 443,
+      "ip": "51.75.206.235",
+      "country": "France",
+      "country_code": "FR",
+      "ping_ms": 490,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=mtproto.online&port=443&secret=ee139e0ee36150c1ea3bf299796586b5457777772e7674622e7275"
     },
     {
       "server": "po.lock1.app",
@@ -28,79 +38,69 @@
       "ip": "45.38.228.58",
       "country": "United States",
       "country_code": "US",
-      "ping_ms": 354,
+      "ping_ms": 519,
       "kind": "ee",
       "link": "https://t.me/proxy?server=po.lock1.app&port=443&secret=ee1c770940ea7b3d67be7ecd6e24b8ca54706574726f766963682e7275"
     },
     {
-      "server": "arrivals.fibrogenesis.mescal.pinoywebtv.com",
+      "server": "rudmoain.co.uk",
       "port": 443,
-      "ip": "188.40.167.64",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 377,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=arrivals.fibrogenesis.mescal.pinoywebtv.com&port=443&secret=ee9353377ad19057817fbb0fbb759cb677647a656e2e7275"
-    },
-    {
-      "server": "srv-nluwze.mtshop.xyz",
-      "port": 443,
-      "ip": "5.222.42.135",
+      "ip": "65.109.218.95",
       "country": "Finland",
       "country_code": "FI",
-      "ping_ms": 414,
+      "ping_ms": 536,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=srv-nluwze.mtshop.xyz&port=443&secret=ee83fdd427c925534b0b1ecda3c291b906646c2e676f6f676c652e636f6d"
+      "link": "https://t.me/proxy?server=rudmoain.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
     },
     {
-      "server": "download.antenna-mzt.live",
+      "server": "77.68.127.249",
       "port": 443,
-      "ip": "135.126.43.31",
-      "country": "Poland",
-      "country_code": "PL",
-      "ping_ms": 422,
+      "ip": "77.68.127.249",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "ping_ms": 540,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=download.antenna-mzt.live&port=443&secret=ee1c6761642b274970692424d6ee5dc05e646f776e6c6f61642e616e74656e6e612d6d7a742e6c697665"
+      "link": "https://t.me/proxy?server=77.68.127.249&port=443&secret=eedc71b3ae61f57a23d2e9d5de575d388f7474742e676f6f646d632e6f7267"
     },
     {
-      "server": "antenna-mzt.live",
+      "server": "srv-anviee.iriririririririr.shop",
       "port": 443,
-      "ip": "135.126.43.31",
-      "country": "Poland",
-      "country_code": "PL",
-      "ping_ms": 459,
+      "ip": "5.222.62.181",
+      "country": "Finland",
+      "country_code": "FI",
+      "ping_ms": 564,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=antenna-mzt.live&port=443&secret=eeb9164a6d41fac22b4c88cc4c47e93000616e74656e6e612d6d7a742e6c697665"
+      "link": "https://t.me/proxy?server=srv-anviee.iriririririririr.shop&port=443&secret=ee4983ba462c49fe3e6d4a9c1b17f7b2e9646c2e676f6f676c652e636f6d"
     },
     {
-      "server": "ruby.driftquill.click",
+      "server": "82.152.132.224",
       "port": 443,
-      "ip": "193.23.212.30",
+      "ip": "82.152.132.224",
+      "country": "Romania",
+      "country_code": "RO",
+      "ping_ms": 581,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=82.152.132.224&port=443&secret=ee1ac5c0189a2e2041e91ce6b0f4f6d4867570646174652e6d6963726f736f66742e636f6d"
+    },
+    {
+      "server": "gari91.sorrelbay.xyz",
+      "port": 443,
+      "ip": "193.23.212.131",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 471,
+      "ping_ms": 679,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=ruby.driftquill.click&port=443&secret=ee2b6eb790d613a1725557ce33b9a87b30786170692e6f7a6f6e2e7275"
+      "link": "https://t.me/proxy?server=gari91.sorrelbay.xyz&port=443&secret=eea6765d2e85cb4496f4e0fd16b26b94c4706574726f766963682e7275"
     },
     {
-      "server": "dew.ashwren.xyz",
+      "server": "maraka16.ashwren.xyz",
       "port": 443,
       "ip": "193.23.212.219",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 494,
+      "ping_ms": 683,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=dew.ashwren.xyz&port=443&secret=ee6fcf868535df2309ee2f6ea5a6563ef9786170692e6f7a6f6e2e7275"
-    },
-    {
-      "server": "redflag.cc.tspu.top",
-      "port": 443,
-      "ip": "80.47.31.97",
-      "country": "Poland",
-      "country_code": "PL",
-      "ping_ms": 494,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=redflag.cc.tspu.top&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363"
+      "link": "https://t.me/proxy?server=maraka16.ashwren.xyz&port=443&secret=ee912defad667a620d66dbf5fd0b2a1bcc62726f777365722e79616e6465782e7275"
     }
   ]
 }
