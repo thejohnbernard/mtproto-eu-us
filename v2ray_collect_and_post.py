@@ -643,6 +643,20 @@ def main():
     if not passed:
         print("nothing passed; no post")
         return 0
+    # حذف کانفیگ‌های پست‌های اخیر کانال تا تکراری نباشند
+    try:
+        import urllib.request, html as _html
+        hist = urllib.request.urlopen("https://t.me/s/danhiil", timeout=15).read().decode("utf-8", "ignore")
+        hist = _html.unescape(hist)
+        def _key(link):
+            return link.split("#")[0]
+        posted = {_key(l) for l in re.findall(r"(?:vless|vmess|trojan|ss)://[^<\s\\"]+", hist)}
+        fresh = [n for n in passed if _key(n["link"]) not in posted and _key(n["line"]) not in posted]
+        if len(fresh) >= POST_COUNT:
+            passed = fresh
+        print("after channel-history dedupe:", len(passed))
+    except Exception as exc:
+        print("history dedupe skipped:", exc)
     selected = select_ten(passed, slot)
     if os.environ.get("DRY_RUN") == "1":
         print(re.sub(r"<[^>]+>", "", build_message(selected, len(passed))))
