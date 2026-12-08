@@ -1,26 +1,36 @@
 {
-  "generated_at": "2026-12-08T17:29:24.053916+00:00",
-  "passed": 227,
+  "generated_at": "2026-12-08T17:34:27.885765+00:00",
+  "passed": 230,
   "selected": [
     {
-      "server": "mtproto.online",
+      "server": "envoy1-tel.tunnelwizard.net",
       "port": 443,
-      "ip": "51.75.206.235",
-      "country": "France",
-      "country_code": "FR",
-      "ping_ms": 278,
+      "ip": "23.165.104.135",
+      "country": "United States",
+      "country_code": "US",
+      "ping_ms": 296,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=mtproto.online&port=443&secret=ee139e0ee36150c1ea3bf299796586b5457777772e7674622e7275"
+      "link": "https://t.me/proxy?server=envoy1-tel.tunnelwizard.net&port=443&secret=ee5a59edb6abaa45497b2396a03195c111646172746e6f64652e636f6d"
     },
     {
-      "server": "217.138.215.102",
+      "server": "190.2.144.63",
       "port": 443,
-      "ip": "217.138.215.102",
+      "ip": "190.2.144.63",
       "country": "The Netherlands",
       "country_code": "NL",
-      "ping_ms": 290,
+      "ping_ms": 400,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=217.138.215.102&port=443&secret=ee8357954a3df5c26e32a7b8a7978c3f107777772e636974696c696e6b2e7275"
+      "link": "https://t.me/proxy?server=190.2.144.63&port=443&secret=eea3c15217ac9f487f3a9c2a1cab661ebb7777772e676f6f676c652e636f6d"
+    },
+    {
+      "server": "159.195.209.67",
+      "port": 443,
+      "ip": "159.195.209.67",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 416,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=159.195.209.67&port=443&secret=ee4fb200efee69e1483217f47443884045706574726f766963682e7275"
     },
     {
       "server": "77.68.127.249",
@@ -28,79 +38,69 @@
       "ip": "77.68.127.249",
       "country": "United Kingdom",
       "country_code": "GB",
-      "ping_ms": 317,
+      "ping_ms": 426,
       "kind": "ee",
       "link": "https://t.me/proxy?server=77.68.127.249&port=443&secret=eedc71b3ae61f57a23d2e9d5de575d388f7474742e676f6f646d632e6f7267"
     },
     {
-      "server": "89.127.201.206",
+      "server": "95.179.255.101",
       "port": 443,
-      "ip": "89.127.201.206",
-      "country": "Sweden",
-      "country_code": "SE",
-      "ping_ms": 358,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=89.127.201.206&port=443&secret=ee02ad2cb059cc54486e3499efc3170e2c7777772e617669746f2e7275"
-    },
-    {
-      "server": "srv-nluwze.mtshop.xyz",
-      "port": 443,
-      "ip": "5.222.42.135",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 392,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=srv-nluwze.mtshop.xyz&port=443&secret=ee83fdd427c925534b0b1ecda3c291b906646c2e676f6f676c652e636f6d"
-    },
-    {
-      "server": "speed-speed.co.uk",
-      "port": 443,
-      "ip": "65.109.218.46",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 397,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=speed-speed.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
-    },
-    {
-      "server": "tg.danvork.su",
-      "port": 443,
-      "ip": "166.0.28.182",
+      "ip": "95.179.255.101",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 404,
+      "ping_ms": 427,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=tg.danvork.su&port=443&secret=ee91c2a0aabb2de7154e28b743607b92b074672e64616e766f726b2e7375"
+      "link": "https://t.me/proxy?server=95.179.255.101&port=443&secret=ee7a6047adf345e77b0fcb75c92485211a7777772e6d6f7a696c6c612e6f7267"
     },
     {
-      "server": "redflag.cc.tspu.top",
+      "server": "suodbo.co.uk",
       "port": 443,
-      "ip": "80.47.31.82",
-      "country": "Poland",
-      "country_code": "PL",
-      "ping_ms": 441,
+      "ip": "65.109.218.213",
+      "country": "Finland",
+      "country_code": "FI",
+      "ping_ms": 478,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=redflag.cc.tspu.top&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363"
+      "link": "https://t.me/proxy?server=suodbo.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
     },
     {
-      "server": "drift.heronglade.space",
+      "server": "rudmoain.co.uk",
       "port": 443,
-      "ip": "193.23.212.209",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 442,
+      "ip": "65.109.217.118",
+      "country": "Finland",
+      "country_code": "FI",
+      "ping_ms": 481,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=drift.heronglade.space&port=443&secret=ee6fadbef58a18996e50991bf44461d55f706574726f766963682e7275"
+      "link": "https://t.me/proxy?server=rudmoain.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
     },
     {
-      "server": "ext.telehelp.top",
+      "server": "freeconnect.lol",
+      "port": 443,
+      "ip": "84.252.128.111",
+      "country": "Russia",
+      "country_code": "RU",
+      "ping_ms": 597,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=freeconnect.lol&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275"
+    },
+    {
+      "server": "turbo.telehelp.top",
       "port": 443,
       "ip": "193.23.212.51",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 449,
+      "ping_ms": 611,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=ext.telehelp.top&port=443&secret=eeee6346afab025548078bd2a057243f0f64726976652e676f6f676c652e636f6d"
+      "link": "https://t.me/proxy?server=turbo.telehelp.top&port=443&secret=eec78d031111aa7b447ebde0120598a00664726976652e676f6f676c652e636f6d"
+    },
+    {
+      "server": "191.44.90.11",
+      "port": 443,
+      "ip": "191.44.90.11",
+      "country": "Finland",
+      "country_code": "FI",
+      "ping_ms": 611,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=191.44.90.11&port=443&secret=eef767ebee5708dadc985d58ad6e04560664726976652e676f6f676c652e636f6d"
     }
   ]
 }
