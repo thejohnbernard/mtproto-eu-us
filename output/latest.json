@@ -1,56 +1,46 @@
 {
-  "generated_at": "2026-12-08T19:34:24.806310+00:00",
-  "passed": 223,
+  "generated_at": "2026-12-08T19:39:24.328001+00:00",
+  "passed": 228,
   "selected": [
     {
-      "server": "94.237.5.204",
+      "server": "torobchesho.co.uk",
       "port": 443,
-      "ip": "94.237.5.204",
+      "ip": "172.105.29.124",
+      "country": "Canada",
+      "country_code": "CA",
+      "ping_ms": 297,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=torobchesho.co.uk&port=443&secret=ee5f7ce28a2c4816c6c923dfd4d5630e01746f726f6263686573686f2e636f2e756b"
+    },
+    {
+      "server": "217.138.215.102",
+      "port": 443,
+      "ip": "217.138.215.102",
       "country": "The Netherlands",
       "country_code": "NL",
-      "ping_ms": 451,
+      "ping_ms": 456,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=94.237.5.204&port=443&secret=eee52cb5da0aa1b455398ca3d22b2bd07573332e616d617a6f6e6177732e636f6d"
+      "link": "https://t.me/proxy?server=217.138.215.102&port=443&secret=ee8357954a3df5c26e32a7b8a7978c3f107777772e636974696c696e6b2e7275"
     },
     {
-      "server": "95.179.255.101",
+      "server": "37.114.37.93",
       "port": 443,
-      "ip": "95.179.255.101",
+      "ip": "37.114.37.93",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 454,
+      "ping_ms": 468,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=95.179.255.101&port=443&secret=ee7a6047adf345e77b0fcb75c92485211a7777772e6d6f7a696c6c612e6f7267"
+      "link": "https://t.me/proxy?server=37.114.37.93&port=443&secret=ee100bf723c989ac93cf96a44e108fe87e6769746875622e636f6d"
     },
     {
-      "server": "45.67.217.181",
+      "server": "190.2.144.63",
       "port": 443,
-      "ip": "45.67.217.181",
-      "country": "France",
-      "country_code": "FR",
-      "ping_ms": 495,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=45.67.217.181&port=443&secret=ee3b9d9072bf6fde24084b8f73fc2a13c97777772e636c6f7564666c6172652e636f6d"
-    },
-    {
-      "server": "parts.kemerovo.online",
-      "port": 443,
-      "ip": "64.111.92.168",
+      "ip": "190.2.144.63",
       "country": "The Netherlands",
       "country_code": "NL",
-      "ping_ms": 522,
+      "ping_ms": 471,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=parts.kemerovo.online&port=443&secret=ee1111222233334444555566667777888874342e6d79726b612e6469676974616c"
-    },
-    {
-      "server": "plus.telehelp.top",
-      "port": 443,
-      "ip": "193.23.212.77",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 532,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=plus.telehelp.top&port=443&secret=ee8ab0b621e12d316cde00c994b7802b05706c75732e74656c6568656c702e746f70"
+      "link": "https://t.me/proxy?server=190.2.144.63&port=443&secret=eea3c15217ac9f487f3a9c2a1cab661ebb7777772e676f6f676c652e636f6d"
     },
     {
       "server": "89.127.201.206",
@@ -58,49 +48,59 @@
       "ip": "89.127.201.206",
       "country": "Sweden",
       "country_code": "SE",
-      "ping_ms": 545,
+      "ping_ms": 514,
       "kind": "ee",
       "link": "https://t.me/proxy?server=89.127.201.206&port=443&secret=ee02ad2cb059cc54486e3499efc3170e2c7777772e617669746f2e7275"
     },
     {
-      "server": "srv-anviee.iriririririririr.shop",
+      "server": "suodbo.co.uk",
       "port": 443,
-      "ip": "5.222.62.181",
+      "ip": "65.109.191.23",
       "country": "Finland",
       "country_code": "FI",
       "ping_ms": 545,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=srv-anviee.iriririririririr.shop&port=443&secret=ee4983ba462c49fe3e6d4a9c1b17f7b2e9646c2e676f6f676c652e636f6d"
+      "link": "https://t.me/proxy?server=suodbo.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
     },
     {
-      "server": "rudmoain.co.uk",
+      "server": "135.126.43.249",
       "port": 443,
-      "ip": "65.109.219.20",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 564,
+      "ip": "135.126.43.249",
+      "country": "Poland",
+      "country_code": "PL",
+      "ping_ms": 629,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=rudmoain.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
+      "link": "https://t.me/proxy?server=135.126.43.249&port=443&secret=eeb9164a6d41fac22b4c88cc4c47e93000616e74656e6e612d6d7a742e6c697665"
     },
     {
-      "server": "152.237.230.106",
+      "server": "redflag.cc.tspu.top",
       "port": 443,
-      "ip": "152.237.230.106",
-      "country": "Romania",
-      "country_code": "RO",
-      "ping_ms": 646,
+      "ip": "80.47.31.4",
+      "country": "Poland",
+      "country_code": "PL",
+      "ping_ms": 675,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=152.237.230.106&port=443&secret=eeef830c043276cb791a3998fe2002da6a7570646174652e6d6963726f736f66742e636f6d"
+      "link": "https://t.me/proxy?server=redflag.cc.tspu.top&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363"
     },
     {
-      "server": "violet.kelpmoor.xyz",
+      "server": "violet.ashwren.xyz",
       "port": 443,
-      "ip": "193.23.212.137",
+      "ip": "193.23.212.162",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 665,
+      "ping_ms": 677,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=violet.kelpmoor.xyz&port=443&secret=ee7f5e771494e85b136c03fd8ed176b77b6f7a6f6e2e7275"
+      "link": "https://t.me/proxy?server=violet.ashwren.xyz&port=443&secret=ee6fcf868535df2309ee2f6ea5a6563ef962726f777365722e79616e6465782e7275"
+    },
+    {
+      "server": "visu60.sorrelbay.xyz",
+      "port": 443,
+      "ip": "193.23.212.64",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 681,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=visu60.sorrelbay.xyz&port=443&secret=ee779e9f58a7841578350dfd6d464f462062726f777365722e79616e6465782e7275"
     }
   ]
 }
