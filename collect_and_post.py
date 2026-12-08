@@ -617,6 +617,16 @@ async def main() -> None:
         if not passed:
             print("no proxy passed; nothing posted")
             return
+        # حذف پروکسی‌های پست‌های اخیر کانال تا تکراری نباشند
+        try:
+            hist = await client.get("https://t.me/s/danhiil", timeout=15)
+            posted = set(re.findall(r"server=([0-9.]+)&(?:amp;)?port=(\d+)", hist.text))
+            fresh = [p for p in passed if (p.ip, str(p.port)) not in posted]
+            if len(fresh) >= POST_COUNT:
+                passed = fresh
+            print(f"after channel-history dedupe: {len(passed)}")
+        except Exception as exc:
+            print("history dedupe skipped:", exc)
         slot = int(time.time()) // 300  # چرخش هر پنج دقیقه
         selected = select_ten(passed, slot)
         save_output(passed, selected)
