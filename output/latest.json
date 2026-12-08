@@ -1,26 +1,16 @@
 {
-  "generated_at": "2026-12-08T06:24:23.234198+00:00",
-  "passed": 229,
+  "generated_at": "2026-12-08T06:29:23.767715+00:00",
+  "passed": 236,
   "selected": [
     {
-      "server": "94.237.5.204",
+      "server": "envoy1-tel.tunnelwizard.net",
       "port": 443,
-      "ip": "94.237.5.204",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 419,
+      "ip": "23.165.104.135",
+      "country": "United States",
+      "country_code": "US",
+      "ping_ms": 428,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=94.237.5.204&port=443&secret=eee52cb5da0aa1b455398ca3d22b2bd07573332e616d617a6f6e6177732e636f6d"
-    },
-    {
-      "server": "142.93.38.53",
-      "port": 443,
-      "ip": "142.93.38.53",
-      "country": "United Kingdom",
-      "country_code": "GB",
-      "ping_ms": 422,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=142.93.38.53&port=443&secret=ee3713766cc275f0e2777575fbff5005953134322d39332d33382d35332e73736c69702e696f"
+      "link": "https://t.me/proxy?server=envoy1-tel.tunnelwizard.net&port=443&secret=ee5a59edb6abaa45497b2396a03195c111646172746e6f64652e636f6d"
     },
     {
       "server": "190.2.144.63",
@@ -28,19 +18,19 @@
       "ip": "190.2.144.63",
       "country": "The Netherlands",
       "country_code": "NL",
-      "ping_ms": 436,
+      "ping_ms": 441,
       "kind": "ee",
       "link": "https://t.me/proxy?server=190.2.144.63&port=443&secret=eea3c15217ac9f487f3a9c2a1cab661ebb7777772e676f6f676c652e636f6d"
     },
     {
-      "server": "2.27.12.116",
+      "server": "217.138.215.102",
       "port": 443,
-      "ip": "2.27.12.116",
+      "ip": "217.138.215.102",
       "country": "The Netherlands",
       "country_code": "NL",
-      "ping_ms": 444,
+      "ping_ms": 456,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=2.27.12.116&port=443&secret=ee19130c695cf699d93f5a31ecf380d4426d742e736b6f746f62617a2e7275"
+      "link": "https://t.me/proxy?server=217.138.215.102&port=443&secret=ee8357954a3df5c26e32a7b8a7978c3f107777772e636974696c696e6b2e7275"
     },
     {
       "server": "77.68.127.249",
@@ -48,59 +38,69 @@
       "ip": "77.68.127.249",
       "country": "United Kingdom",
       "country_code": "GB",
-      "ping_ms": 473,
+      "ping_ms": 481,
       "kind": "ee",
       "link": "https://t.me/proxy?server=77.68.127.249&port=443&secret=eedc71b3ae61f57a23d2e9d5de575d388f7474742e676f6f646d632e6f7267"
     },
     {
-      "server": "artist.stereotyper.upborn.teleseryestvheaven.com",
+      "server": "5.231.240.201",
       "port": 443,
-      "ip": "188.40.167.64",
+      "ip": "5.231.240.201",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 517,
+      "ping_ms": 486,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=artist.stereotyper.upborn.teleseryestvheaven.com&port=443&secret=ee73fde7d2db16c799e6a8e203c12e97a2647a656e2e7275"
+      "link": "https://t.me/proxy?server=5.231.240.201&port=443&secret=ee60949de0752f4dfd4cfe0d596197ff6d7777772e6769746875622e636f6d"
     },
     {
-      "server": "89.127.201.206",
+      "server": "79.137.196.223",
       "port": 443,
-      "ip": "89.127.201.206",
-      "country": "Sweden",
-      "country_code": "SE",
-      "ping_ms": 517,
+      "ip": "79.137.196.223",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 498,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=89.127.201.206&port=443&secret=ee02ad2cb059cc54486e3499efc3170e2c7777772e617669746f2e7275"
+      "link": "https://t.me/proxy?server=79.137.196.223&port=443&secret=eeee525b778775d1c3b1e2beb8af08e2017777772e636c6f7564666c6172652e636f6d"
     },
     {
-      "server": "ruby.driftquill.click",
+      "server": "maple.velvetwindow.cc",
       "port": 443,
-      "ip": "193.23.212.30",
+      "ip": "193.23.212.202",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 518,
+      "ping_ms": 506,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=ruby.driftquill.click&port=443&secret=ee2b6eb790d613a1725557ce33b9a87b30786170692e6f7a6f6e2e7275"
+      "link": "https://t.me/proxy?server=maple.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946d61706c652e76656c76657477696e646f772e6363"
     },
     {
-      "server": "prater.shoeblack.sunny.teleseryepinoytv.com",
+      "server": "65.109.218.46",
       "port": 443,
-      "ip": "188.40.167.64",
+      "ip": "65.109.218.46",
+      "country": "Finland",
+      "country_code": "FI",
+      "ping_ms": 533,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=65.109.218.46&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
+    },
+    {
+      "server": "srv-nluwze.mtshop.xyz",
+      "port": 443,
+      "ip": "5.222.42.135",
+      "country": "Finland",
+      "country_code": "FI",
+      "ping_ms": 543,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=srv-nluwze.mtshop.xyz&port=443&secret=ee83fdd427c925534b0b1ecda3c291b906646c2e676f6f676c652e636f6d"
+    },
+    {
+      "server": "petalcinder.heronglade.space",
+      "port": 443,
+      "ip": "193.23.212.7",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 551,
+      "ping_ms": 658,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=prater.shoeblack.sunny.teleseryepinoytv.com&port=443&secret=eedd184c9cc739c88d2c2e9fa110ca6281647a656e2e7275"
-    },
-    {
-      "server": "nyakawai.shop",
-      "port": 443,
-      "ip": "51.250.95.58",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 648,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=nyakawai.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275"
+      "link": "https://t.me/proxy?server=petalcinder.heronglade.space&port=443&secret=ee104dfe5da09d676c233f72e6d8daaef4706574726f766963682e7275"
     }
   ]
 }
