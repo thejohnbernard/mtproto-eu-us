@@ -1,76 +1,76 @@
 {
-  "generated_at": "2026-12-08T00:54:23.905147+00:00",
-  "passed": 261,
+  "generated_at": "2026-12-08T00:59:22.012843+00:00",
+  "passed": 262,
   "selected": [
-    {
-      "server": "envoy1-tel.tunnelwizard.net",
-      "port": 443,
-      "ip": "23.165.104.135",
-      "country": "United States",
-      "country_code": "US",
-      "ping_ms": 369,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=envoy1-tel.tunnelwizard.net&port=443&secret=ee5a59edb6abaa45497b2396a03195c111646172746e6f64652e636f6d"
-    },
     {
       "server": "5.34.181.123",
       "port": 443,
       "ip": "5.34.181.123",
       "country": "The Netherlands",
       "country_code": "NL",
-      "ping_ms": 422,
+      "ping_ms": 249,
       "kind": "ee",
       "link": "https://t.me/proxy?server=5.34.181.123&port=443&secret=ee2768df4356cae0044cde30ec33928cfa7777772e676f6f676c652e636f6d"
     },
     {
-      "server": "kima.rabotaet.online",
+      "server": "94.237.5.204",
       "port": 443,
-      "ip": "23.164.244.235",
-      "country": "United States",
-      "country_code": "US",
-      "ping_ms": 431,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=kima.rabotaet.online&port=443&secret=ee12e7e5f961f258b04af168a1cba6318a6b696d612e7261626f746165742e6f6e6c696e65"
-    },
-    {
-      "server": "190.2.144.63",
-      "port": 443,
-      "ip": "190.2.144.63",
+      "ip": "94.237.5.204",
       "country": "The Netherlands",
       "country_code": "NL",
-      "ping_ms": 440,
+      "ping_ms": 249,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=190.2.144.63&port=443&secret=eea3c15217ac9f487f3a9c2a1cab661ebb7777772e676f6f676c652e636f6d"
+      "link": "https://t.me/proxy?server=94.237.5.204&port=443&secret=eee52cb5da0aa1b455398ca3d22b2bd07573332e616d617a6f6e6177732e636f6d"
     },
     {
-      "server": "manginess.northwestern.pimple.teleseryestv.com",
+      "server": "217.138.215.102",
+      "port": 443,
+      "ip": "217.138.215.102",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 275,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=217.138.215.102&port=443&secret=ee8357954a3df5c26e32a7b8a7978c3f107777772e636974696c696e6b2e7275"
+    },
+    {
+      "server": "mtproto.online",
+      "port": 443,
+      "ip": "193.70.89.157",
+      "country": "France",
+      "country_code": "FR",
+      "ping_ms": 284,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=mtproto.online&port=443&secret=ee139e0ee36150c1ea3bf299796586b5457777772e7674622e7275"
+    },
+    {
+      "server": "159.195.209.67",
+      "port": 443,
+      "ip": "159.195.209.67",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 300,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=159.195.209.67&port=443&secret=ee4fb200efee69e1483217f47443884045706574726f766963682e7275"
+    },
+    {
+      "server": "ethnicity.garbageology.unalienable.teleseryerepaly.com",
       "port": 443,
       "ip": "188.40.167.64",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 462,
+      "ping_ms": 326,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=manginess.northwestern.pimple.teleseryestv.com&port=443&secret=eec6d0feff492259e8e6b8e2bd223b63b0647a656e2e7275"
+      "link": "https://t.me/proxy?server=ethnicity.garbageology.unalienable.teleseryerepaly.com&port=443&secret=eedd3eb34cad64c5cf10dc277942e08750647a656e2e7275"
     },
     {
-      "server": "annexationist.barometrically.rudderpost.pinoywebtv.com",
+      "server": "135.126.43.249",
       "port": 443,
-      "ip": "188.40.167.64",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 462,
+      "ip": "135.126.43.249",
+      "country": "Poland",
+      "country_code": "PL",
+      "ping_ms": 352,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=annexationist.barometrically.rudderpost.pinoywebtv.com&port=443&secret=ee08a86cc796e4874ed8a451a8f7f00964647a656e2e7275"
-    },
-    {
-      "server": "wgram.telehelp.top",
-      "port": 443,
-      "ip": "193.23.212.185",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 516,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=wgram.telehelp.top&port=443&secret=ee6d49313978f53b9900717d9629a6195264726976652e676f6f676c652e636f6d"
+      "link": "https://t.me/proxy?server=135.126.43.249&port=443&secret=eeb9164a6d41fac22b4c88cc4c47e93000616e74656e6e612d6d7a742e6c697665"
     },
     {
       "server": "ru-download.antenna-mzt.live",
@@ -78,29 +78,29 @@
       "ip": "135.126.42.83",
       "country": "Poland",
       "country_code": "PL",
-      "ping_ms": 579,
+      "ping_ms": 355,
       "kind": "ee",
       "link": "https://t.me/proxy?server=ru-download.antenna-mzt.live&port=443&secret=eef97c7439529552d91724a5156037228c72752d646f776e6c6f61642e616e74656e6e612d6d7a742e6c697665"
     },
     {
-      "server": "download.antenna-mzt.live",
+      "server": "rudmoain.co.uk",
       "port": 443,
-      "ip": "135.126.42.83",
-      "country": "Poland",
-      "country_code": "PL",
-      "ping_ms": 624,
+      "ip": "65.109.218.95",
+      "country": "Finland",
+      "country_code": "FI",
+      "ping_ms": 371,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=download.antenna-mzt.live&port=443&secret=ee1c6761642b274970692424d6ee5dc05e646f776e6c6f61642e616e74656e6e612d6d7a742e6c697665"
+      "link": "https://t.me/proxy?server=rudmoain.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
     },
     {
-      "server": "freeconnect.lol",
+      "server": "awd.subaru-volga.com",
       "port": 443,
-      "ip": "51.250.93.110",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 642,
+      "ip": "45.82.160.109",
+      "country": "Luxembourg",
+      "country_code": "LU",
+      "ping_ms": 389,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=freeconnect.lol&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275"
+      "link": "https://t.me/proxy?server=awd.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c"
     }
   ]
 }
