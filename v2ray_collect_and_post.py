@@ -650,7 +650,7 @@ def main():
         hist = _html.unescape(hist)
         def _key(link):
             return link.split("#")[0]
-        posted = {_key(l) for l in re.findall(r"(?:vless|vmess|trojan|ss)://[^<\s\\"]+", hist)}
+        posted = {_key(l) for l in re.findall(r'(?:vless|vmess|trojan|ss)://[^< ]+', hist)}
         fresh = [n for n in passed if _key(n["link"]) not in posted and _key(n["line"]) not in posted]
         if len(fresh) >= POST_COUNT:
             passed = fresh
