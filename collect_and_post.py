@@ -619,12 +619,22 @@ async def main() -> None:
             return
         # حذف پروکسی‌های پست‌های اخیر کانال تا تکراری نباشند
         try:
+            # Channel links are tg://proxy?server=IP&port=PORT&secret=... with & HTML-escaped as &amp;,
+            # and server may be a hostname, not just an IP. Unescape first, match any
+            # server value, and exclude candidates whose resolved IP or server name
+            # was already posted on the same port.
             hist = await client.get("https://t.me/s/danhiil", timeout=15)
-            posted = set(re.findall(r"server=([0-9.]+)&(?:amp;)?port=(\d+)", hist.text))
-            fresh = [p for p in passed if (p.ip, str(p.port)) not in posted]
+            posted = {(unquote(server).strip().rstrip(".").lower(), port) for server, port in
+            re.findall(r"server=([^&\s\"'<>]+)&port=(\d+)", html.unescape(hist.text))}
+            fresh = [
+            p
+            for p in passed
+                if (p.ip, str(p.port)) not in posted
+            and (p.server.strip().rstrip(".").lower(), str(p.port)) not in posted
+            ]
             if len(fresh) >= POST_COUNT:
                 passed = fresh
-            print(f"after channel-history dedupe: {len(passed)}")
+            print(f"after channel-history dedupe: {len(passed)} (posted pairs: {len(posted)})")
         except Exception as exc:
             print("history dedupe skipped:", exc)
         slot = int(time.time()) // 300  # چرخش هر پنج دقیقه
