@@ -1,106 +1,106 @@
 {
-  "generated_at": "2026-12-09T23:04:37.386586+00:00",
-  "passed": 740,
+  "generated_at": "2026-12-09T23:09:38.244857+00:00",
+  "passed": 746,
   "selected": [
     {
-      "server": "37.114.37.93",
+      "server": "connect.lero.one",
       "port": 443,
-      "ip": "37.114.37.93",
+      "ip": "45.86.74.73",
+      "country": "United States",
+      "country_code": "US",
+      "ping_ms": 187,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=connect.lero.one&port=443&secret=ee2f25099ee2913cd5796afa4482c0bca46d2e6265626f6f2e7275"
+    },
+    {
+      "server": "95.179.255.101",
+      "port": 443,
+      "ip": "95.179.255.101",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 277,
+      "ping_ms": 320,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=37.114.37.93&port=443&secret=ee100bf723c989ac93cf96a44e108fe87e6769746875622e636f6d"
+      "link": "https://t.me/proxy?server=95.179.255.101&port=443&secret=ee7a6047adf345e77b0fcb75c92485211a7777772e6d6f7a696c6c612e6f7267"
     },
     {
-      "server": "t1.lava-pro.ru",
+      "server": "max.fastprx.top",
       "port": 443,
-      "ip": "217.60.30.225",
+      "ip": "193.23.213.8",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 292,
+      "ping_ms": 343,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=t1.lava-pro.ru&port=443&secret=eeee8a146043897a2cc8789f98227f3ae774312e6c6176612d70726f2e7275"
+      "link": "https://t.me/proxy?server=max.fastprx.top&port=443&secret=eecfa453767a4b15622b61914eced5705164726976652e676f6f676c652e636f6d"
     },
     {
-      "server": "quackton.life",
+      "server": "irl.firemedia.digital",
       "port": 443,
-      "ip": "94.177.122.180",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 296,
+      "ip": "31.57.158.165",
+      "country": "Latvia",
+      "country_code": "LV",
+      "ping_ms": 373,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=quackton.life&port=443&secret=ee65fc7553a1f5ca8b50b71c015b38722479616e6465782e7275"
+      "link": "https://t.me/proxy?server=irl.firemedia.digital&port=443&secret=eeadd144b0531c1a9f5947e3cb29dc4fd569726c2e666972656d656469612e6469676974616c"
     },
     {
-      "server": "static.antenna-mzt.live",
-      "port": 443,
-      "ip": "135.126.43.38",
-      "country": "Poland",
-      "country_code": "PL",
-      "ping_ms": 380,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=static.antenna-mzt.live&port=443&secret=ee5a42e3752e724f2fdae9c117e7f076fe73746f72652e737465616d706f77657265642e636f6d"
-    },
-    {
-      "server": "fig.velvetwindow.cc",
+      "server": "ruby.paperteapot.com",
       "port": 443,
       "ip": "193.23.212.237",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 430,
+      "ping_ms": 429,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=fig.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946669672e76656c76657477696e646f772e6363"
+      "link": "https://t.me/proxy?server=ruby.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94727562792e7061706572746561706f742e636f6d"
     },
     {
-      "server": "photon.paperteapot.com",
+      "server": "n391810.tidalcache.com",
+      "port": 443,
+      "ip": "89.125.79.162",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 429,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=n391810.tidalcache.com&port=443&secret=ee5c89ab20266ce759f96a0745b63d7cdf656467652e746964616c63616368652e636f6d"
+    },
+    {
+      "server": "birch.velvetwindow.cc",
       "port": 443,
       "ip": "193.23.212.237",
       "country": "Germany",
       "country_code": "DE",
       "ping_ms": 431,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=photon.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9470686f746f6e2e7061706572746561706f742e636f6d"
+      "link": "https://t.me/proxy?server=birch.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9462697263682e76656c76657477696e646f772e6363"
     },
     {
-      "server": "helix.paperteapot.com",
+      "server": "opal.velvetwindow.cc",
       "port": 443,
       "ip": "193.23.212.237",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 431,
+      "ping_ms": 433,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=helix.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9468656c69782e7061706572746561706f742e636f6d"
+      "link": "https://t.me/proxy?server=opal.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946f70616c2e76656c76657477696e646f772e6363"
     },
     {
-      "server": "light.paperteapot.com",
+      "server": "oasis.paperteapot.com",
       "port": 443,
       "ip": "193.23.212.237",
       "country": "Germany",
       "country_code": "DE",
       "ping_ms": 435,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=light.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946c696768742e7061706572746561706f742e636f6d"
+      "link": "https://t.me/proxy?server=oasis.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946f617369732e7061706572746561706f742e636f6d"
     },
     {
-      "server": "pebble.paperteapot.com",
+      "server": "redflag.yazaebalsyadelatproxy.co.uk",
       "port": 443,
-      "ip": "193.23.212.237",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 436,
+      "ip": "80.47.31.89",
+      "country": "Poland",
+      "country_code": "PL",
+      "ping_ms": 435,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=pebble.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94706562626c652e7061706572746561706f742e636f6d"
-    },
-    {
-      "server": "ottercedar.velvetwindow.cc",
-      "port": 443,
-      "ip": "193.23.212.237",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 437,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=ottercedar.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946f7474657263656461722e76656c76657477696e646f772e6363"
+      "link": "https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.co.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a7a616562616c73796164656c617470726f78792e636f2e756b"
     }
   ]
 }
