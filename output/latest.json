@@ -1,76 +1,36 @@
 {
-  "generated_at": "2026-12-09T04:29:27.980812+00:00",
-  "passed": 250,
+  "generated_at": "2026-12-09T04:34:25.934580+00:00",
+  "passed": 252,
   "selected": [
     {
-      "server": "jtproxy.life",
+      "server": "85.17.89.193",
       "port": 443,
-      "ip": "94.177.122.253",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 447,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=jtproxy.life&port=443&secret=eef0050d30441bab41f60acae779df0c40766473696e612e7275"
-    },
-    {
-      "server": "envoy1-tel.tunnelwizard.net",
-      "port": 443,
-      "ip": "23.165.104.135",
-      "country": "United States",
-      "country_code": "US",
-      "ping_ms": 447,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=envoy1-tel.tunnelwizard.net&port=443&secret=ee5a59edb6abaa45497b2396a03195c111646172746e6f64652e636f6d"
-    },
-    {
-      "server": "217.138.215.102",
-      "port": 443,
-      "ip": "217.138.215.102",
+      "ip": "85.17.89.193",
       "country": "The Netherlands",
       "country_code": "NL",
-      "ping_ms": 482,
+      "ping_ms": 339,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=217.138.215.102&port=443&secret=ee8357954a3df5c26e32a7b8a7978c3f107777772e636974696c696e6b2e7275"
+      "link": "https://t.me/proxy?server=85.17.89.193&port=443&secret=ee76f6583e6b509d946c56287a9ca59dc362726f7773696e672e79616e6465782e636f6d"
     },
     {
-      "server": "po.lock1.app",
+      "server": "190.2.144.63",
       "port": 443,
-      "ip": "104.253.74.178",
-      "country": "United States",
-      "country_code": "US",
-      "ping_ms": 504,
+      "ip": "190.2.144.63",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 344,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=po.lock1.app&port=443&secret=ee1c770940ea7b3d67be7ecd6e24b8ca54706574726f766963682e7275"
+      "link": "https://t.me/proxy?server=190.2.144.63&port=443&secret=eea3c15217ac9f487f3a9c2a1cab661ebb7777772e676f6f676c652e636f6d"
     },
     {
-      "server": "cdn.powertull.it.com",
+      "server": "shared2.ddproxy.xyz",
       "port": 443,
-      "ip": "212.80.221.87",
-      "country": "Ireland",
-      "country_code": "IE",
-      "ping_ms": 515,
+      "ip": "185.196.117.124",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 359,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=cdn.powertull.it.com&port=443&secret=eec08f41ba2df2dcea1ab1a269278b3b8c63646e2e706f77657274756c6c2e69742e636f6d"
-    },
-    {
-      "server": "boxwood.calash.saveloy.wowteleserye.com",
-      "port": 443,
-      "ip": "188.40.167.64",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 525,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=boxwood.calash.saveloy.wowteleserye.com&port=443&secret=ee60e9f1a0f3ead71d8a1acf875e9c32a3647a656e2e7275"
-    },
-    {
-      "server": "abstemious.impeded.rotterdam.pilipinoteleserye.com",
-      "port": 443,
-      "ip": "188.40.167.64",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 526,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=abstemious.impeded.rotterdam.pilipinoteleserye.com&port=443&secret=eebb3723cc058b9df1acaa96371c46f494647a656e2e7275"
+      "link": "https://t.me/proxy?server=shared2.ddproxy.xyz&port=443&secret=eedddddddddddddddddddddddddddddddd6d2e6265626f6f2e7275"
     },
     {
       "server": "barsik.subaru-volga.com",
@@ -78,9 +38,49 @@
       "ip": "185.188.146.143",
       "country": "Luxembourg",
       "country_code": "LU",
-      "ping_ms": 548,
+      "ping_ms": 395,
       "kind": "ee",
       "link": "https://t.me/proxy?server=barsik.subaru-volga.com&port=443&secret=ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c"
+    },
+    {
+      "server": "82.40.62.158",
+      "port": 443,
+      "ip": "82.40.62.158",
+      "country": "Poland",
+      "country_code": "PL",
+      "ping_ms": 399,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=82.40.62.158&port=443&secret=ee4e25d77817dc8e6a61bbcd5c7c9713b87777772e636c6f7564666c6172652e636f6d"
+    },
+    {
+      "server": "sensitizer.unparted.upscale.gmateleserye.com",
+      "port": 443,
+      "ip": "188.40.167.64",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 438,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=sensitizer.unparted.upscale.gmateleserye.com&port=443&secret=eec7aee1f820ac1fc748444dfe1bc8132b647a656e2e7275"
+    },
+    {
+      "server": "boxwood.calash.saveloy.wowteleserye.com",
+      "port": 443,
+      "ip": "188.40.167.64",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 449,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=boxwood.calash.saveloy.wowteleserye.com&port=443&secret=ee60e9f1a0f3ead71d8a1acf875e9c32a3647a656e2e7275"
+    },
+    {
+      "server": "ru-download.antenna-mzt.live",
+      "port": 443,
+      "ip": "135.126.42.132",
+      "country": "Poland",
+      "country_code": "PL",
+      "ping_ms": 486,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=ru-download.antenna-mzt.live&port=443&secret=eef97c7439529552d91724a5156037228c72752d646f776e6c6f61642e616e74656e6e612d6d7a742e6c697665"
     },
     {
       "server": "152.237.230.108",
@@ -88,19 +88,19 @@
       "ip": "152.237.230.108",
       "country": "Romania",
       "country_code": "RO",
-      "ping_ms": 563,
+      "ping_ms": 492,
       "kind": "ee",
       "link": "https://t.me/proxy?server=152.237.230.108&port=443&secret=eeafd1da8408f644efc27dcc2423806c1c7570646174652e6d6963726f736f66742e636f6d"
     },
     {
-      "server": "parts.kemerovo.online",
+      "server": "neka18.ashwren.xyz",
       "port": 443,
-      "ip": "193.149.129.7",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 610,
+      "ip": "193.23.212.70",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 525,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=parts.kemerovo.online&port=443&secret=ee1111222233334444555566667777888874342e6d79726b612e6469676974616c"
+      "link": "https://t.me/proxy?server=neka18.ashwren.xyz&port=443&secret=ee0a3c55c05f348a0fc2c17b373f9a9157786170692e6f7a6f6e2e7275"
     }
   ]
 }
