@@ -1,106 +1,106 @@
 {
-  "generated_at": "2026-12-09T23:49:49.386418+00:00",
-  "passed": 739,
+  "generated_at": "2026-12-09T23:54:44.164119+00:00",
+  "passed": 731,
   "selected": [
     {
-      "server": "torobchesho.co.uk",
+      "server": "he.67.mtproto.ru",
       "port": 443,
-      "ip": "172.105.29.124",
-      "country": "Canada",
-      "country_code": "CA",
-      "ping_ms": 255,
+      "ip": "149.202.227.152",
+      "country": "France",
+      "country_code": "FR",
+      "ping_ms": 468,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=torobchesho.co.uk&port=443&secret=ee5f7ce28a2c4816c6c923dfd4d5630e01746f726f6263686573686f2e636f2e756b"
+      "link": "https://t.me/proxy?server=he.67.mtproto.ru&port=443&secret=ee2111222233334444555566667777888862726f777365722e79616e6465782e636f6d"
     },
     {
-      "server": "as.mkim.click",
-      "port": 443,
-      "ip": "23.164.244.147",
-      "country": "United States",
-      "country_code": "US",
-      "ping_ms": 448,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=as.mkim.click&port=443&secret=ee2dfa3526fc70b7abd7a09eade6ccea1f61732e6d6b696d2e636c69636b"
-    },
-    {
-      "server": "exp.proxy.digitalresistance.dog",
-      "port": 443,
-      "ip": "194.221.184.3",
-      "country": "United Kingdom",
-      "country_code": "GB",
-      "ping_ms": 479,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=exp.proxy.digitalresistance.dog&port=443&secret=eed41d8cd98f00b204e9800998ecf8322e7777772e676f6f676c652e636f6d"
-    },
-    {
-      "server": "crocus.ostrogoth.pediment.pinoyteleseryeonline.com",
+      "server": "naturalistic.receptacle.sternutator.teleseryetvreplay.com",
       "port": 443,
       "ip": "188.40.167.64",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 526,
+      "ping_ms": 486,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=crocus.ostrogoth.pediment.pinoyteleseryeonline.com&port=443&secret=ee8c97ed759de7fecd4028237e8639fa6a647a656e2e7275"
+      "link": "https://t.me/proxy?server=naturalistic.receptacle.sternutator.teleseryetvreplay.com&port=443&secret=eeb66c9ff483d807e9f811a41f31dd0b59647a656e2e7275"
     },
     {
-      "server": "rudmoain.co.uk",
+      "server": "ykima.davay.click",
       "port": 443,
-      "ip": "65.109.219.20",
+      "ip": "23.164.244.147",
+      "country": "United States",
+      "country_code": "US",
+      "ping_ms": 516,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=ykima.davay.click&port=443&secret=ee06dfdbdf271bab18c6b606484c237384796b696d612e64617661792e636c69636b"
+    },
+    {
+      "server": "valley.kelpmoor.xyz",
+      "port": 443,
+      "ip": "193.23.213.48",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 518,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=valley.kelpmoor.xyz&port=443&secret=eea82a786ec952abcb4fe6929c6263cce3617669746f2e7275"
+    },
+    {
+      "server": "viny19.kelpmoor.xyz",
+      "port": 443,
+      "ip": "193.23.213.48",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 523,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=viny19.kelpmoor.xyz&port=443&secret=ee71184e2ac505ed5840dd5a00da3318f36f7a6f6e2e7275"
+    },
+    {
+      "server": "tg8.lava-pro.ru",
+      "port": 443,
+      "ip": "191.217.252.28",
       "country": "Finland",
       "country_code": "FI",
-      "ping_ms": 533,
+      "ping_ms": 525,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=rudmoain.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
+      "link": "https://t.me/proxy?server=tg8.lava-pro.ru&port=443&secret=eef03739c4c35cebd9fb87e4508b98d5f07467382e6c6176612d70726f2e7275"
     },
     {
-      "server": "proxtstar.live",
+      "server": "apple.salamcloud.net",
       "port": 443,
-      "ip": "81.26.182.177",
+      "ip": "65.109.184.171",
+      "country": "Finland",
+      "country_code": "FI",
+      "ping_ms": 570,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=apple.salamcloud.net&port=443&secret=eed4a3eba2048f3cca4da991e0e4707ba3636c6f7564636f6e766572742e636f6d"
+    },
+    {
+      "server": "193.163.203.247",
+      "port": 443,
+      "ip": "193.163.203.247",
       "country": "Russia",
       "country_code": "RU",
-      "ping_ms": 653,
+      "ping_ms": 596,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=proxtstar.live&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275"
+      "link": "https://t.me/proxy?server=193.163.203.247&port=443&secret=eeedc92b816769e7ca95e42be4ae45eac53139332e31"
     },
     {
-      "server": "www.tgda.best",
+      "server": "www.zone51.website",
       "port": 443,
       "ip": "162.252.199.138",
       "country": "The Netherlands",
       "country_code": "NL",
-      "ping_ms": 657,
+      "ping_ms": 644,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=www.tgda.best&port=443&secret=ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374"
+      "link": "https://t.me/proxy?server=www.zone51.website&port=443&secret=ee3c3e7fd2980e2b3c5d8ffaf8bf4caffa7777772e7a6f6e6535312e77656273697465"
     },
     {
-      "server": "freeconnect.lol",
+      "server": "nyakawai.shop",
       "port": 443,
-      "ip": "51.250.64.85",
+      "ip": "46.21.247.31",
       "country": "Russia",
       "country_code": "RU",
-      "ping_ms": 661,
+      "ping_ms": 657,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=freeconnect.lol&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275"
-    },
-    {
-      "server": "delta.paperteapot.com",
-      "port": 443,
-      "ip": "193.23.212.237",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 678,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=delta.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9464656c74612e7061706572746561706f742e636f6d"
-    },
-    {
-      "server": "grovewillow.paperteapot.com",
-      "port": 443,
-      "ip": "193.23.212.237",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 678,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=grovewillow.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9467726f766577696c6c6f772e7061706572746561706f742e636f6d"
+      "link": "https://t.me/proxy?server=nyakawai.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275"
     }
   ]
 }
