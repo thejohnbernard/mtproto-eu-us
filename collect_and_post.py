@@ -661,7 +661,7 @@ async def main() -> None:
             # was already posted on the same port.
             hist = await client.get("https://t.me/s/danhiil", timeout=15)
             posted = {(unquote(server).strip().rstrip(".").lower(), port) for server, port in
-            re.findall(r"server=([^&\s\"'<>]+)&port=(\d+)", html.unescape(hist.text))}
+            re.findall(r"server=([^&\s\"'<>]+)&(?:amp;)*port=(\d+)", html.unescape(html.unescape(html.unescape(hist.text))))}
             fresh = [
             p
             for p in passed
