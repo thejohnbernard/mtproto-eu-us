@@ -1,56 +1,46 @@
 {
-  "generated_at": "2026-12-09T12:49:31.406506+00:00",
-  "passed": 251,
+  "generated_at": "2026-12-09T12:54:24.203131+00:00",
+  "passed": 247,
   "selected": [
     {
-      "server": "94.237.5.204",
+      "server": "mtproto.online",
       "port": 443,
-      "ip": "94.237.5.204",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 432,
+      "ip": "57.129.189.186",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "ping_ms": 420,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=94.237.5.204&port=443&secret=eee52cb5da0aa1b455398ca3d22b2bd07573332e616d617a6f6e6177732e636f6d"
+      "link": "https://t.me/proxy?server=mtproto.online&port=443&secret=ee139e0ee36150c1ea3bf299796586b5457777772e7674622e7275"
     },
     {
-      "server": "85.17.89.193",
+      "server": "45.67.217.181",
       "port": 443,
-      "ip": "85.17.89.193",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 458,
+      "ip": "45.67.217.181",
+      "country": "France",
+      "country_code": "FR",
+      "ping_ms": 448,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=85.17.89.193&port=443&secret=ee76f6583e6b509d946c56287a9ca59dc362726f7773696e672e79616e6465782e636f6d"
+      "link": "https://t.me/proxy?server=45.67.217.181&port=443&secret=ee3b9d9072bf6fde24084b8f73fc2a13c97777772e636c6f7564666c6172652e636f6d"
     },
     {
-      "server": "95.179.255.101",
+      "server": "77.68.127.249",
       "port": 443,
-      "ip": "95.179.255.101",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 463,
+      "ip": "77.68.127.249",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "ping_ms": 467,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=95.179.255.101&port=443&secret=ee7a6047adf345e77b0fcb75c92485211a7777772e6d6f7a696c6c612e6f7267"
+      "link": "https://t.me/proxy?server=77.68.127.249&port=443&secret=eedc71b3ae61f57a23d2e9d5de575d388f7474742e676f6f646d632e6f7267"
     },
     {
-      "server": "barsik.subaru-volga.com",
+      "server": "89.127.201.206",
       "port": 443,
-      "ip": "109.61.125.214",
-      "country": "Luxembourg",
-      "country_code": "LU",
-      "ping_ms": 507,
+      "ip": "89.127.201.206",
+      "country": "Sweden",
+      "country_code": "SE",
+      "ping_ms": 494,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=barsik.subaru-volga.com&port=443&secret=ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c"
-    },
-    {
-      "server": "suodbo.co.uk",
-      "port": 443,
-      "ip": "65.109.191.23",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 554,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=suodbo.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
+      "link": "https://t.me/proxy?server=89.127.201.206&port=443&secret=ee02ad2cb059cc54486e3499efc3170e2c7777772e617669746f2e7275"
     },
     {
       "server": "srv-nluwze.mtshop.xyz",
@@ -58,49 +48,59 @@
       "ip": "5.222.42.135",
       "country": "Finland",
       "country_code": "FI",
-      "ping_ms": 590,
+      "ping_ms": 517,
       "kind": "ee",
       "link": "https://t.me/proxy?server=srv-nluwze.mtshop.xyz&port=443&secret=ee83fdd427c925534b0b1ecda3c291b906646c2e676f6f676c652e636f6d"
     },
     {
-      "server": "135.126.43.249",
+      "server": "2.27.12.116",
       "port": 443,
-      "ip": "135.126.43.249",
-      "country": "Poland",
-      "country_code": "PL",
-      "ping_ms": 594,
+      "ip": "2.27.12.116",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 568,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=135.126.43.249&port=443&secret=eeb9164a6d41fac22b4c88cc4c47e93000616e74656e6e612d6d7a742e6c697665"
+      "link": "https://t.me/proxy?server=2.27.12.116&port=443&secret=ee19130c695cf699d93f5a31ecf380d4426d742e736b6f746f62617a2e7275"
     },
     {
-      "server": "152.237.230.106",
+      "server": "manginess.northwestern.pimple.teleseryestv.com",
       "port": 443,
-      "ip": "152.237.230.106",
-      "country": "Romania",
-      "country_code": "RO",
-      "ping_ms": 597,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=152.237.230.106&port=443&secret=eeef830c043276cb791a3998fe2002da6a7570646174652e6d6963726f736f66742e636f6d"
-    },
-    {
-      "server": "thunder.heronglade.space",
-      "port": 443,
-      "ip": "193.23.213.135",
+      "ip": "188.40.167.64",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 679,
+      "ping_ms": 583,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=thunder.heronglade.space&port=443&secret=eecb583feec28443b065f8a1f3df502eea786170692e6f7a6f6e2e7275"
+      "link": "https://t.me/proxy?server=manginess.northwestern.pimple.teleseryestv.com&port=443&secret=eec6d0feff492259e8e6b8e2bd223b63b0647a656e2e7275"
     },
     {
-      "server": "gapolo64.kelpmoor.xyz",
+      "server": "151.248.116.149",
+      "port": 443,
+      "ip": "151.248.116.149",
+      "country": "Russia",
+      "country_code": "RU",
+      "ping_ms": 644,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=151.248.116.149&port=443&secret=ee00d85706e58f9b5ead3b6c8a08d984df636c6f75642e6d61696c2e7275"
+    },
+    {
+      "server": "slatebay.ashwren.xyz",
+      "port": 443,
+      "ip": "193.23.213.54",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 655,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=slatebay.ashwren.xyz&port=443&secret=ee4744890f29a9d82cf4673d7fed152ea06f7a6f6e2e7275"
+    },
+    {
+      "server": "logapo72.kelpmoor.xyz",
       "port": 443,
       "ip": "193.23.212.87",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 685,
+      "ping_ms": 663,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=gapolo64.kelpmoor.xyz&port=443&secret=eefa048bc9fcc498244c3c7c8b2c2388d562726f777365722e79616e6465782e7275"
+      "link": "https://t.me/proxy?server=logapo72.kelpmoor.xyz&port=443&secret=ee2ad112aa3c927eb2ebec44fd1733cc496f7a6f6e2e7275"
     }
   ]
 }
