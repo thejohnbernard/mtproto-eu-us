@@ -704,7 +704,7 @@ def main():
         print(re.sub(r"<[^>]+>", "", build_message(selected, len(passed))))
         return 0
     wait = 900 - (int(time.time()) % 900)
-    if wait < 900:
+    if wait <= 120:  # missed boundary: post now instead of waiting a full cycle
         print(f"waiting {wait}s for round quarter")
         time.sleep(wait)
     post_to_channel(build_message(selected, len(passed)))
