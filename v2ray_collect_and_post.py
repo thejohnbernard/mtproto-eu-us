@@ -32,6 +32,49 @@ SOURCES = [
     "https://raw.githubusercontent.com/freefq/free/master/v2",
     "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
     "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/all",
+    "https://t.me/s/FreakConfig",
+    "https://t.me/s/networknim",
+    "https://t.me/s/MsV2ray",
+    "https://t.me/s/foxrayiran",
+    "https://t.me/s/DailyV2RY",
+    "https://t.me/s/EliV2ray",
+    "https://t.me/s/ServerNett",
+    "https://t.me/s/proxystore11",
+    "https://t.me/s/v2rayng_fa2",
+    "https://t.me/s/v2rayng_org",
+    "https://t.me/s/V2rayNGvpni",
+    "https://t.me/s/v2rayNG_VPNN",
+    "https://t.me/s/FreeVlessVpn",
+    "https://t.me/s/vmess_vless_v2rayng",
+    "https://t.me/s/PrivateVPNs",
+    "https://t.me/s/vmessiran",
+    "https://t.me/s/Outline_Vpn",
+    "https://t.me/s/V2rayNG3",
+    "https://t.me/s/napsternetv_config",
+    "https://t.me/s/V2Ray_FreedomIran",
+    "https://t.me/s/v2ray_for_free",
+    "https://t.me/s/configV2rayForFree",
+    "https://t.me/s/FreeV2rays",
+    "https://t.me/s/DigiV2ray",
+    "https://t.me/s/freev2rayssr",
+    "https://t.me/s/v2rayn_server",
+    "https://t.me/s/Shadowlinkserverr",
+    "https://t.me/s/V2RAY_NEW",
+    "https://t.me/s/v2RayChannel",
+    "https://t.me/s/configV2rayNG",
+    "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/HEAD/sub/sub_merge.txt",
+    "https://raw.githubusercontent.com/Argh94/Proxy-List/HEAD/All_Config.txt",
+    "https://raw.githubusercontent.com/Surfboardv2ray/TGParse/HEAD/configtg.txt",
+    "https://raw.githubusercontent.com/Kwinshadow/TelegramV2rayCollector/HEAD/sublinks/mix.txt",
+    "https://raw.githubusercontent.com/MhdiTaheri/V2rayCollector/HEAD/sub/mix",
+    "https://raw.githubusercontent.com/ALIILAPRO/v2rayNG-Config/HEAD/server.txt",
+    "https://raw.githubusercontent.com/lagzian/SS-Collector/HEAD/subscription-all.txt",
+    "https://raw.githubusercontent.com/Epodonios/v2ray-configs/HEAD/All_Configs_Sub.txt",
+    "https://raw.githubusercontent.com/V2rayRoot/V2RayConfig/HEAD/Config/vless.txt",
+    "https://raw.githubusercontent.com/snakem982/proxypool/HEAD/source/v2ray-2.txt",
+    "https://raw.githubusercontent.com/Leon406/SubCrawler/HEAD/sub/subs.txt",
+    "https://raw.githubusercontent.com/free18/v2ray/HEAD/v.txt",
+    "https://raw.githubusercontent.com/free-nodes/v2rayfree/HEAD/sub",
 ]
 POST_COUNT = 10
 MAX_PER_COUNTRY = 3
@@ -652,8 +695,7 @@ def main():
             return link.split("#")[0]
         posted = {_key(l) for l in re.findall(r'(?:vless|vmess|trojan|ss)://[^< ]+', hist)}
         fresh = [n for n in passed if _key(n["link"]) not in posted and _key(n["line"]) not in posted]
-        if len(fresh) >= POST_COUNT:
-            passed = fresh
+        passed = fresh
         print("after channel-history dedupe:", len(passed))
     except Exception as exc:
         print("history dedupe skipped:", exc)
