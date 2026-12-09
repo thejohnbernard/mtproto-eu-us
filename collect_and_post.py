@@ -632,8 +632,7 @@ async def main() -> None:
                 if (p.ip, str(p.port)) not in posted
             and (p.server.strip().rstrip(".").lower(), str(p.port)) not in posted
             ]
-            if len(fresh) >= POST_COUNT:
-                passed = fresh
+            passed = fresh
             print(f"after channel-history dedupe: {len(passed)} (posted pairs: {len(posted)})")
         except Exception as exc:
             print("history dedupe skipped:", exc)
