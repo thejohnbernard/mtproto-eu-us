@@ -682,7 +682,7 @@ async def main() -> None:
             return
         # صبر تا دقیقه رند بعدی تا پست سر ساعت رند بیاید
         wait = 300 - (int(time.time()) % 300)
-        if wait < 300:
+        if wait <= 90:  # missed boundary: post now instead of waiting a full cycle
             print(f"waiting {wait}s for round minute")
             await asyncio.sleep(wait)
         message = build_message(selected, len(passed))
