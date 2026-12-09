@@ -1,106 +1,106 @@
 {
-  "generated_at": "2026-12-09T02:29:24.270797+00:00",
-  "passed": 239,
+  "generated_at": "2026-12-09T02:34:22.195180+00:00",
+  "passed": 245,
   "selected": [
     {
-      "server": "217.138.215.102",
+      "server": "5.34.181.123",
       "port": 443,
-      "ip": "217.138.215.102",
+      "ip": "5.34.181.123",
       "country": "The Netherlands",
       "country_code": "NL",
-      "ping_ms": 446,
+      "ping_ms": 260,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=217.138.215.102&port=443&secret=ee8357954a3df5c26e32a7b8a7978c3f107777772e636974696c696e6b2e7275"
+      "link": "https://t.me/proxy?server=5.34.181.123&port=443&secret=ee2768df4356cae0044cde30ec33928cfa7777772e676f6f676c652e636f6d"
     },
     {
-      "server": "po.lock1.app",
+      "server": "190.2.144.63",
       "port": 443,
-      "ip": "104.253.74.178",
-      "country": "United States",
-      "country_code": "US",
-      "ping_ms": 452,
+      "ip": "190.2.144.63",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 279,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=po.lock1.app&port=443&secret=ee1c770940ea7b3d67be7ecd6e24b8ca54706574726f766963682e7275"
+      "link": "https://t.me/proxy?server=190.2.144.63&port=443&secret=eea3c15217ac9f487f3a9c2a1cab661ebb7777772e676f6f676c652e636f6d"
     },
     {
-      "server": "159.195.209.67",
+      "server": "2.27.12.116",
       "port": 443,
-      "ip": "159.195.209.67",
+      "ip": "2.27.12.116",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 303,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=2.27.12.116&port=443&secret=ee19130c695cf699d93f5a31ecf380d4426d742e736b6f746f62617a2e7275"
+    },
+    {
+      "server": "intercom.mope.stoppage.teleseryestv.com",
+      "port": 443,
+      "ip": "188.40.167.64",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 478,
+      "ping_ms": 333,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=159.195.209.67&port=443&secret=ee4fb200efee69e1483217f47443884045706574726f766963682e7275"
+      "link": "https://t.me/proxy?server=intercom.mope.stoppage.teleseryestv.com&port=443&secret=eee9b3d6538064741ec64e9611e309065a647a656e2e7275"
     },
     {
-      "server": "yastatic.co.uk",
+      "server": "barsik.subaru-volga.com",
       "port": 443,
-      "ip": "103.23.61.39",
-      "country": "Spain",
-      "country_code": "ES",
-      "ping_ms": 497,
+      "ip": "185.188.146.143",
+      "country": "Luxembourg",
+      "country_code": "LU",
+      "ping_ms": 334,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=yastatic.co.uk&port=443&secret=ee4d529b445ca1cfa716b340ef99877570727a796d68702e79617374617469632e6e6574"
+      "link": "https://t.me/proxy?server=barsik.subaru-volga.com&port=443&secret=ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c"
     },
     {
-      "server": "89.127.201.206",
+      "server": "rudmoain.co.uk",
       "port": 443,
-      "ip": "89.127.201.206",
-      "country": "Sweden",
-      "country_code": "SE",
-      "ping_ms": 516,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=89.127.201.206&port=443&secret=ee02ad2cb059cc54486e3499efc3170e2c7777772e617669746f2e7275"
-    },
-    {
-      "server": "srv-anviee.iriririririririr.shop",
-      "port": 443,
-      "ip": "5.222.62.181",
+      "ip": "65.109.219.20",
       "country": "Finland",
       "country_code": "FI",
-      "ping_ms": 573,
+      "ping_ms": 387,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=srv-anviee.iriririririririr.shop&port=443&secret=ee4983ba462c49fe3e6d4a9c1b17f7b2e9646c2e676f6f676c652e636f6d"
+      "link": "https://t.me/proxy?server=rudmoain.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
     },
     {
-      "server": "parts.kemerovo.online",
+      "server": "135.126.43.249",
       "port": 443,
-      "ip": "193.149.129.7",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 582,
+      "ip": "135.126.43.249",
+      "country": "Poland",
+      "country_code": "PL",
+      "ping_ms": 391,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=parts.kemerovo.online&port=443&secret=ee1111222233334444555566667777888874342e6d79726b612e6469676974616c"
+      "link": "https://t.me/proxy?server=135.126.43.249&port=443&secret=eeb9164a6d41fac22b4c88cc4c47e93000616e74656e6e612d6d7a742e6c697665"
     },
     {
-      "server": "freeconnect.lol",
+      "server": "151.248.116.149",
       "port": 443,
-      "ip": "84.201.133.234",
+      "ip": "151.248.116.149",
       "country": "Russia",
       "country_code": "RU",
-      "ping_ms": 623,
+      "ping_ms": 435,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=freeconnect.lol&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275"
+      "link": "https://t.me/proxy?server=151.248.116.149&port=443&secret=ee00d85706e58f9b5ead3b6c8a08d984df636c6f75642e6d61696c2e7275"
     },
     {
-      "server": "medium.telehelp.top",
+      "server": "dew.ashwren.xyz",
       "port": 443,
-      "ip": "193.23.212.192",
+      "ip": "193.23.212.104",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 660,
+      "ping_ms": 451,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=medium.telehelp.top&port=443&secret=eeea7500a9c0f0ea17067f675842aeb1cb6d656469756d2e74656c6568656c702e746f70"
+      "link": "https://t.me/proxy?server=dew.ashwren.xyz&port=443&secret=ee6fcf868535df2309ee2f6ea5a6563ef9786170692e6f7a6f6e2e7275"
     },
     {
-      "server": "bamboohollow.heronglade.space",
+      "server": "spring.heronglade.space",
       "port": 443,
       "ip": "193.23.212.217",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 663,
+      "ping_ms": 455,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=bamboohollow.heronglade.space&port=443&secret=eecb583feec28443b065f8a1f3df502eea786170692e6f7a6f6e2e7275"
+      "link": "https://t.me/proxy?server=spring.heronglade.space&port=443&secret=ee6fadbef58a18996e50991bf44461d55f786170692e6f7a6f6e2e7275"
     }
   ]
 }
