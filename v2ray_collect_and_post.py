@@ -690,7 +690,7 @@ def main():
     try:
         import urllib.request, html as _html
         hist = urllib.request.urlopen("https://t.me/s/danhiil", timeout=15).read().decode("utf-8", "ignore")
-        hist = _html.unescape(hist)
+        hist = _html.unescape(_html.unescape(_html.unescape(hist)))  # channel HTML double-escapes & as &amp;amp;
         def _key(link):
             return link.split("#")[0]
         posted = {_key(l) for l in re.findall(r'(?:vless|vmess|trojan|ss)://[^< ]+', hist)}
