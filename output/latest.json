@@ -1,16 +1,36 @@
 {
-  "generated_at": "2026-12-09T12:19:21.787099+00:00",
-  "passed": 250,
+  "generated_at": "2026-12-09T12:24:27.738865+00:00",
+  "passed": 255,
   "selected": [
     {
-      "server": "85.17.89.193",
+      "server": "envoy1-tel.tunnelwizard.net",
       "port": 443,
-      "ip": "85.17.89.193",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 314,
+      "ip": "23.165.104.135",
+      "country": "United States",
+      "country_code": "US",
+      "ping_ms": 347,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=85.17.89.193&port=443&secret=ee76f6583e6b509d946c56287a9ca59dc362726f7773696e672e79616e6465782e636f6d"
+      "link": "https://t.me/proxy?server=envoy1-tel.tunnelwizard.net&port=443&secret=ee5a59edb6abaa45497b2396a03195c111646172746e6f64652e636f6d"
+    },
+    {
+      "server": "139.162.185.240",
+      "port": 443,
+      "ip": "139.162.185.240",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 398,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=139.162.185.240&port=443&secret=ee0c19d0d9e710accc359cdc2b1b3939ef3133392d3136322d3138352d3234302e6261636b6e616d652e696f"
+    },
+    {
+      "server": "89.127.201.206",
+      "port": 443,
+      "ip": "89.127.201.206",
+      "country": "Sweden",
+      "country_code": "SE",
+      "ping_ms": 415,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=89.127.201.206&port=443&secret=ee02ad2cb059cc54486e3499efc3170e2c7777772e617669746f2e7275"
     },
     {
       "server": "217.138.215.102",
@@ -18,59 +38,39 @@
       "ip": "217.138.215.102",
       "country": "The Netherlands",
       "country_code": "NL",
-      "ping_ms": 340,
+      "ping_ms": 422,
       "kind": "ee",
       "link": "https://t.me/proxy?server=217.138.215.102&port=443&secret=ee8357954a3df5c26e32a7b8a7978c3f107777772e636974696c696e6b2e7275"
     },
     {
-      "server": "io.telehelp.top",
+      "server": "ravan-sayeh.ravangroup.xyz",
       "port": 443,
-      "ip": "193.23.213.8",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 391,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=io.telehelp.top&port=443&secret=eef5e221dd3cab5ffe7c01ddd527032cbc64726976652e676f6f676c652e636f6d"
-    },
-    {
-      "server": "speed-speed.co.uk",
-      "port": 443,
-      "ip": "65.109.217.1",
+      "ip": "5.222.80.14",
       "country": "Finland",
       "country_code": "FI",
-      "ping_ms": 424,
+      "ping_ms": 445,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=speed-speed.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
+      "link": "https://t.me/proxy?server=ravan-sayeh.ravangroup.xyz&port=443&secret=ee92fd0c5958376269ef294bd3bffa8e5e7777772e636c6f7564666c6172652e636f6d"
     },
     {
-      "server": "152.237.230.106",
+      "server": "po.lock1.app",
       "port": 443,
-      "ip": "152.237.230.106",
-      "country": "Romania",
-      "country_code": "RO",
-      "ping_ms": 434,
+      "ip": "13.140.199.176",
+      "country": "Finland",
+      "country_code": "FI",
+      "ping_ms": 473,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=152.237.230.106&port=443&secret=eeef830c043276cb791a3998fe2002da6a7570646174652e6d6963726f736f66742e636f6d"
+      "link": "https://t.me/proxy?server=po.lock1.app&port=443&secret=ee1c770940ea7b3d67be7ecd6e24b8ca54706574726f766963682e7275"
     },
     {
-      "server": "ru-download.antenna-mzt.live",
+      "server": "2.27.12.116",
       "port": 443,
-      "ip": "135.126.43.38",
-      "country": "Poland",
-      "country_code": "PL",
-      "ping_ms": 457,
+      "ip": "2.27.12.116",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 498,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=ru-download.antenna-mzt.live&port=443&secret=eef97c7439529552d91724a5156037228c72752d646f776e6c6f61642e616e74656e6e612d6d7a742e6c697665"
-    },
-    {
-      "server": "135.126.43.249",
-      "port": 443,
-      "ip": "135.126.43.249",
-      "country": "Poland",
-      "country_code": "PL",
-      "ping_ms": 491,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=135.126.43.249&port=443&secret=eeb9164a6d41fac22b4c88cc4c47e93000616e74656e6e612d6d7a742e6c697665"
+      "link": "https://t.me/proxy?server=2.27.12.116&port=443&secret=ee19130c695cf699d93f5a31ecf380d4426d742e736b6f746f62617a2e7275"
     },
     {
       "server": "151.248.116.149",
@@ -78,29 +78,29 @@
       "ip": "151.248.116.149",
       "country": "Russia",
       "country_code": "RU",
-      "ping_ms": 492,
+      "ping_ms": 525,
       "kind": "ee",
       "link": "https://t.me/proxy?server=151.248.116.149&port=443&secret=ee00d85706e58f9b5ead3b6c8a08d984df636c6f75642e6d61696c2e7275"
     },
     {
-      "server": "redflag.cc.tspu.top",
+      "server": "manginess.northwestern.pimple.teleseryestv.com",
       "port": 443,
-      "ip": "80.47.31.84",
-      "country": "Poland",
-      "country_code": "PL",
-      "ping_ms": 500,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=redflag.cc.tspu.top&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363"
-    },
-    {
-      "server": "ext.telehelp.top",
-      "port": 443,
-      "ip": "193.23.213.8",
+      "ip": "188.40.167.64",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 505,
+      "ping_ms": 529,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=ext.telehelp.top&port=443&secret=eeee6346afab025548078bd2a057243f0f64726976652e676f6f676c652e636f6d"
+      "link": "https://t.me/proxy?server=manginess.northwestern.pimple.teleseryestv.com&port=443&secret=eec6d0feff492259e8e6b8e2bd223b63b0647a656e2e7275"
+    },
+    {
+      "server": "lavender.sorrelbay.xyz",
+      "port": 443,
+      "ip": "193.23.212.232",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 549,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=lavender.sorrelbay.xyz&port=443&secret=ee48612802fdd28ac10a85c49d5ad6c8ac617669746f2e7275"
     }
   ]
 }
