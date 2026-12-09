@@ -1,106 +1,106 @@
 {
-  "generated_at": "2026-12-09T17:24:49.306966+00:00",
-  "passed": 676,
+  "generated_at": "2026-12-09T17:29:54.395319+00:00",
+  "passed": 687,
   "selected": [
     {
-      "server": "n78dcf0.tidalcache.com",
+      "server": "rastegar.rastapor.org",
       "port": 443,
-      "ip": "45.86.68.155",
-      "country": "United States",
-      "country_code": "US",
-      "ping_ms": 323,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=n78dcf0.tidalcache.com&port=443&secret=ee5c89ab20266ce759f96a0745b63d7cdf656467652e746964616c63616368652e636f6d"
-    },
-    {
-      "server": "n391810.tidalcache.com",
-      "port": 443,
-      "ip": "45.86.72.53",
-      "country": "United States",
-      "country_code": "US",
-      "ping_ms": 346,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=n391810.tidalcache.com&port=443&secret=ee5c89ab20266ce759f96a0745b63d7cdf656467652e746964616c63616368652e636f6d"
-    },
-    {
-      "server": "95.179.255.101",
-      "port": 443,
-      "ip": "95.179.255.101",
+      "ip": "213.202.255.41",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 437,
+      "ping_ms": 358,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=95.179.255.101&port=443&secret=ee7a6047adf345e77b0fcb75c92485211a7777772e6d6f7a696c6c612e6f7267"
+      "link": "https://t.me/proxy?server=rastegar.rastapor.org&port=443&secret=ee1603010200010001fc030386e24c3add6d656469612e737465616d706f77657265642e636f6d"
     },
     {
-      "server": "hel-hi.co.uk",
+      "server": "sync.telehelp.one",
       "port": 443,
-      "ip": "65.109.219.124",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 521,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=hel-hi.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
-    },
-    {
-      "server": "5.42.114.210",
-      "port": 443,
-      "ip": "5.42.114.210",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 621,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=5.42.114.210&port=443&secret=ee853c6d9722a3789f8533cd9dd0baec1b7777772e617669746f2e7275"
-    },
-    {
-      "server": "ultraproxy.shop",
-      "port": 443,
-      "ip": "51.250.12.131",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 637,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=ultraproxy.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275"
-    },
-    {
-      "server": "ottercedar.velvetwindow.cc",
-      "port": 443,
-      "ip": "193.23.212.237",
+      "ip": "193.23.213.8",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 644,
+      "ping_ms": 423,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=ottercedar.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946f7474657263656461722e76656c76657477696e646f772e6363"
+      "link": "https://t.me/proxy?server=sync.telehelp.one&port=443&secret=eee61d21501b95aef43d051221cfcb8da173796e632e74656c6568656c702e6f6e65"
     },
     {
-      "server": "toleka79.mosswren.vip",
+      "server": "wgram.telehelp.top",
       "port": 443,
-      "ip": "193.23.212.174",
+      "ip": "193.23.213.8",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 646,
+      "ping_ms": 453,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=toleka79.mosswren.vip&port=443&secret=ee6ce7aa9636179a5f67366aaab4702a26746f6c656b6137392e6d6f73737772656e2e766970"
+      "link": "https://t.me/proxy?server=wgram.telehelp.top&port=443&secret=ee6d49313978f53b9900717d9629a6195264726976652e676f6f676c652e636f6d"
     },
     {
-      "server": "redflag.yazaebalsyadelatproxy.com",
+      "server": "redflag.cc.tspu.top",
       "port": 443,
       "ip": "80.47.31.120",
       "country": "Poland",
       "country_code": "PL",
-      "ping_ms": 647,
+      "ping_ms": 524,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.com&port=443&secret=ee69e899d89ec68e220ca177557322b27f724564466c41672e79417a416542614c73596144654c615470526f58792e6343"
+      "link": "https://t.me/proxy?server=redflag.cc.tspu.top&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363"
     },
     {
-      "server": "meteor.paperteapot.com",
+      "server": "opal.velvetwindow.cc",
       "port": 443,
       "ip": "193.23.212.237",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 647,
+      "ping_ms": 531,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=meteor.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946d6574656f722e7061706572746561706f742e636f6d"
+      "link": "https://t.me/proxy?server=opal.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946f70616c2e76656c76657477696e646f772e6363"
+    },
+    {
+      "server": "lenelo33.mosswren.vip",
+      "port": 443,
+      "ip": "193.23.212.174",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 533,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=lenelo33.mosswren.vip&port=443&secret=ee6ce7aa9636179a5f67366aaab4702a266c656e656c6f33332e6d6f73737772656e2e766970"
+    },
+    {
+      "server": "mamasu88.tidelark.cc",
+      "port": 443,
+      "ip": "193.23.212.174",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 533,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=mamasu88.tidelark.cc&port=443&secret=eeae5ab45be1bccbba85eec21085b2fd206d616d61737538382e746964656c61726b2e6363"
+    },
+    {
+      "server": "gavi72.larchmere.xyz",
+      "port": 443,
+      "ip": "193.23.212.174",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 534,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=gavi72.larchmere.xyz&port=443&secret=eeb8e5365580b9ad3c2ee355dfcbc245e56761766937322e6c617263686d6572652e78797a"
+    },
+    {
+      "server": "haven.sorrelbay.xyz",
+      "port": 443,
+      "ip": "193.23.212.232",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 535,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=haven.sorrelbay.xyz&port=443&secret=ee4744890f29a9d82cf4673d7fed152ea062726f777365722e79616e6465782e7275"
+    },
+    {
+      "server": "zoga82.mosswren.vip",
+      "port": 443,
+      "ip": "193.23.212.174",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 536,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=zoga82.mosswren.vip&port=443&secret=ee24c8636b7e946779a023ee708370719b7a6f676138322e6d6f73737772656e2e766970"
     }
   ]
 }
