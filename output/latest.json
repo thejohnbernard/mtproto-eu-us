@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-10T07:09:30.069340+00:00",
+  "generated_at": "2026-12-10T08:14:30.019312+00:00",
   "passed": 2,
   "selected": [
     {
-      "server": "e.api.alruno.casa",
-      "port": 1443,
-      "ip": "9.247.112.11",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 343,
-      "kind": "dd",
-      "link": "https://t.me/proxy?server=e.api.alruno.casa&port=1443&secret=dd8ef6ae2a68829529b0cf66f8826baa63"
+      "server": "cdnreef.com",
+      "port": 443,
+      "ip": "178.72.129.118",
+      "country": "Russia",
+      "country_code": "RU",
+      "ping_ms": 924,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=cdnreef.com&port=443&secret=ee96241d36a66d29c9e5d94ab66867c209686f66662e7275"
     },
     {
-      "server": "ravanai.ravangroup.xyz",
+      "server": "m.lumenpost.top",
       "port": 443,
-      "ip": "5.222.83.139",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 535,
+      "ip": "82.97.207.241",
+      "country": "Russia",
+      "country_code": "RU",
+      "ping_ms": 1475,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=ravanai.ravangroup.xyz&port=443&secret=eec0bb1b9536b6cb3f00755288de3efd6b7777772e636c6f7564666c6172652e636f6d"
+      "link": "https://t.me/proxy?server=m.lumenpost.top&port=443&secret=eeadb7cfebd78712e71db745c9da7281b16d2e6c756d656e706f73742e746f70"
     }
   ]
 }
