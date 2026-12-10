@@ -77,6 +77,11 @@ SOURCES = [
     "https://raw.githubusercontent.com/free-nodes/v2rayfree/HEAD/sub",
 ]
 POST_COUNT = 10
+# Seen is a short memory, not a permanent ban: a config may be reused
+# once its last post is older than this window (see select_ten for the
+# oldest-first fallback that still fills a post when the pool is small).
+SEEN_TTL_SECONDS = 24 * 60 * 60
+SEEN_MAX_KEYS = 20000
 MAX_PER_COUNTRY = 3
 MAX_CANDIDATES = int(os.environ.get("MAX_CANDIDATES", "400"))
 WORKERS = int(os.environ.get("WORKERS", "40"))
@@ -586,11 +591,71 @@ COUNTRY_FA = {"US": "آمریکا", "CA": "کانادا", "DE": "آلمان", "N
               "CH": "سوئیس", "PL": "لهستان", "ES": "اسپانیا", "IT": "ایتالیا"}
 
 
-def select_ten(passed, slot):
-    pool = sorted(passed, key=lambda n: n["ping_ms"])
+def reuse_rank(keys, seen, recent):
+    """0 = not posted within the seen window, 1 = posted within it
+    (oldest first), 2 = in the channel's recent history. Lower is better;
+    recent is only ever used when nothing else can fill the post."""
+    if recent and keys & recent:
+        return (2, 0.0)
+    stamps = [seen[k] for k in keys if k in seen]
+    return (1, min(stamps)) if stamps else (0, 0.0)
+
+
+def select_candidates(hinted, unhinted, seen, slot, limit=MAX_CANDIDATES):
+    """Candidates to test: mostly fresh configs, but reserve a quarter of
+    the slots for the oldest-seen ones. Testing only fresh configs is what
+    shrank posts to one config once seen covered the pool; the reserve
+    guarantees fallback configs are tested and can fill a post of 10."""
     rng = random.Random(slot)
-    top = pool[:200]
+
+    def ranked(nodes):
+        nodes = list(nodes)
+        rng.shuffle(nodes)
+        nodes.sort(key=lambda n: reuse_rank(config_seen_keys(n), seen, set()))
+        return nodes
+
+    pool = ranked(hinted) + ranked(unhinted)
+    ranks = [(reuse_rank(config_seen_keys(n), seen, set()), n) for n in pool]
+    fresh = [n for rank, n in ranks if rank[0] == 0]
+    stale = [n for rank, n in sorted((r for r in ranks if r[0][0] != 0),
+                                     key=lambda r: r[0])]
+    reserve = min(len(stale), limit // 4)
+    candidates = fresh[:max(0, limit - reserve)] + stale[:reserve]
+    chosen = {id(n) for n in candidates}
+    for node in fresh + stale:
+        if len(candidates) >= limit:
+            break
+        if id(node) not in chosen:
+            candidates.append(node)
+            chosen.add(id(node))
+    rng.shuffle(candidates)
+    return candidates
+
+
+def select_ten(passed, slot, seen=None, recent=None):
+    """Pick 10 distinct configs: fresh first, then oldest-seen,
+    channel-recent last, so the post is full whenever 10 distinct configs
+    pass and consecutive posts do not repeat when that is avoidable."""
+    seen = seen or {}
+    recent = recent or set()
+
+    def _rank_keys(node):
+        keys = {f"exit:{node.get('ip')}",
+                json.dumps(node_identity(node), ensure_ascii=False, default=str)}
+        if node.get("uuid"):
+            keys.add(f"uuid:{str(node['uuid']).lower()}")
+        if node.get("type") == "trojan" and node.get("password"):
+            keys.add(f"trojan-pw:{node['password']}")
+        if node.get("line"):
+            keys |= config_seen_keys(node)
+        return keys
+
+    pool = sorted(passed, key=lambda n: n["ping_ms"])
+    ordered = sorted(pool, key=lambda n: reuse_rank(_rank_keys(n), seen, recent))
+    rng = random.Random(slot)
+    top = ordered[:200]
     rng.shuffle(top)
+    top.sort(key=lambda n: reuse_rank(_rank_keys(n), seen, recent))
     selected, per_country = [], {}
     used = set()
 
@@ -615,7 +680,7 @@ def select_ten(passed, slot):
         if per_country.get(node["cc"], 0) >= MAX_PER_COUNTRY:
             continue
         _take(node)
-    for node in pool:
+    for node in ordered:
         if len(selected) >= POST_COUNT:
             break
         if node not in selected and not (_keys(node) & used):
@@ -698,21 +763,42 @@ def expand_seen(seen):
     return out
 
 
-def load_seen():
-    # Permanent history: every config ever posted, not just recent channel posts.
+def prune_seen(seen, now=None):
+    """Drop entries older than SEEN_TTL_SECONDS and cap to the newest
+    SEEN_MAX_KEYS keys, so seen can never grow into a permanent ban."""
+    now = time.time() if now is None else now
+    cutoff = now - SEEN_TTL_SECONDS
+    kept = {k: min(float(ts), now) for k, ts in seen.items()
+            if isinstance(ts, (int, float)) and float(ts) > cutoff}
+    if len(kept) > SEEN_MAX_KEYS:
+        kept = dict(sorted(kept.items(), key=lambda kv: kv[1], reverse=True)[:SEEN_MAX_KEYS])
+    return dict(sorted(kept.items()))
+
+
+def load_seen(now=None):
+    """Seen as {key: last-posted epoch}. The old format was a plain list
+    with no timestamps -- a permanent ban that exhausted the pool -- so
+    those entries are treated as already expired; the channel's recent
+    history still guards against repeating the latest posts."""
     if not os.path.exists(SEEN_FILE):
-        return set()
+        return {}
     with open(SEEN_FILE, encoding="utf-8") as fh:
         data = json.load(fh)
-    if not isinstance(data, list):
-        raise ValueError(f"{SEEN_FILE} must contain a JSON list")
-    return expand_seen({str(item) for item in data})
+    if not isinstance(data, dict):
+        return {}
+    expanded = {}
+    for key, ts in data.items():
+        if not isinstance(ts, (int, float)):
+            continue
+        for derived in expand_seen({str(key)}):
+            expanded[derived] = max(expanded.get(derived, 0.0), float(ts))
+    return prune_seen(expanded, now)
 
 
-def save_seen(seen):
+def save_seen(seen, now=None):
     tmp = SEEN_FILE + ".tmp"
     with open(tmp, "w", encoding="utf-8") as fh:
-        json.dump(sorted(seen), fh, ensure_ascii=False, indent=2)
+        json.dump(prune_seen(seen, now), fh, ensure_ascii=False, indent=1, sort_keys=True)
         fh.write("\n")
     os.replace(tmp, SEEN_FILE)
 
@@ -721,7 +807,8 @@ def main():
     lines = fetch_sources()
     print("collected:", len(lines))
     hinted, unhinted, seen, dropped = [], [], set(), {}
-    seen_ever = load_seen()
+    seen_at = load_seen()
+    print(f"{len(seen_at)} seen keys within the last {SEEN_TTL_SECONDS // 3600}h")
     run_keys = set()
     for line in lines:
         node = parse_link(line)
@@ -732,18 +819,17 @@ def main():
             dropped[reason] = dropped.get(reason, 0) + 1
             continue
         ident = node_identity(node)
-        if ident in seen or config_seen_keys(node) & seen_ever or config_seen_keys(node) & run_keys:
+        # Only intra-run duplicates are dropped here. Seen configs stay in
+        # the pool as fallback (ranked oldest-first), otherwise a seen list
+        # covering the pool shrinks the post to a single config.
+        if ident in seen or config_seen_keys(node) & run_keys:
             continue
         seen.add(ident)
         run_keys |= config_seen_keys(node)
         (hinted if hint_countries(node["name"]) else unhinted).append(node)
     print("secure candidates:", len(hinted) + len(unhinted), "dropped:", dropped)
     slot = int(time.time() // 900)
-    rng = random.Random(slot)
-    rng.shuffle(hinted); rng.shuffle(unhinted)
-    take_h = min(len(hinted), MAX_CANDIDATES * 3 // 4)
-    candidates = hinted[:take_h] + unhinted[:MAX_CANDIDATES - take_h]
-    rng.shuffle(candidates)
+    candidates = select_candidates(hinted, unhinted, seen_at, slot)
     print("testing:", len(candidates))
     pool = PortPool(base=24000)
     sing_box = os.environ.get("SING_BOX", "sing-box")
@@ -768,38 +854,37 @@ def main():
     if not passed:
         print("nothing passed; no post")
         return 0
-    # حذف کانفیگ‌های پست‌های اخیر کانال تا تکراری نباشند
+    # Seen and channel history rank configs, they do not filter them out:
+    # filtering is what shrank posts to a single config. History is not
+    # persisted into seen either, or it becomes a permanent ban again; it
+    # is only the last-resort tier in select_ten, which keeps consecutive
+    # posts from repeating whenever anything else can fill the post.
+    recent_keys = set()
     try:
         import urllib.request, html as _html
         hist = urllib.request.urlopen("https://t.me/s/danhiil", timeout=15).read().decode("utf-8", "ignore")
         hist = _html.unescape(_html.unescape(_html.unescape(hist)))  # channel HTML double-escapes & as &amp;amp;
-        def _key(link):
-            return link.split("#")[0]
         posted_links = re.findall(r'(?:vless|vmess|trojan|ss)://[^< ]+', hist)
-        posted = {_key(l) for l in posted_links}
-        fresh = [n for n in passed if _key(n["link"]) not in posted and _key(n["line"]) not in posted]
-        passed = fresh
-        seen_ever |= posted
+        recent_keys |= {l.split("#")[0] for l in posted_links}
         for _l in posted_links:
             _node = parse_link(_l)
             if _node:
-                seen_ever |= config_seen_keys(_node)
+                recent_keys |= config_seen_keys(_node)
             if "#" in _l:
                 _frag = urllib.parse.unquote(_l.split("#", 1)[1])
                 _m = re.search(r"\|\s*([0-9a-fA-F:.]+)\s*\|", _frag)
                 if _m:
-                    seen_ever.add(f"exit:{_m.group(1)}")
-        passed = [n for n in passed if not (config_seen_keys(n) & seen_ever)]
-        print("after channel-history dedupe:", len(passed))
+                    recent_keys.add(f"exit:{_m.group(1)}")
+        print(f"{len(recent_keys)} keys in channel recent history; {len(passed)} passed")
     except Exception as exc:
         print("history dedupe skipped:", exc)
-    passed = [n for n in passed if not (config_seen_keys(n) & seen_ever)]
-    if not passed:
-        if os.environ.get("DRY_RUN") != "1":
-            save_seen(seen_ever)
-        print("no new configs; nothing posted")
+    selected = select_ten(passed, slot, seen_at, recent_keys)
+    if len(selected) < POST_COUNT:
+        print(f"warning: only {len(selected)} distinct configs passed, "
+              f"cannot fill a post of {POST_COUNT}")
+    if not selected:
+        print("no configs passed; nothing posted")
         return 0
-    selected = select_ten(passed, slot)
     if os.environ.get("DRY_RUN") == "1":
         print(re.sub(r"<[^>]+>", "", build_message(selected, len(passed))))
         return 0
@@ -808,9 +893,11 @@ def main():
         print(f"waiting {wait}s for round quarter")
         time.sleep(wait)
     post_to_channel(build_message(selected, len(passed)))
+    posted_at = time.time()
     for node in selected:
-        seen_ever |= config_seen_keys(node)
-    save_seen(seen_ever)
+        for key in config_seen_keys(node):
+            seen_at[key] = posted_at
+    save_seen(seen_at, posted_at)
     print(f"posted {len(selected)} configs")
     return 0
 

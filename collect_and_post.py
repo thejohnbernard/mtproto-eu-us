@@ -82,6 +82,11 @@ SOURCES = [
 ALLOWED_CONTINENTS = {"EU", "NA", "SA"}  # اروپا و آمریکا (شمالی و جنوبی)
 MAX_PING_MS = 1500
 POST_COUNT = 10
+# Seen is a short memory, not a permanent ban: a proxy may be reused
+# once its last post is older than this window (see select_ten for the
+# oldest-first fallback that still fills a post when the pool is small).
+SEEN_TTL_SECONDS = 24 * 60 * 60
+SEEN_MAX_KEYS = 20000
 MAX_PER_COUNTRY = 3
 MAX_PER_ASN = 2
 CONCURRENCY = 60
@@ -521,13 +526,30 @@ async def test_proxies(proxies: list[Proxy]) -> list[Proxy]:
     return passed
 
 
-def select_ten(passed: list[Proxy], slot: int) -> list[Proxy]:
-    """ده پروکسی چرخشی از میان سریع‌ترین‌ها با تنوع کشور و شبکه."""
-    pool = passed[:200]
+def reuse_rank(keys: set[str], seen: dict[str, float], recent: set[str]) -> tuple[int, float]:
+    """0 = not posted within the seen window, 1 = posted within it
+    (oldest first), 2 = in the channel's recent history. Lower is better;
+    recent is only ever used when nothing else can fill the post."""
+    if recent and keys & recent:
+        return (2, 0.0)
+    stamps = [seen[k] for k in keys if k in seen]
+    return (1, min(stamps)) if stamps else (0, 0.0)
+
+
+def select_ten(passed: list[Proxy], slot: int, seen: dict[str, float] | None = None,
+               recent: set[str] | None = None) -> list[Proxy]:
+    """Pick 10 distinct proxies: fresh (not seen within the window) first,
+    then oldest-seen, channel-recent last, so the post is full whenever 10
+    distinct proxies pass and consecutive posts do not repeat when that is
+    avoidable. Country/ASN diversity and tier rotation as before."""
+    seen = seen or {}
+    recent = recent or set()
+    ordered = sorted(passed, key=lambda p: reuse_rank(proxy_seen_keys(p), seen, recent))
+    pool = ordered[:200]
     rng = random.Random(slot)
     shuffled = pool[:]
     rng.shuffle(shuffled)
-    shuffled.sort(key=lambda p: p.tier)
+    shuffled.sort(key=lambda p: (*reuse_rank(proxy_seen_keys(p), seen, recent), p.tier))
     selected: list[Proxy] = []
     per_country: dict[str, int] = {}
     per_asn: dict[str, int] = {}
@@ -562,7 +584,7 @@ def select_ten(passed: list[Proxy], slot: int) -> list[Proxy]:
             continue
         _take(proxy)
     if len(selected) < POST_COUNT:
-        for proxy in shuffled:
+        for proxy in ordered:
             if len(selected) >= POST_COUNT:
                 break
             if proxy not in selected and not _dup(proxy):
@@ -667,8 +689,8 @@ def proxy_seen_keys(proxy: Proxy) -> set[str]:
 
 
 def expand_seen(seen: set[str]) -> set[str]:
-    # Old seen entries are host:port; derive host-only keys so the same
-    # exit IP or server on a different port is also blocked forever.
+    # Seen entries may be host:port; derive host-only keys so the same
+    # exit IP or server on a different port is also avoided within the window.
     out = set(seen)
     for item in seen:
         if item.startswith(("server:", "ip:", "secret:")):
@@ -680,21 +702,42 @@ def expand_seen(seen: set[str]) -> set[str]:
     return out
 
 
-def load_seen() -> set[str]:
-    # Permanent history: every proxy ever posted, not just recent channel posts.
+def prune_seen(seen: dict[str, float], now: float | None = None) -> dict[str, float]:
+    """Drop entries older than SEEN_TTL_SECONDS and cap to the newest
+    SEEN_MAX_KEYS keys, so seen can never grow into a permanent ban."""
+    now = time.time() if now is None else now
+    cutoff = now - SEEN_TTL_SECONDS
+    kept = {k: min(float(ts), now) for k, ts in seen.items()
+            if isinstance(ts, (int, float)) and float(ts) > cutoff}
+    if len(kept) > SEEN_MAX_KEYS:
+        kept = dict(sorted(kept.items(), key=lambda kv: kv[1], reverse=True)[:SEEN_MAX_KEYS])
+    return dict(sorted(kept.items()))
+
+
+def load_seen(now: float | None = None) -> dict[str, float]:
+    """Seen as {key: last-posted epoch}. The old format was a plain list
+    with no timestamps -- a permanent ban that exhausted the pool -- so
+    those entries are treated as already expired; the channel's recent
+    history still guards against repeating the latest posts."""
     if not os.path.exists(SEEN_FILE):
-        return set()
+        return {}
     with open(SEEN_FILE, encoding="utf-8") as fh:
         data = json.load(fh)
-    if not isinstance(data, list):
-        raise ValueError(f"{SEEN_FILE} must contain a JSON list")
-    return expand_seen({str(item) for item in data})
+    if not isinstance(data, dict):
+        return {}
+    expanded: dict[str, float] = {}
+    for key, ts in data.items():
+        if not isinstance(ts, (int, float)):
+            continue
+        for derived in expand_seen({str(key)}):
+            expanded[derived] = max(expanded.get(derived, 0.0), float(ts))
+    return prune_seen(expanded, now)
 
 
-def save_seen(seen: set[str]) -> None:
+def save_seen(seen: dict[str, float], now: float | None = None) -> None:
     tmp = SEEN_FILE + ".tmp"
     with open(tmp, "w", encoding="utf-8") as fh:
-        json.dump(sorted(seen), fh, ensure_ascii=False, indent=2)
+        json.dump(prune_seen(seen, now), fh, ensure_ascii=False, indent=1, sort_keys=True)
         fh.write("\n")
     os.replace(tmp, SEEN_FILE)
 
@@ -710,9 +753,12 @@ async def main() -> None:
         print(f"resolved public ip: {len(resolved)}")
         located = await geolocate(client, resolved)
         print(f"europe/americas: {len(located)}")
-        seen_ever = load_seen()
-        located = [p for p in located if not (proxy_seen_keys(p) & seen_ever)]
-        print(f"after seen-ever dedupe: {len(located)} (seen ever: {len(seen_ever)})")
+        seen_at = load_seen()
+        # Seen proxies are not filtered out before testing: that is what
+        # shrank posts to a single proxy once the permanent seen list
+        # covered the pool. Test the whole located pool and let select_ten
+        # rank fresh first, then oldest-seen, so 10 can still be filled.
+        print(f"{len(seen_at)} seen keys within the last {SEEN_TTL_SECONDS // 3600}h")
         passed = await test_proxies(located)
         print(f"handshake passed: {len(passed)}")
         for kind in ("ee", "dd"):
@@ -725,33 +771,37 @@ async def main() -> None:
         if not passed:
             print("no proxy passed; nothing posted")
             return
-        # حذف پروکسی‌های پست‌های اخیر کانال تا تکراری نباشند
+        # Seen and channel history rank proxies, they do not filter them
+        # out: filtering is what shrank posts to a single proxy. History is
+        # not persisted into seen either, or it becomes a permanent ban
+        # again; it is only the last-resort tier in select_ten, which keeps
+        # consecutive posts from repeating whenever anything else can fill
+        # the post.
+        recent_keys: set[str] = set()
         try:
             # Channel links are tg://proxy?server=IP&port=PORT&secret=... with & HTML-escaped as &amp;,
             # and server may be a hostname, not just an IP. Unescape first, match any
-            # server value, and exclude candidates whose resolved IP or server name
-            # was already posted on the same port.
+            # server value.
             hist = await client.get("https://t.me/s/danhiil", timeout=15)
             hist_text = html.unescape(html.unescape(html.unescape(hist.text)))
             posted = {(unquote(server).strip().rstrip(".").lower(), port) for server, port in
             re.findall(r"server=([^&\s\"'<>]+)&(?:amp;)*port=(\d+)", hist_text)}
-            seen_ever |= {f"{server}:{port}" for server, port in posted}
-            seen_ever |= {f"server:{server}" for server, port in posted}
-            seen_ever |= {f"ip:{server}" for server, port in posted}
-            seen_ever |= {f"secret:{s.lower()[:34]}" for s in re.findall(r"secret=([0-9a-fA-F]+)", hist_text)}
-            seen_ever |= {f"ip:{ip}" for ip in re.findall(r"<code>(\d{1,3}(?:\.\d{1,3}){3})</code>", hist_text)}
-            passed = [p for p in passed if not (proxy_seen_keys(p) & seen_ever)]
-            print(f"after channel-history dedupe: {len(passed)} (posted pairs: {len(posted)})")
+            recent_keys |= {f"{server}:{port}" for server, port in posted}
+            recent_keys |= {f"server:{server}" for server, port in posted}
+            recent_keys |= {f"ip:{server}" for server, port in posted}
+            recent_keys |= {f"secret:{s.lower()[:34]}" for s in re.findall(r"secret=([0-9a-fA-F]+)", hist_text)}
+            recent_keys |= {f"ip:{ip}" for ip in re.findall(r"<code>(\d{1,3}(?:\.\d{1,3}){3})</code>", hist_text)}
+            print(f"{len(recent_keys)} keys in channel recent history (posted pairs: {len(posted)})")
         except Exception as exc:
             print("history dedupe skipped:", exc)
-        passed = [p for p in passed if not (proxy_seen_keys(p) & seen_ever)]
-        if not passed:
-            if os.environ.get("DRY_RUN") != "1":
-                save_seen(seen_ever)
-            print("no new proxies; nothing posted")
-            return
         slot = int(time.time()) // 300  # چرخش هر پنج دقیقه
-        selected = select_ten(passed, slot)
+        selected = select_ten(passed, slot, seen_at, recent_keys)
+        if len(selected) < POST_COUNT:
+            print(f"warning: only {len(selected)} distinct proxies passed, "
+                  f"cannot fill a post of {POST_COUNT}")
+        if not selected:
+            print("no proxies passed; nothing posted")
+            return
         save_output(passed, selected)
         if os.environ.get("DRY_RUN") == "1":
             message = build_message(selected, len(passed))
@@ -765,9 +815,11 @@ async def main() -> None:
             await asyncio.sleep(wait)
         message = build_message(selected, len(passed))
         await post_to_channel(client, message)
+        posted_at = time.time()
         for proxy in selected:
-            seen_ever |= proxy_seen_keys(proxy)
-        save_seen(seen_ever)
+            for key in proxy_seen_keys(proxy):
+                seen_at[key] = posted_at
+        save_seen(seen_at, posted_at)
         print(f"posted {len(selected)} proxies to channel")
 
 
