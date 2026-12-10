@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-12-10T11:34:26.043067+00:00",
-  "passed": 3,
+  "generated_at": "2026-12-10T11:59:26.686941+00:00",
+  "passed": 23,
   "selected": [
     {
-      "server": "109.70.73.163",
+      "server": "gapolo64.kelpmoor.xyz",
       "port": 443,
-      "ip": "109.70.73.163",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 299,
-      "kind": "dd",
-      "link": "https://t.me/proxy?server=109.70.73.163&port=443&secret=dde89ca75f454fe469592e3d9ad578e493"
-    },
-    {
-      "server": "45.135.194.218",
-      "port": 443,
-      "ip": "45.135.194.218",
+      "ip": "193.23.212.248",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 508,
+      "ping_ms": 485,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=45.135.194.218&port=443&secret=ee95adc7791c6c3a60b40c626b4aa6b0c17777772e636c6f7564666c6172652e636f6d"
-    },
-    {
-      "server": "82.152.132.226",
-      "port": 443,
-      "ip": "82.152.132.226",
-      "country": "Romania",
-      "country_code": "RO",
-      "ping_ms": 596,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=82.152.132.226&port=443&secret=ee202340534d5d350b55734afc8630278e7570646174652e6d6963726f736f66742e636f6d"
+      "link": "https://t.me/proxy?server=gapolo64.kelpmoor.xyz&port=443&secret=eefa048bc9fcc498244c3c7c8b2c2388d562726f777365722e79616e6465782e7275"
     }
   ]
 }
