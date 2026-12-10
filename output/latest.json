@@ -1,26 +1,16 @@
 {
-  "generated_at": "2026-12-10T09:14:25.922963+00:00",
-  "passed": 16,
+  "generated_at": "2026-12-10T09:24:27.554463+00:00",
+  "passed": 58,
   "selected": [
     {
-      "server": "lynx.lanternmoss.top",
+      "server": "star.telehelp.top",
       "port": 443,
-      "ip": "193.23.212.218",
+      "ip": "193.23.213.226",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 570,
+      "ping_ms": 541,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=lynx.lanternmoss.top&port=443&secret=ee845ff639d9f01634c9f1c4dfb079b292786170692e6f7a6f6e2e7275"
-    },
-    {
-      "server": "engine.lovely.lat",
-      "port": 443,
-      "ip": "193.23.212.161",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 581,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=engine.lovely.lat&port=443&secret=ee17830d1d27853b54661d85d0b4bfcca7786170692e6f7a6f6e2e7275"
+      "link": "https://t.me/proxy?server=star.telehelp.top&port=443&secret=eef42ca8b3d178e709b76b2be95c542f6864726976652e676f6f676c652e636f6d"
     }
   ]
 }
