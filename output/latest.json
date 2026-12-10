@@ -1,36 +1,26 @@
 {
-  "generated_at": "2026-12-10T05:39:46.249281+00:00",
-  "passed": 168,
+  "generated_at": "2026-12-10T06:04:25.838150+00:00",
+  "passed": 2,
   "selected": [
     {
-      "server": "blaze.tealbriar.xyz",
-      "port": 8443,
-      "ip": "193.23.212.123",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 615,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=blaze.tealbriar.xyz&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275"
-    },
-    {
-      "server": "connect.mishutkin.click",
+      "server": "89.167.57.165.sslip.io",
       "port": 443,
-      "ip": "193.23.212.191",
+      "ip": "89.167.57.165",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 622,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=connect.mishutkin.click&port=443&secret=ee43b48df152c2246a45ec2f88ea52877264726976652e676f6f676c652e636f6d"
+      "ping_ms": 258,
+      "kind": "dd",
+      "link": "https://t.me/proxy?server=89.167.57.165.sslip.io&port=443&secret=dda7baebc03d052682327df716cc54ae6a"
     },
     {
-      "server": "45.132.185.90",
-      "port": 3443,
-      "ip": "45.132.185.90",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 722,
+      "server": "178.104.89.21",
+      "port": 443,
+      "ip": "178.104.89.21",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 768,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=45.132.185.90&port=3443&secret=eea8c4bec8ef342dfe3702af84c3ca614b7777772e6d61782e7275"
+      "link": "https://t.me/proxy?server=178.104.89.21&port=443&secret=eed88db99ee3721f0fcb40a4ff63b5cd28646967696b616c612e636f6d"
     }
   ]
 }
