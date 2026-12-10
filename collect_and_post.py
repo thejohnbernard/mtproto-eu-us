@@ -523,32 +523,50 @@ async def test_proxies(proxies: list[Proxy]) -> list[Proxy]:
 
 def select_ten(passed: list[Proxy], slot: int) -> list[Proxy]:
     """ده پروکسی چرخشی از میان سریع‌ترین‌ها با تنوع کشور و شبکه."""
-    pool = passed[:60]
+    pool = passed[:200]
     rng = random.Random(slot)
     shuffled = pool[:]
     rng.shuffle(shuffled)
-    # رده امنیتی اولویت دارد؛ در هر رده ترتیب چرخشی است
     shuffled.sort(key=lambda p: p.tier)
     selected: list[Proxy] = []
     per_country: dict[str, int] = {}
     per_asn: dict[str, int] = {}
+    used_ips: set[str] = set()
+    used_servers: set[str] = set()
+    used_secrets: set[str] = set()
+
+    def _dup(proxy: Proxy) -> bool:
+        return (
+            (proxy.ip or "").lower() in used_ips
+            or proxy.server.strip().rstrip(".").lower() in used_servers
+            or (proxy.secret or "").lower()[:34] in used_secrets
+        )
+
+    def _take(proxy: Proxy) -> None:
+        selected.append(proxy)
+        used_ips.add((proxy.ip or "").lower())
+        used_servers.add(proxy.server.strip().rstrip(".").lower())
+        used_secrets.add((proxy.secret or "").lower()[:34])
+        per_country[proxy.country_code] = per_country.get(proxy.country_code, 0) + 1
+        if proxy.asn:
+            per_asn[proxy.asn] = per_asn.get(proxy.asn, 0) + 1
+
     for proxy in shuffled:
         if len(selected) >= POST_COUNT:
             break
+        if _dup(proxy):
+            continue
         if per_country.get(proxy.country_code, 0) >= MAX_PER_COUNTRY:
             continue
         if proxy.asn and per_asn.get(proxy.asn, 0) >= MAX_PER_ASN:
             continue
-        selected.append(proxy)
-        per_country[proxy.country_code] = per_country.get(proxy.country_code, 0) + 1
-        if proxy.asn:
-            per_asn[proxy.asn] = per_asn.get(proxy.asn, 0) + 1
-    if len(selected) < POST_COUNT:  # پر کردن بدون سقف تنوع
+        _take(proxy)
+    if len(selected) < POST_COUNT:
         for proxy in shuffled:
             if len(selected) >= POST_COUNT:
                 break
-            if proxy not in selected:
-                selected.append(proxy)
+            if proxy not in selected and not _dup(proxy):
+                _take(proxy)
     selected.sort(key=lambda p: p.ping_ms or 9e9)
     return selected
 
@@ -634,10 +652,32 @@ SEEN_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "seen_proxi
 
 
 def proxy_seen_keys(proxy: Proxy) -> set[str]:
-    return {
-        f"{proxy.server.strip().rstrip('.').lower()}:{proxy.port}",
-        f"{proxy.ip.strip().lower()}:{proxy.port}",
+    server = proxy.server.strip().rstrip(".").lower()
+    ip = (proxy.ip or "").strip().lower()
+    keys = {
+        f"{server}:{proxy.port}",
+        f"{ip}:{proxy.port}",
+        f"server:{server}",
+        f"ip:{ip}",
     }
+    secret = (proxy.secret or "").strip().lower()
+    if secret:
+        keys.add(f"secret:{secret[:34]}")
+    return keys
+
+
+def expand_seen(seen: set[str]) -> set[str]:
+    # Old seen entries are host:port; derive host-only keys so the same
+    # exit IP or server on a different port is also blocked forever.
+    out = set(seen)
+    for item in seen:
+        if item.startswith(("server:", "ip:", "secret:")):
+            continue
+        host, sep, port = item.rpartition(":")
+        if sep and port.isdigit() and host:
+            out.add(f"server:{host.lower()}")
+            out.add(f"ip:{host.lower()}")
+    return out
 
 
 def load_seen() -> set[str]:
@@ -648,7 +688,7 @@ def load_seen() -> set[str]:
         data = json.load(fh)
     if not isinstance(data, list):
         raise ValueError(f"{SEEN_FILE} must contain a JSON list")
-    return {str(item) for item in data}
+    return expand_seen({str(item) for item in data})
 
 
 def save_seen(seen: set[str]) -> None:
@@ -692,20 +732,19 @@ async def main() -> None:
             # server value, and exclude candidates whose resolved IP or server name
             # was already posted on the same port.
             hist = await client.get("https://t.me/s/danhiil", timeout=15)
+            hist_text = html.unescape(html.unescape(html.unescape(hist.text)))
             posted = {(unquote(server).strip().rstrip(".").lower(), port) for server, port in
-            re.findall(r"server=([^&\s\"'<>]+)&(?:amp;)*port=(\d+)", html.unescape(html.unescape(html.unescape(hist.text))))}
-            fresh = [
-            p
-            for p in passed
-                if (p.ip, str(p.port)) not in posted
-            and (p.server.strip().rstrip(".").lower(), str(p.port)) not in posted
-            ]
-            passed = fresh
+            re.findall(r"server=([^&\s\"'<>]+)&(?:amp;)*port=(\d+)", hist_text)}
             seen_ever |= {f"{server}:{port}" for server, port in posted}
+            seen_ever |= {f"server:{server}" for server, port in posted}
+            seen_ever |= {f"ip:{server}" for server, port in posted}
+            seen_ever |= {f"secret:{s.lower()[:34]}" for s in re.findall(r"secret=([0-9a-fA-F]+)", hist_text)}
+            seen_ever |= {f"ip:{ip}" for ip in re.findall(r"<code>(\d{1,3}(?:\.\d{1,3}){3})</code>", hist_text)}
             passed = [p for p in passed if not (proxy_seen_keys(p) & seen_ever)]
             print(f"after channel-history dedupe: {len(passed)} (posted pairs: {len(posted)})")
         except Exception as exc:
             print("history dedupe skipped:", exc)
+        passed = [p for p in passed if not (proxy_seen_keys(p) & seen_ever)]
         if not passed:
             if os.environ.get("DRY_RUN") != "1":
                 save_seen(seen_ever)
