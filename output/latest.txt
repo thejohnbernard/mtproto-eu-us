@@ -1,1 +1,1 @@
-https://t.me/proxy?server=star.telehelp.top&port=443&secret=eef42ca8b3d178e709b76b2be95c542f6864726976652e676f6f676c652e636f6d
+https://t.me/proxy?server=palm.ashwren.xyz&port=443&secret=ee48612802fdd28ac10a85c49d5ad6c8ac617669746f2e7275

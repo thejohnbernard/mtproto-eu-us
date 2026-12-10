@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-10T09:24:27.554463+00:00",
-  "passed": 58,
+  "generated_at": "2026-12-10T09:39:28.111994+00:00",
+  "passed": 26,
   "selected": [
     {
-      "server": "star.telehelp.top",
+      "server": "palm.ashwren.xyz",
       "port": 443,
-      "ip": "193.23.213.226",
+      "ip": "193.23.213.241",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 541,
+      "ping_ms": 521,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=star.telehelp.top&port=443&secret=eef42ca8b3d178e709b76b2be95c542f6864726976652e676f6f676c652e636f6d"
+      "link": "https://t.me/proxy?server=palm.ashwren.xyz&port=443&secret=ee48612802fdd28ac10a85c49d5ad6c8ac617669746f2e7275"
     }
   ]
 }
