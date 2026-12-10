@@ -1,26 +1,16 @@
 {
-  "generated_at": "2026-12-10T08:14:30.019312+00:00",
-  "passed": 2,
+  "generated_at": "2026-12-10T09:04:26.054064+00:00",
+  "passed": 1,
   "selected": [
     {
-      "server": "cdnreef.com",
-      "port": 443,
-      "ip": "178.72.129.118",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 924,
+      "server": "de2.h1cloud.biz",
+      "port": 26100,
+      "ip": "84.75.64.94",
+      "country": "United States",
+      "country_code": "US",
+      "ping_ms": 310,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=cdnreef.com&port=443&secret=ee96241d36a66d29c9e5d94ab66867c209686f66662e7275"
-    },
-    {
-      "server": "m.lumenpost.top",
-      "port": 443,
-      "ip": "82.97.207.241",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 1475,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=m.lumenpost.top&port=443&secret=eeadb7cfebd78712e71db745c9da7281b16d2e6c756d656e706f73742e746f70"
+      "link": "https://t.me/proxy?server=de2.h1cloud.biz&port=26100&secret=eef4a638641ac5dcc86a4dc0544c4942103135353738636d2e6465322e686f706e6f64652e696375"
     }
   ]
 }
