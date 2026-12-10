@@ -1,1 +1,2 @@
-https://t.me/proxy?server=de2.h1cloud.biz&port=26100&secret=eef4a638641ac5dcc86a4dc0544c4942103135353738636d2e6465322e686f706e6f64652e696375
+https://t.me/proxy?server=lynx.lanternmoss.top&port=443&secret=ee845ff639d9f01634c9f1c4dfb079b292786170692e6f7a6f6e2e7275
+https://t.me/proxy?server=engine.lovely.lat&port=443&secret=ee17830d1d27853b54661d85d0b4bfcca7786170692e6f7a6f6e2e7275
