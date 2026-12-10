@@ -1,106 +1,106 @@
 {
-  "generated_at": "2026-12-10T15:39:42.731828+00:00",
-  "passed": 860,
+  "generated_at": "2026-12-10T15:44:46.073183+00:00",
+  "passed": 866,
   "selected": [
     {
-      "server": "t1.lava-pro.ru",
+      "server": "torobchesho.co.uk",
       "port": 443,
-      "ip": "217.60.30.225",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 410,
+      "ip": "172.105.29.124",
+      "country": "Canada",
+      "country_code": "CA",
+      "ping_ms": 285,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=t1.lava-pro.ru&port=443&secret=eeee8a146043897a2cc8789f98227f3ae774312e6c6176612d70726f2e7275"
+      "link": "https://t.me/proxy?server=torobchesho.co.uk&port=443&secret=ee5f7ce28a2c4816c6c923dfd4d5630e01746f726f6263686573686f2e636f2e756b"
     },
     {
-      "server": "5.231.223.143",
+      "server": "201.79.136.110",
       "port": 443,
-      "ip": "5.231.223.143",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 418,
+      "ip": "201.79.136.110",
+      "country": "United States",
+      "country_code": "US",
+      "ping_ms": 314,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=5.231.223.143&port=443&secret=ee148b1a33caf4cee0db22e25afc3fe94664652d6369782e6e6574"
+      "link": "https://t.me/proxy?server=201.79.136.110&port=443&secret=eeeb8cd153b40903f81f32e663ecb082e87777772e636c6f7564666c6172652e636f6d"
     },
     {
-      "server": "srv-jstvbp.giverra.sbs",
+      "server": "217.138.215.102",
       "port": 443,
-      "ip": "5.222.66.157",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 455,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=srv-jstvbp.giverra.sbs&port=443&secret=eeb7954a8260a8a93d5f1c2b3eb1567df7646c2e676f6f676c652e636f6d"
-    },
-    {
-      "server": "89.127.201.206",
-      "port": 443,
-      "ip": "89.127.201.206",
-      "country": "Sweden",
-      "country_code": "SE",
-      "ping_ms": 476,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=89.127.201.206&port=443&secret=ee02ad2cb059cc54486e3499efc3170e2c7777772e617669746f2e7275"
-    },
-    {
-      "server": "ultraproxy.shop",
-      "port": 443,
-      "ip": "153.51.112.157",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 615,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=ultraproxy.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275"
-    },
-    {
-      "server": "mtpvideo.my",
-      "port": 443,
-      "ip": "193.23.212.188",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 635,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=mtpvideo.my&port=443&secret=ee616cf892574b078aab3f73e63b8b7df4786170692e6f7a6f6e2e7275"
-    },
-    {
-      "server": "kima.rabotaet.online",
-      "port": 443,
-      "ip": "141.229.38.23",
+      "ip": "217.138.215.102",
       "country": "The Netherlands",
       "country_code": "NL",
-      "ping_ms": 697,
+      "ping_ms": 433,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=kima.rabotaet.online&port=443&secret=ee12e7e5f961f258b04af168a1cba6318a6b696d612e7261626f746165742e6f6e6c696e65"
+      "link": "https://t.me/proxy?server=217.138.215.102&port=443&secret=ee8357954a3df5c26e32a7b8a7978c3f107777772e636974696c696e6b2e7275"
     },
     {
-      "server": "5.160.131.77",
+      "server": "37.114.37.93",
       "port": 443,
-      "ip": "5.160.131.77",
-      "country": "Isle of Man",
-      "country_code": "IM",
-      "ping_ms": 745,
+      "ip": "37.114.37.93",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 445,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=5.160.131.77&port=443&secret=eec51d2f370af4249771b2fef43df676ad7777772e636c6f7564666c6172652e636f6d"
+      "link": "https://t.me/proxy?server=37.114.37.93&port=443&secret=ee100bf723c989ac93cf96a44e108fe87e6769746875622e636f6d"
     },
     {
-      "server": "m2.badwwiwn.win",
+      "server": "t.meow-network.com",
       "port": 443,
-      "ip": "89.169.152.131",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 881,
+      "ip": "68.164.56.186",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "ping_ms": 452,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=m2.badwwiwn.win&port=443&secret=eed2331bea788cb6fbec8a0e0fe4b17c80706574726f766963682e7275"
+      "link": "https://t.me/proxy?server=t.meow-network.com&port=443&secret=ee5622e11fff3e49bcc85280197a6106b5742e6d656f772d6e6574776f726b2e636f6d"
     },
     {
-      "server": "www.zone51.online",
+      "server": "2.27.12.116",
       "port": 443,
-      "ip": "168.100.9.148",
+      "ip": "2.27.12.116",
       "country": "The Netherlands",
       "country_code": "NL",
-      "ping_ms": 977,
+      "ping_ms": 625,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=www.zone51.online&port=443&secret=eefaf243dd3c6f6d19c3d1feb60c85b0237777772e7a6f6e6535312e6f6e6c696e65"
+      "link": "https://t.me/proxy?server=2.27.12.116&port=443&secret=ee19130c695cf699d93f5a31ecf380d4426d742e736b6f746f62617a2e7275"
+    },
+    {
+      "server": "193.23.213.204",
+      "port": 443,
+      "ip": "193.23.213.204",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 663,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=193.23.213.204&port=443&secret=ee5627ca56f4dc1d59ad77547c335bf4bc786170692e6f7a6f6e2e7275"
+    },
+    {
+      "server": "barsik.subaru-volga.com",
+      "port": 443,
+      "ip": "185.188.146.109",
+      "country": "Luxembourg",
+      "country_code": "LU",
+      "ping_ms": 681,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=barsik.subaru-volga.com&port=443&secret=ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c"
+    },
+    {
+      "server": "parts.kemerovo.online",
+      "port": 443,
+      "ip": "85.234.66.204",
+      "country": "Portugal",
+      "country_code": "PT",
+      "ping_ms": 777,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=parts.kemerovo.online&port=443&secret=ee1111222233334444555566667777888874342e6d79726b612e6469676974616c"
+    },
+    {
+      "server": "cdn.turboass.live",
+      "port": 443,
+      "ip": "141.229.57.211",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 926,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=cdn.turboass.live&port=443&secret=ee51116f4018a2b3dfc9bda286c52afe9f656467652e747572626f6173732e6c697665"
     }
   ]
 }
