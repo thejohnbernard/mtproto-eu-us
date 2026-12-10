@@ -638,10 +638,40 @@ def post_to_channel(message):
         raise SystemExit(f"ارسال ناموفق: {resp.get('description')}")
 
 
+SEEN_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "seen_configs.json")
+
+
+def config_seen_keys(node):
+    return {
+        node["line"].split("#")[0],
+        json.dumps(node_identity(node), ensure_ascii=False, default=str),
+    }
+
+
+def load_seen():
+    # Permanent history: every config ever posted, not just recent channel posts.
+    if not os.path.exists(SEEN_FILE):
+        return set()
+    with open(SEEN_FILE, encoding="utf-8") as fh:
+        data = json.load(fh)
+    if not isinstance(data, list):
+        raise ValueError(f"{SEEN_FILE} must contain a JSON list")
+    return {str(item) for item in data}
+
+
+def save_seen(seen):
+    tmp = SEEN_FILE + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as fh:
+        json.dump(sorted(seen), fh, ensure_ascii=False, indent=2)
+        fh.write("\n")
+    os.replace(tmp, SEEN_FILE)
+
+
 def main():
     lines = fetch_sources()
     print("collected:", len(lines))
     hinted, unhinted, seen, dropped = [], [], set(), {}
+    seen_ever = load_seen()
     for line in lines:
         node = parse_link(line)
         if node is None:
@@ -651,7 +681,7 @@ def main():
             dropped[reason] = dropped.get(reason, 0) + 1
             continue
         ident = node_identity(node)
-        if ident in seen:
+        if ident in seen or config_seen_keys(node) & seen_ever:
             continue
         seen.add(ident)
         (hinted if hint_countries(node["name"]) else unhinted).append(node)
@@ -696,9 +726,16 @@ def main():
         posted = {_key(l) for l in re.findall(r'(?:vless|vmess|trojan|ss)://[^< ]+', hist)}
         fresh = [n for n in passed if _key(n["link"]) not in posted and _key(n["line"]) not in posted]
         passed = fresh
+        seen_ever |= posted
+        passed = [n for n in passed if not (config_seen_keys(n) & seen_ever)]
         print("after channel-history dedupe:", len(passed))
     except Exception as exc:
         print("history dedupe skipped:", exc)
+    if not passed:
+        if os.environ.get("DRY_RUN") != "1":
+            save_seen(seen_ever)
+        print("no new configs; nothing posted")
+        return 0
     selected = select_ten(passed, slot)
     if os.environ.get("DRY_RUN") == "1":
         print(re.sub(r"<[^>]+>", "", build_message(selected, len(passed))))
@@ -708,6 +745,9 @@ def main():
         print(f"waiting {wait}s for round quarter")
         time.sleep(wait)
     post_to_channel(build_message(selected, len(passed)))
+    for node in selected:
+        seen_ever |= config_seen_keys(node)
+    save_seen(seen_ever)
     print(f"posted {len(selected)} configs")
     return 0
 
