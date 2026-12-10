@@ -1,106 +1,106 @@
 {
-  "generated_at": "2026-12-10T00:14:43.079383+00:00",
-  "passed": 738,
+  "generated_at": "2026-12-10T00:19:39.899867+00:00",
+  "passed": 745,
   "selected": [
     {
-      "server": "139.162.185.240",
+      "server": "54.93.154.243",
       "port": 443,
-      "ip": "139.162.185.240",
+      "ip": "54.93.154.243",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 481,
+      "ping_ms": 291,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=139.162.185.240&port=443&secret=ee0c19d0d9e710accc359cdc2b1b3939ef3133392d3136322d3138352d3234302e6261636b6e616d652e696f"
+      "link": "https://t.me/proxy?server=54.93.154.243&port=443&secret=eea960c627c9977dcc34bf38a92785a1d97777772e6177732e636f6d"
     },
     {
-      "server": "media.komkmkonid.online",
+      "server": "ratteen.spotting.whirly.gmateleserye.com",
       "port": 443,
-      "ip": "2.31.244.127",
+      "ip": "188.40.167.64",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 489,
+      "ping_ms": 314,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=media.komkmkonid.online&port=443&secret=ee99a1783b986d3a89662ffaf8ad827a596d656469612e6b6f6d6b6d6b6f6e69642e6f6e6c696e65"
+      "link": "https://t.me/proxy?server=ratteen.spotting.whirly.gmateleserye.com&port=443&secret=eea60b7acf2dafd3003483abcb4aa347bd647a656e2e7275"
     },
     {
-      "server": "45.135.194.182",
+      "server": "5.231.223.143",
       "port": 443,
-      "ip": "45.135.194.182",
+      "ip": "5.231.223.143",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 499,
+      "ping_ms": 337,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=45.135.194.182&port=443&secret=ee9ff61ca403084d31252858d00ba18bdb7777772e676f6f676c652e636f6d"
+      "link": "https://t.me/proxy?server=5.231.223.143&port=443&secret=ee148b1a33caf4cee0db22e25afc3fe94664652d6369782e6e6574"
     },
     {
-      "server": "beest-sellerst.co.uk",
+      "server": "cipher.paperteapot.com",
       "port": 443,
-      "ip": "65.109.189.124",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 562,
+      "ip": "193.23.212.237",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 448,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=beest-sellerst.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
+      "link": "https://t.me/proxy?server=cipher.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946369706865722e7061706572746561706f742e636f6d"
     },
     {
-      "server": "2.27.12.116",
+      "server": "glademarble.velvetwindow.cc",
       "port": 443,
-      "ip": "2.27.12.116",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 628,
+      "ip": "193.23.212.237",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 449,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=2.27.12.116&port=443&secret=ee19130c695cf699d93f5a31ecf380d4426d742e736b6f746f62617a2e7275"
+      "link": "https://t.me/proxy?server=glademarble.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94676c6164656d6172626c652e76656c76657477696e646f772e6363"
     },
     {
-      "server": "shared2.ddproxy.xyz",
+      "server": "azure.paperteapot.com",
       "port": 443,
-      "ip": "45.9.42.201",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 649,
+      "ip": "193.23.212.237",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 451,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=shared2.ddproxy.xyz&port=443&secret=eedddddddddddddddddddddddddddddddd6d2e6265626f6f2e7275"
+      "link": "https://t.me/proxy?server=azure.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94617a7572652e7061706572746561706f742e636f6d"
     },
     {
-      "server": "download.antenna-mzt.live",
+      "server": "azure.velvetwindow.cc",
       "port": 443,
-      "ip": "135.126.43.38",
+      "ip": "193.23.212.237",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 452,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=azure.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94617a7572652e76656c76657477696e646f772e6363"
+    },
+    {
+      "server": "dune.paperteapot.com",
+      "port": 443,
+      "ip": "193.23.212.237",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 454,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=dune.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9464756e652e7061706572746561706f742e636f6d"
+    },
+    {
+      "server": "ruby.velvetwindow.cc",
+      "port": 443,
+      "ip": "193.23.212.237",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 454,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=ruby.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94727562792e76656c76657477696e646f772e6363"
+    },
+    {
+      "server": "redflag.cc.tspu.top",
+      "port": 443,
+      "ip": "80.47.31.64",
       "country": "Poland",
       "country_code": "PL",
-      "ping_ms": 652,
+      "ping_ms": 455,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=download.antenna-mzt.live&port=443&secret=ee1c6761642b274970692424d6ee5dc05e646f776e6c6f61642e616e74656e6e612d6d7a742e6c697665"
-    },
-    {
-      "server": "stone.paperteapot.com",
-      "port": 443,
-      "ip": "193.23.212.237",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 656,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=stone.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9473746f6e652e7061706572746561706f742e636f6d"
-    },
-    {
-      "server": "harborwinter.paperteapot.com",
-      "port": 443,
-      "ip": "193.23.212.237",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 657,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=harborwinter.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94686172626f7277696e7465722e7061706572746561706f742e636f6d"
-    },
-    {
-      "server": "aurora.paperteapot.com",
-      "port": 443,
-      "ip": "193.23.212.237",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 658,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=aurora.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946175726f72612e7061706572746561706f742e636f6d"
+      "link": "https://t.me/proxy?server=redflag.cc.tspu.top&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363"
     }
   ]
 }
