@@ -1,16 +1,26 @@
 {
-  "generated_at": "2026-12-10T07:04:33.098379+00:00",
-  "passed": 1,
+  "generated_at": "2026-12-10T07:09:30.069340+00:00",
+  "passed": 2,
   "selected": [
     {
-      "server": "cdncoast.com",
+      "server": "e.api.alruno.casa",
+      "port": 1443,
+      "ip": "9.247.112.11",
+      "country": "Finland",
+      "country_code": "FI",
+      "ping_ms": 343,
+      "kind": "dd",
+      "link": "https://t.me/proxy?server=e.api.alruno.casa&port=1443&secret=dd8ef6ae2a68829529b0cf66f8826baa63"
+    },
+    {
+      "server": "ravanai.ravangroup.xyz",
       "port": 443,
-      "ip": "136.234.95.115",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 781,
+      "ip": "5.222.83.139",
+      "country": "Finland",
+      "country_code": "FI",
+      "ping_ms": 535,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=cdncoast.com&port=443&secret=eea0802366dd565a104bdfb2f9e390c2d4686f66662e7275"
+      "link": "https://t.me/proxy?server=ravanai.ravangroup.xyz&port=443&secret=eec0bb1b9536b6cb3f00755288de3efd6b7777772e636c6f7564666c6172652e636f6d"
     }
   ]
 }

@@ -1,1 +1,2 @@
-https://t.me/proxy?server=cdncoast.com&port=443&secret=eea0802366dd565a104bdfb2f9e390c2d4686f66662e7275
+https://t.me/proxy?server=e.api.alruno.casa&port=1443&secret=dd8ef6ae2a68829529b0cf66f8826baa63
+https://t.me/proxy?server=ravanai.ravangroup.xyz&port=443&secret=eec0bb1b9536b6cb3f00755288de3efd6b7777772e636c6f7564666c6172652e636f6d
