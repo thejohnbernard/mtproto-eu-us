@@ -1,106 +1,106 @@
 {
-  "generated_at": "2026-12-10T03:14:49.118631+00:00",
-  "passed": 753,
+  "generated_at": "2026-12-10T03:19:46.400201+00:00",
+  "passed": 749,
   "selected": [
     {
-      "server": "as.mkim.click",
+      "server": "spb1.webvirt.cloud",
       "port": 443,
-      "ip": "23.164.244.74",
-      "country": "United States",
-      "country_code": "US",
-      "ping_ms": 465,
+      "ip": "191.44.123.192",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 408,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=as.mkim.click&port=443&secret=ee2dfa3526fc70b7abd7a09eade6ccea1f61732e6d6b696d2e636c69636b"
+      "link": "https://t.me/proxy?server=spb1.webvirt.cloud&port=443&secret=ee938dd87467bc49301de2e9765cf20f4374656c2e776562766972742e636c6f7564"
     },
     {
-      "server": "yastatic.co.uk",
-      "port": 443,
-      "ip": "46.183.112.135",
-      "country": "Spain",
-      "country_code": "ES",
-      "ping_ms": 505,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=yastatic.co.uk&port=443&secret=ee4d529b445ca1cfa716b340ef99877570727a796d68702e79617374617469632e6e6574"
-    },
-    {
-      "server": "suodbo.co.uk",
-      "port": 443,
-      "ip": "65.109.218.213",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 527,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=suodbo.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
-    },
-    {
-      "server": "annexationist.barometrically.rudderpost.pinoywebtv.com",
+      "server": "cembalo.dorcas.hydrogen.pinoywebtv.com",
       "port": 443,
       "ip": "188.40.167.64",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 541,
+      "ping_ms": 430,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=annexationist.barometrically.rudderpost.pinoywebtv.com&port=443&secret=ee08a86cc796e4874ed8a451a8f7f00964647a656e2e7275"
+      "link": "https://t.me/proxy?server=cembalo.dorcas.hydrogen.pinoywebtv.com&port=443&secret=ee1181b4783faf900567e3d3d57e4c374d647a656e2e7275"
     },
     {
-      "server": "135.126.43.249",
+      "server": "45.67.217.181",
       "port": 443,
-      "ip": "135.126.43.249",
-      "country": "Poland",
-      "country_code": "PL",
-      "ping_ms": 619,
+      "ip": "45.67.217.181",
+      "country": "France",
+      "country_code": "FR",
+      "ping_ms": 431,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=135.126.43.249&port=443&secret=eeb9164a6d41fac22b4c88cc4c47e93000616e74656e6e612d6d7a742e6c697665"
+      "link": "https://t.me/proxy?server=45.67.217.181&port=443&secret=ee3b9d9072bf6fde24084b8f73fc2a13c97777772e636c6f7564666c6172652e636f6d"
     },
     {
-      "server": "cdncrest.org",
+      "server": "unlimited.maxvpn.me",
       "port": 443,
-      "ip": "178.72.151.111",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 657,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=cdncrest.org&port=443&secret=eef552bc71f558e74dcdd4300a950b493c686f66662e7275"
-    },
-    {
-      "server": "awd.subaru-volga.com",
-      "port": 443,
-      "ip": "168.100.10.115",
+      "ip": "185.211.79.120",
       "country": "The Netherlands",
       "country_code": "NL",
-      "ping_ms": 660,
+      "ping_ms": 431,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=awd.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c"
+      "link": "https://t.me/proxy?server=unlimited.maxvpn.me&port=443&secret=eee613e5ad5a715b314a795b63ef63c0467777772e6d6963726f736f66742e636f6d"
     },
     {
-      "server": "cdnmarina.com",
+      "server": "newshound.preoccupation.zymase.teleseryeme.com",
       "port": 443,
-      "ip": "139.100.200.153",
+      "ip": "188.40.167.64",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 437,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=newshound.preoccupation.zymase.teleseryeme.com&port=443&secret=eed206530067b67e52d66c1b7ee9b481ef647a656e2e7275"
+    },
+    {
+      "server": "waw.telehelp.one",
+      "port": 443,
+      "ip": "193.23.213.8",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 499,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=waw.telehelp.one&port=443&secret=ee8a971b10267e5b9690610869ade37e7a7761772e74656c6568656c702e6f6e65"
+    },
+    {
+      "server": "89.127.201.206",
+      "port": 443,
+      "ip": "89.127.201.206",
+      "country": "Sweden",
+      "country_code": "SE",
+      "ping_ms": 508,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=89.127.201.206&port=443&secret=ee02ad2cb059cc54486e3499efc3170e2c7777772e617669746f2e7275"
+    },
+    {
+      "server": "irl.firemedia.digital",
+      "port": 443,
+      "ip": "31.57.158.165",
+      "country": "Latvia",
+      "country_code": "LV",
+      "ping_ms": 526,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=irl.firemedia.digital&port=443&secret=eeadd144b0531c1a9f5947e3cb29dc4fd569726c2e666972656d656469612e6469676974616c"
+    },
+    {
+      "server": "teledomen.lol",
+      "port": 443,
+      "ip": "37.128.167.43",
       "country": "Russia",
       "country_code": "RU",
-      "ping_ms": 667,
+      "ping_ms": 572,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=cdnmarina.com&port=443&secret=ee1cb0e93889a416870dfa31b58f59f4bd686f66662e7275"
+      "link": "https://t.me/proxy?server=teledomen.lol&port=443&secret=ee47865459ee8e60d17b7374b5c7b53d086d6170792e636f6d"
     },
     {
-      "server": "iris.paperteapot.com",
+      "server": "mkima.davay.click",
       "port": 443,
-      "ip": "193.23.212.237",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 670,
+      "ip": "23.164.244.74",
+      "country": "United States",
+      "country_code": "US",
+      "ping_ms": 596,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=iris.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94697269732e7061706572746561706f742e636f6d"
-    },
-    {
-      "server": "sapphireaurora.paperteapot.com",
-      "port": 443,
-      "ip": "193.23.212.237",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 671,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=sapphireaurora.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9473617070686972656175726f72612e7061706572746561706f742e636f6d"
+      "link": "https://t.me/proxy?server=mkima.davay.click&port=443&secret=ee39300be14c4d54704c92416d555fa7026d6b696d612e64617661792e636c69636b"
     }
   ]
 }
