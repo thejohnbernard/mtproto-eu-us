@@ -9,7 +9,7 @@ on:
         default: false
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: v2ray-eu-us-ca
@@ -36,3 +36,11 @@ jobs:
           CHANNEL: "@danhiil"
           DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
         run: python v2ray_collect_and_post.py
+      - name: Commit seen history
+        if: ${{ always() && !inputs.dry_run }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add seen_configs.json
+          git diff --cached --quiet || git commit -m "Update seen configs [skip ci]"
+          for i in 1 2 3; do git pull --rebase && git push && break; [ $i = 3 ] && exit 1; sleep 5; done
