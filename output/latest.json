@@ -1,106 +1,106 @@
 {
-  "generated_at": "2026-12-10T13:44:45.336886+00:00",
-  "passed": 885,
+  "generated_at": "2026-12-10T13:49:38.576561+00:00",
+  "passed": 899,
   "selected": [
     {
-      "server": "190.2.144.63",
+      "server": "165.245.161.252",
       "port": 443,
-      "ip": "190.2.144.63",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 417,
+      "ip": "165.245.161.252",
+      "country": "United States",
+      "country_code": "US",
+      "ping_ms": 125,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=190.2.144.63&port=443&secret=eea3c15217ac9f487f3a9c2a1cab661ebb7777772e676f6f676c652e636f6d"
+      "link": "https://t.me/proxy?server=165.245.161.252&port=443&secret=ee8e2967cbb062e33bbcf5f9ff0af093bb7777772e636c6f7564666c6172652e636f6d"
     },
     {
-      "server": "ripo43.mosswren.vip",
+      "server": "178.104.89.21",
       "port": 443,
-      "ip": "193.23.212.207",
+      "ip": "178.104.89.21",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 499,
+      "ping_ms": 324,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=ripo43.mosswren.vip&port=443&secret=eecd7b5204a28b47f7cc34c67357433608706574726f766963682e7275"
+      "link": "https://t.me/proxy?server=178.104.89.21&port=443&secret=eed88db99ee3721f0fcb40a4ff63b5cd28646967696b616c612e636f6d"
     },
     {
-      "server": "212.147.241.136",
+      "server": "tnnls.k.vu",
       "port": 443,
-      "ip": "212.147.241.136",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 501,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=212.147.241.136&port=443&secret=eeed0542373d8297f689458ff7dd1a4ba87777772e636c6f7564666c6172652e636f6d"
-    },
-    {
-      "server": "mt-sw.alex-photo-notes.pl",
-      "port": 443,
-      "ip": "84.22.148.129",
+      "ip": "144.31.230.138",
       "country": "Sweden",
       "country_code": "SE",
-      "ping_ms": 517,
+      "ping_ms": 422,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=mt-sw.alex-photo-notes.pl&port=443&secret=eeee677bf5d2356b3744e1208cc35d70887777772e676f6f676c652e636f6d"
+      "link": "https://t.me/proxy?server=tnnls.k.vu&port=443&secret=eefcbdb7ddc543db19046e07a2861cf5ee746e6e6c732e6b2e7675"
     },
     {
-      "server": "po.lock1.app",
+      "server": "petalcinder.heronglade.space",
       "port": 443,
-      "ip": "13.140.199.176",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 518,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=po.lock1.app&port=443&secret=ee1c770940ea7b3d67be7ecd6e24b8ca54706574726f766963682e7275"
-    },
-    {
-      "server": "srv-nluwze.mtshop.xyz",
-      "port": 443,
-      "ip": "5.222.42.135",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 518,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=srv-nluwze.mtshop.xyz&port=443&secret=ee83fdd427c925534b0b1ecda3c291b906646c2e676f6f676c652e636f6d"
-    },
-    {
-      "server": "crocus.ostrogoth.pediment.pinoyteleseryeonline.com",
-      "port": 443,
-      "ip": "188.40.167.64",
+      "ip": "193.23.212.179",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 559,
+      "ping_ms": 440,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=crocus.ostrogoth.pediment.pinoyteleseryeonline.com&port=443&secret=ee8c97ed759de7fecd4028237e8639fa6a647a656e2e7275"
+      "link": "https://t.me/proxy?server=petalcinder.heronglade.space&port=443&secret=ee104dfe5da09d676c233f72e6d8daaef4706574726f766963682e7275"
     },
     {
-      "server": "45.12.238.22",
+      "server": "191.44.90.143",
       "port": 443,
-      "ip": "45.12.238.22",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 622,
+      "ip": "191.44.90.143",
+      "country": "Finland",
+      "country_code": "FI",
+      "ping_ms": 444,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=45.12.238.22&port=443&secret=eea339ca5cc76d3f7946a1356a63f0947d6d2e6265626f6f2e7275"
+      "link": "https://t.me/proxy?server=191.44.90.143&port=443&secret=ee24c8636b7e946779a023ee708370719b6e79706f39342e6d6f73737772656e2e766970"
     },
     {
-      "server": "static.antenna-mzt.live",
+      "server": "a03.lovely.lat",
       "port": 443,
-      "ip": "135.126.42.72",
+      "ip": "193.23.213.112",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 450,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=a03.lovely.lat&port=443&secret=ee9c7a6d939ff74a71b54cb7bdea60fd6a6d2e6265626f6f2e7275"
+    },
+    {
+      "server": "redflag.yazaebalsyadelatproxy.com",
+      "port": 443,
+      "ip": "80.47.31.26",
       "country": "Poland",
       "country_code": "PL",
-      "ping_ms": 633,
+      "ping_ms": 450,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=static.antenna-mzt.live&port=443&secret=ee5a42e3752e724f2fdae9c117e7f076fe73746f72652e737465616d706f77657265642e636f6d"
+      "link": "https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.com&port=443&secret=ee69e899d89ec68e220ca177557322b27f724564466c41672e79417a416542614c73596144654c615470526f58792e6343"
     },
     {
-      "server": "salut.telehelp.top",
+      "server": "valenki.kemerovo.online",
       "port": 443,
-      "ip": "193.23.213.226",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 637,
+      "ip": "85.234.66.50",
+      "country": "Portugal",
+      "country_code": "PT",
+      "ping_ms": 544,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=salut.telehelp.top&port=443&secret=ee39a67a7ff5e534b8afba67e0a6bafdd373616c75742e74656c6568656c702e746f70"
+      "link": "https://t.me/proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65"
+    },
+    {
+      "server": "n3eec28.tidalcache.com",
+      "port": 443,
+      "ip": "151.243.225.103",
+      "country": "France",
+      "country_code": "FR",
+      "ping_ms": 710,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=n3eec28.tidalcache.com&port=443&secret=ee5c89ab20266ce759f96a0745b63d7cdf656467652e746964616c63616368652e636f6d"
+    },
+    {
+      "server": "git.zhaopn.xyz",
+      "port": 443,
+      "ip": "37.128.165.188",
+      "country": "Russia",
+      "country_code": "RU",
+      "ping_ms": 1119,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=git.zhaopn.xyz&port=443&secret=ee22b3c977c97a3a27c585479d4952c0646769742e7a68616f706e2e78797a"
     }
   ]
 }
