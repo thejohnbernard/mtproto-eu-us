@@ -1,106 +1,106 @@
 {
-  "generated_at": "2026-12-10T05:04:30.686876+00:00",
-  "passed": 85,
+  "generated_at": "2026-12-10T05:09:30.756867+00:00",
+  "passed": 34,
   "selected": [
     {
-      "server": "free.tprox.net",
-      "port": 443,
-      "ip": "51.159.64.87",
+      "server": "212.47.236.50",
+      "port": 38443,
+      "ip": "212.47.236.50",
       "country": "France",
       "country_code": "FR",
-      "ping_ms": 182,
+      "ping_ms": 302,
       "kind": "dd",
-      "link": "https://t.me/proxy?server=free.tprox.net&port=443&secret=dd583de2881533667b60a718e9bf8049e9"
+      "link": "https://t.me/proxy?server=212.47.236.50&port=38443&secret=ddca11911c0de0faffec7edbada55cab1e"
     },
     {
-      "server": "88.211.218.115",
-      "port": 28854,
-      "ip": "88.211.218.115",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 185,
-      "kind": "dd",
-      "link": "https://t.me/proxy?server=88.211.218.115&port=28854&secret=dd5857ac1b136fdc9b05309402e95e65a7"
-    },
-    {
-      "server": "45.43.92.149",
+      "server": "103.161.35.56",
       "port": 443,
-      "ip": "45.43.92.149",
+      "ip": "103.161.35.56",
       "country": "The Netherlands",
       "country_code": "NL",
-      "ping_ms": 187,
+      "ping_ms": 311,
       "kind": "dd",
-      "link": "https://t.me/proxy?server=45.43.92.149&port=443&secret=dd91e22862830fa52c8ccba7309574af6b"
+      "link": "https://t.me/proxy?server=103.161.35.56&port=443&secret=dd79e7010200010007f0030386e24c3add"
     },
     {
-      "server": "87.248.149.213",
+      "server": "87.248.149.218",
       "port": 8880,
-      "ip": "87.248.149.213",
+      "ip": "87.248.149.218",
       "country": "The Netherlands",
       "country_code": "NL",
-      "ping_ms": 208,
+      "ping_ms": 321,
       "kind": "dd",
-      "link": "https://t.me/proxy?server=87.248.149.213&port=8880&secret=dd79e344818749bd7ac519130220c25d09"
+      "link": "https://t.me/proxy?server=87.248.149.218&port=8880&secret=dd1603010200010001fc030386e24c3add"
     },
     {
-      "server": "1719ph1a.ir.ir.ir.meli-n12.info",
-      "port": 8443,
-      "ip": "5.222.26.128",
+      "server": "212.100.171.145",
+      "port": 2096,
+      "ip": "212.100.171.145",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 323,
+      "kind": "dd",
+      "link": "https://t.me/proxy?server=212.100.171.145&port=2096&secret=dd57fc8a8ecb0e864aef343c6450aa23e5"
+    },
+    {
+      "server": "bo0ji.co.uk",
+      "port": 443,
+      "ip": "65.109.219.158",
       "country": "Finland",
       "country_code": "FI",
-      "ping_ms": 271,
+      "ping_ms": 369,
       "kind": "dd",
-      "link": "https://t.me/proxy?server=1719ph1a.ir.ir.ir.meli-n12.info&port=8443&secret=dd104462821249bd7ac519130220c25d09"
+      "link": "https://t.me/proxy?server=bo0ji.co.uk&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b"
     },
     {
-      "server": "2.31.216.173",
-      "port": 2525,
-      "ip": "2.31.216.173",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 297,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=2.31.216.173&port=2525&secret=ee2e93e3cff9cc36c0d735b6a42495020a7777772e636c6f7564666c6172652e636f6d"
-    },
-    {
-      "server": "192.248.182.245",
-      "port": 8446,
-      "ip": "192.248.182.245",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 306,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=192.248.182.245&port=8446&secret=eeb94b1608c7f4f0ff1bca3ad4abb5cc77617a7572652e6d6963726f736f66742e636f6d"
-    },
-    {
-      "server": "ppl.vpnpplvpn.top",
+      "server": "lemonmoss45.mywire.org",
       "port": 8443,
-      "ip": "186.246.4.174",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 463,
+      "ip": "93.123.12.166",
+      "country": "Bulgaria",
+      "country_code": "BG",
+      "ping_ms": 372,
       "kind": "dd",
-      "link": "https://t.me/proxy?server=ppl.vpnpplvpn.top&port=8443&secret=ddbd7949ea22934a3af773233bd1e6cd87"
+      "link": "https://t.me/proxy?server=lemonmoss45.mywire.org&port=8443&secret=dd70746ef0b2d5c1b9cb71566e646280d2"
     },
     {
-      "server": "zephyr.tealbriar.xyz",
-      "port": 8443,
-      "ip": "193.23.213.74",
+      "server": "tg4.quki-hub.com",
+      "port": 9443,
+      "ip": "72.56.94.135",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 492,
+      "kind": "dd",
+      "link": "https://t.me/proxy?server=tg4.quki-hub.com&port=9443&secret=dd58737358dee675be48618b79ece66f8c"
+    },
+    {
+      "server": "217.60.252.225",
+      "port": 443,
+      "ip": "217.60.252.225",
+      "country": "France",
+      "country_code": "FR",
+      "ping_ms": 552,
+      "kind": "dd",
+      "link": "https://t.me/proxy?server=217.60.252.225&port=443&secret=dddf3b8a760a51f2fd7c24f8a2fc26327f"
+    },
+    {
+      "server": "mo.lock1.app",
+      "port": 8080,
+      "ip": "185.194.38.138",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 478,
+      "ping_ms": 572,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=zephyr.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f64726976652e676f6f676c652e636f6d"
+      "link": "https://t.me/proxy?server=mo.lock1.app&port=8080&secret=eebe6d4f6c02e438a11fa22bf503491e90706574726f766963682e7275"
     },
     {
-      "server": "api-endpoint.burgerking.fun",
-      "port": 4443,
-      "ip": "48.102.207.246",
-      "country": "Poland",
-      "country_code": "PL",
-      "ping_ms": 680,
+      "server": "193.23.212.16",
+      "port": 8443,
+      "ip": "193.23.212.16",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 676,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=api-endpoint.burgerking.fun&port=4443&secret=eef4070d44706a556df403944c7c8aa8236170692d656e64706f696e742e6275726765726b696e672e66756e"
+      "link": "https://t.me/proxy?server=193.23.212.16&port=8443&secret=eef32039221f9a0a89f18c7388f97f8a39706574726f766963682e7275"
     }
   ]
 }
