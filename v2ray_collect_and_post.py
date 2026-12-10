@@ -589,21 +589,37 @@ COUNTRY_FA = {"US": "آمریکا", "CA": "کانادا", "DE": "آلمان", "N
 def select_ten(passed, slot):
     pool = sorted(passed, key=lambda n: n["ping_ms"])
     rng = random.Random(slot)
-    top = pool[:80]
+    top = pool[:200]
     rng.shuffle(top)
     selected, per_country = [], {}
+    used = set()
+
+    def _keys(node):
+        keys = {f"exit:{node.get('ip')}", json.dumps(node_identity(node), ensure_ascii=False, default=str)}
+        if node.get("uuid"):
+            keys.add(f"uuid:{str(node['uuid']).lower()}")
+        if node.get("type") == "trojan" and node.get("password"):
+            keys.add(f"trojan-pw:{node['password']}")
+        return keys
+
+    def _take(node):
+        selected.append(node)
+        used.update(_keys(node))
+        per_country[node["cc"]] = per_country.get(node["cc"], 0) + 1
+
     for node in top:
         if len(selected) >= POST_COUNT:
             break
+        if _keys(node) & used:
+            continue
         if per_country.get(node["cc"], 0) >= MAX_PER_COUNTRY:
             continue
-        selected.append(node)
-        per_country[node["cc"]] = per_country.get(node["cc"], 0) + 1
+        _take(node)
     for node in pool:
         if len(selected) >= POST_COUNT:
             break
-        if node not in selected:
-            selected.append(node)
+        if node not in selected and not (_keys(node) & used):
+            _take(node)
     selected.sort(key=lambda n: n["ping_ms"])
     return selected
 
@@ -642,10 +658,44 @@ SEEN_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "seen_confi
 
 
 def config_seen_keys(node):
-    return {
+    keys = {
         node["line"].split("#")[0],
         json.dumps(node_identity(node), ensure_ascii=False, default=str),
     }
+    t = node.get("type")
+    if t in ("vless", "vmess") and node.get("uuid"):
+        keys.add(f"uuid:{str(node['uuid']).lower()}")
+    if t == "trojan" and node.get("password"):
+        keys.add(f"trojan-pw:{node['password']}")
+    host = node.get("host") or node.get("sni")
+    cred = node.get("uuid") or node.get("password")
+    if host and cred:
+        keys.add(f"host-cred:{t}:{str(host).lower()}:{cred}")
+    if node.get("ip"):
+        keys.add(f"exit:{node['ip']}")
+    return keys
+
+
+def expand_seen(seen):
+    # Old seen entries are full URIs and identity JSON; derive uuid /
+    # credential keys from them so reuse on another host is blocked too.
+    out = set(seen)
+    for item in seen:
+        if "://" in item:
+            node = parse_link(item)
+            if node:
+                out |= config_seen_keys(node)
+            continue
+        try:
+            ident = json.loads(item)
+        except Exception:
+            continue
+        if isinstance(ident, list) and len(ident) > 3 and ident[3]:
+            if ident[0] in ("vless", "vmess"):
+                out.add(f"uuid:{str(ident[3]).lower()}")
+            elif ident[0] == "trojan":
+                out.add(f"trojan-pw:{ident[3]}")
+    return out
 
 
 def load_seen():
@@ -656,7 +706,7 @@ def load_seen():
         data = json.load(fh)
     if not isinstance(data, list):
         raise ValueError(f"{SEEN_FILE} must contain a JSON list")
-    return {str(item) for item in data}
+    return expand_seen({str(item) for item in data})
 
 
 def save_seen(seen):
@@ -672,6 +722,7 @@ def main():
     print("collected:", len(lines))
     hinted, unhinted, seen, dropped = [], [], set(), {}
     seen_ever = load_seen()
+    run_keys = set()
     for line in lines:
         node = parse_link(line)
         if node is None:
@@ -681,9 +732,10 @@ def main():
             dropped[reason] = dropped.get(reason, 0) + 1
             continue
         ident = node_identity(node)
-        if ident in seen or config_seen_keys(node) & seen_ever:
+        if ident in seen or config_seen_keys(node) & seen_ever or config_seen_keys(node) & run_keys:
             continue
         seen.add(ident)
+        run_keys |= config_seen_keys(node)
         (hinted if hint_countries(node["name"]) else unhinted).append(node)
     print("secure candidates:", len(hinted) + len(unhinted), "dropped:", dropped)
     slot = int(time.time() // 900)
@@ -723,14 +775,25 @@ def main():
         hist = _html.unescape(_html.unescape(_html.unescape(hist)))  # channel HTML double-escapes & as &amp;amp;
         def _key(link):
             return link.split("#")[0]
-        posted = {_key(l) for l in re.findall(r'(?:vless|vmess|trojan|ss)://[^< ]+', hist)}
+        posted_links = re.findall(r'(?:vless|vmess|trojan|ss)://[^< ]+', hist)
+        posted = {_key(l) for l in posted_links}
         fresh = [n for n in passed if _key(n["link"]) not in posted and _key(n["line"]) not in posted]
         passed = fresh
         seen_ever |= posted
+        for _l in posted_links:
+            _node = parse_link(_l)
+            if _node:
+                seen_ever |= config_seen_keys(_node)
+            if "#" in _l:
+                _frag = urllib.parse.unquote(_l.split("#", 1)[1])
+                _m = re.search(r"\|\s*([0-9a-fA-F:.]+)\s*\|", _frag)
+                if _m:
+                    seen_ever.add(f"exit:{_m.group(1)}")
         passed = [n for n in passed if not (config_seen_keys(n) & seen_ever)]
         print("after channel-history dedupe:", len(passed))
     except Exception as exc:
         print("history dedupe skipped:", exc)
+    passed = [n for n in passed if not (config_seen_keys(n) & seen_ever)]
     if not passed:
         if os.environ.get("DRY_RUN") != "1":
             save_seen(seen_ever)
