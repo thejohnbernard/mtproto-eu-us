@@ -1,16 +1,36 @@
 {
-  "generated_at": "2026-12-10T13:09:29.583400+00:00",
-  "passed": 1,
+  "generated_at": "2026-12-10T13:34:28.576327+00:00",
+  "passed": 50,
   "selected": [
     {
-      "server": "109.196.100.70",
+      "server": "linen.ashwren.xyz",
       "port": 443,
-      "ip": "109.196.100.70",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 389,
-      "kind": "dd",
-      "link": "https://t.me/proxy?server=109.196.100.70&port=443&secret=dd9d137443c118caab90485732ae358230"
+      "ip": "193.23.212.198",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 670,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=linen.ashwren.xyz&port=443&secret=ee6fcf868535df2309ee2f6ea5a6563ef96f7a6f6e2e7275"
+    },
+    {
+      "server": "gold.armyane.top",
+      "port": 443,
+      "ip": "193.23.212.226",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 677,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=gold.armyane.top&port=443&secret=eea4595c00493e530161a6e25a9cef8ccb676f6c642e61726d79616e652e746f70"
+    },
+    {
+      "server": "gavi83.sorrelbay.xyz",
+      "port": 443,
+      "ip": "193.23.213.246",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 682,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=gavi83.sorrelbay.xyz&port=443&secret=ee26b9ec16854635afb251cb286cd72618617669746f2e7275"
     }
   ]
 }

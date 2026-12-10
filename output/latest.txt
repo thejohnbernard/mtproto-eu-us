@@ -1,1 +1,3 @@
-https://t.me/proxy?server=109.196.100.70&port=443&secret=dd9d137443c118caab90485732ae358230
+https://t.me/proxy?server=linen.ashwren.xyz&port=443&secret=ee6fcf868535df2309ee2f6ea5a6563ef96f7a6f6e2e7275
+https://t.me/proxy?server=gold.armyane.top&port=443&secret=eea4595c00493e530161a6e25a9cef8ccb676f6c642e61726d79616e652e746f70
+https://t.me/proxy?server=gavi83.sorrelbay.xyz&port=443&secret=ee26b9ec16854635afb251cb286cd72618617669746f2e7275
