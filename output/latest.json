@@ -1,36 +1,16 @@
 {
-  "generated_at": "2026-12-10T13:04:23.760982+00:00",
-  "passed": 68,
+  "generated_at": "2026-12-10T13:09:29.583400+00:00",
+  "passed": 1,
   "selected": [
     {
-      "server": "pixel.heronglade.space",
+      "server": "109.196.100.70",
       "port": 443,
-      "ip": "193.23.212.179",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 468,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=pixel.heronglade.space&port=443&secret=ee98d3085f116d2177ffad4b9fdbf359a2786170692e6f7a6f6e2e7275"
-    },
-    {
-      "server": "a01.lovely.lat",
-      "port": 443,
-      "ip": "193.23.213.112",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 485,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=a01.lovely.lat&port=443&secret=ee499cbaa63a17e5071d5babf1ccba89f36d2e6265626f6f2e7275"
-    },
-    {
-      "server": "flint.kelpmoor.xyz",
-      "port": 443,
-      "ip": "193.23.213.250",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 508,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=flint.kelpmoor.xyz&port=443&secret=ee568f10f8c56e8425b4b473e38df4dbe1706574726f766963682e7275"
+      "ip": "109.196.100.70",
+      "country": "Russia",
+      "country_code": "RU",
+      "ping_ms": 389,
+      "kind": "dd",
+      "link": "https://t.me/proxy?server=109.196.100.70&port=443&secret=dd9d137443c118caab90485732ae358230"
     }
   ]
 }
