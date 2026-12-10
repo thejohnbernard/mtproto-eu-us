@@ -32,12 +32,12 @@ jobs:
           CHANNEL: "@danhiil"
           DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
         run: python collect_and_post.py
-      - name: Commit latest output
-        if: ${{ !inputs.dry_run }}
+      - name: Commit latest output and seen history
+        if: ${{ always() && !inputs.dry_run }}
         run: |
           mkdir -p output
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add output/
+          git add output/ seen_proxies.json
           git diff --cached --quiet || git commit -m "Update latest proxies"
-          git push
+          for i in 1 2 3; do git pull --rebase && git push && break; [ $i = 3 ] && exit 1; sleep 5; done
