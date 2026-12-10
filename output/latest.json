@@ -1,106 +1,106 @@
 {
-  "generated_at": "2026-12-10T04:54:33.831251+00:00",
-  "passed": 194,
+  "generated_at": "2026-12-10T04:59:32.349112+00:00",
+  "passed": 139,
   "selected": [
     {
-      "server": "156.229.167.222",
-      "port": 5201,
-      "ip": "156.229.167.222",
-      "country": "United States",
-      "country_code": "US",
-      "ping_ms": 244,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=156.229.167.222&port=5201&secret=ee3a51554a1c8542cc36572fd59c2f63f4617a7572652e6d6963726f736f66742e636f6d"
-    },
-    {
-      "server": "login.kerfilia.info",
-      "port": 6775,
-      "ip": "185.84.156.46",
+      "server": "free-vpn-maxvpn.maxvpn.me",
+      "port": 2053,
+      "ip": "185.211.79.120",
       "country": "The Netherlands",
       "country_code": "NL",
-      "ping_ms": 461,
+      "ping_ms": 322,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=login.kerfilia.info&port=6775&secret=eee9a4f23b1d768c04a8d7f39120ca5b6e626973636f7474692e79656b74616e65742e636f6d"
+      "link": "https://t.me/proxy?server=free-vpn-maxvpn.maxvpn.me&port=2053&secret=eee613e5ad5a715b314a795b63ef63c0467777772e676f6f676c652e636f6d"
     },
     {
       "server": "79.137.196.223",
-      "port": 19443,
+      "port": 21443,
       "ip": "79.137.196.223",
       "country": "The Netherlands",
       "country_code": "NL",
-      "ping_ms": 469,
+      "ping_ms": 344,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=79.137.196.223&port=19443&secret=ee34faea79631cc8b7b884a3d513857e7b7777772e636c6f7564666c6172652e636f6d"
+      "link": "https://t.me/proxy?server=79.137.196.223&port=21443&secret=ee70d02df07ecb5669b6eb010aba55eab07777772e636c6f7564666c6172652e636f6d"
+    },
+    {
+      "server": "always.for.you.ir.mausjakaqd.info",
+      "port": 88,
+      "ip": "83.243.86.244",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 350,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=always.for.you.ir.mausjakaqd.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e6963646e2e79656b74616e65742e636f6d"
     },
     {
       "server": "79.137.196.223",
-      "port": 8443,
+      "port": 18443,
       "ip": "79.137.196.223",
       "country": "The Netherlands",
       "country_code": "NL",
-      "ping_ms": 493,
+      "ping_ms": 352,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=79.137.196.223&port=8443&secret=eeeeacd334a255675ccc880cb6b8c9caf07777772e636c6f7564666c6172652e636f6d"
+      "link": "https://t.me/proxy?server=79.137.196.223&port=18443&secret=eefd7ec32323aa5b4fc5cdd6b7dd28836a7777772e636c6f7564666c6172652e636f6d"
     },
     {
-      "server": "canaliculate.dago.isobaric.washability.welterweight.umatno.info",
-      "port": 37806,
+      "server": "became.dissenter.houseless.observed.reminiscent.ugara.net",
+      "port": 18384,
       "ip": "88.198.67.154",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 500,
+      "ping_ms": 398,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=canaliculate.dago.isobaric.washability.welterweight.umatno.info&port=37806&secret=eeb8d8bd031598309e066afffc53a4c665647a656e2e7275"
+      "link": "https://t.me/proxy?server=became.dissenter.houseless.observed.reminiscent.ugara.net&port=18384&secret=ee6d51b6b69a15c40867d5c588bfd0a96b647a656e2e7275"
     },
     {
-      "server": "s2.forwardmt.com",
-      "port": 2087,
-      "ip": "65.109.214.58",
+      "server": "191.44.90.128",
+      "port": 8443,
+      "ip": "191.44.90.128",
       "country": "Finland",
       "country_code": "FI",
-      "ping_ms": 547,
+      "ping_ms": 496,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=s2.forwardmt.com&port=2087&secret=ee9a65cb7efd7a4f5b4bf87b6c5de26931636c6f7564666c6172652e636f6d"
+      "link": "https://t.me/proxy?server=191.44.90.128&port=8443&secret=eecb0a865fc8ad867218577c385baba8cb64726976652e676f6f676c652e636f6d"
     },
     {
-      "server": "fable.heronglade.space",
-      "port": 8443,
-      "ip": "193.23.212.126",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 668,
+      "server": "t3.myrka.digital",
+      "port": 444,
+      "ip": "185.188.146.87",
+      "country": "Luxembourg",
+      "country_code": "LU",
+      "ping_ms": 510,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=fable.heronglade.space&port=8443&secret=eea593bfd0b0ed916bffe6755afa2f85e8786170692e6f7a6f6e2e7275"
+      "link": "https://t.me/proxy?server=t3.myrka.digital&port=444&secret=ee8888777766665555444433332222111174332e6d79726b612e6469676974616c"
     },
     {
-      "server": "gardenblossom.heronglade.space",
+      "server": "susu87.sorrelbay.xyz",
       "port": 8443,
-      "ip": "193.23.212.126",
+      "ip": "193.23.212.5",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 669,
+      "ping_ms": 523,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=gardenblossom.heronglade.space&port=8443&secret=eef0320f3c11af5df64664fb1d33d39b47706574726f766963682e7275"
+      "link": "https://t.me/proxy?server=susu87.sorrelbay.xyz&port=8443&secret=eea642c4bcbaceb5aa415464da57a03a37617669746f2e7275"
     },
     {
-      "server": "silverthistle.kelpmoor.xyz",
+      "server": "phoenix.tealbriar.xyz",
       "port": 8443,
-      "ip": "193.23.212.156",
+      "ip": "193.23.213.192",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 672,
+      "ping_ms": 525,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=silverthistle.kelpmoor.xyz&port=8443&secret=eea82a786ec952abcb4fe6929c6263cce3706574726f766963682e7275"
+      "link": "https://t.me/proxy?server=phoenix.tealbriar.xyz&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f786170692e6f7a6f6e2e7275"
     },
     {
-      "server": "razo11.kelpmoor.xyz",
+      "server": "zone88.sorrelbay.xyz",
       "port": 8443,
-      "ip": "193.23.212.156",
+      "ip": "193.23.212.5",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 676,
+      "ping_ms": 528,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=razo11.kelpmoor.xyz&port=8443&secret=eeebf9726b89cc8ca940357d833f491a04706574726f766963682e7275"
+      "link": "https://t.me/proxy?server=zone88.sorrelbay.xyz&port=8443&secret=ee0a717e9ba394eff63a9943ff11493cc2706574726f766963682e7275"
     }
   ]
 }
