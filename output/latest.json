@@ -1,106 +1,106 @@
 {
-  "generated_at": "2026-12-10T02:44:44.752173+00:00",
-  "passed": 745,
+  "generated_at": "2026-12-10T02:49:39.287176+00:00",
+  "passed": 744,
   "selected": [
     {
-      "server": "201.79.136.110",
+      "server": "165.245.171.178",
       "port": 443,
-      "ip": "201.79.136.110",
+      "ip": "165.245.171.178",
       "country": "United States",
       "country_code": "US",
-      "ping_ms": 186,
+      "ping_ms": 131,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=201.79.136.110&port=443&secret=eeeb8cd153b40903f81f32e663ecb082e87777772e636c6f7564666c6172652e636f6d"
+      "link": "https://t.me/proxy?server=165.245.171.178&port=443&secret=ee1c805a7c9bc646dba4cc4f5585e1e9307777772e636c6f7564666c6172652e636f6d"
     },
     {
-      "server": "165.245.163.52",
+      "server": "elite.telehelp.top",
       "port": 443,
-      "ip": "165.245.163.52",
-      "country": "United States",
-      "country_code": "US",
-      "ping_ms": 206,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=165.245.163.52&port=443&secret=eebd7794daf123f06abdf6364d24138ec67777772e636c6f7564666c6172652e636f6d"
-    },
-    {
-      "server": "naturalistic.receptacle.sternutator.teleseryetvreplay.com",
-      "port": 443,
-      "ip": "188.40.167.64",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 358,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=naturalistic.receptacle.sternutator.teleseryetvreplay.com&port=443&secret=eeb66c9ff483d807e9f811a41f31dd0b59647a656e2e7275"
-    },
-    {
-      "server": "assurgent.gaw.openwork.teleseryestvheaven.com",
-      "port": 443,
-      "ip": "188.40.167.64",
+      "ip": "193.23.213.8",
       "country": "Germany",
       "country_code": "DE",
       "ping_ms": 365,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=assurgent.gaw.openwork.teleseryestvheaven.com&port=443&secret=eeba70264b55773b956a57b9ebe8b2d0cc647a656e2e7275"
+      "link": "https://t.me/proxy?server=elite.telehelp.top&port=443&secret=eece53761a75bac14ee003070656d8304664726976652e676f6f676c652e636f6d"
     },
     {
-      "server": "gram.prxtg.top",
+      "server": "ru-download.antenna-mzt.live",
       "port": 443,
-      "ip": "193.23.213.8",
+      "ip": "135.126.43.38",
+      "country": "Poland",
+      "country_code": "PL",
+      "ping_ms": 380,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=ru-download.antenna-mzt.live&port=443&secret=eef97c7439529552d91724a5156037228c72752d646f776e6c6f61642e616e74656e6e612d6d7a742e6c697665"
+    },
+    {
+      "server": "82.39.165.231",
+      "port": 443,
+      "ip": "82.39.165.231",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 382,
+      "ping_ms": 394,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=gram.prxtg.top&port=443&secret=eeabde1be2accd3413ec8e8a0fa256287f64726976652e676f6f676c652e636f6d"
+      "link": "https://t.me/proxy?server=82.39.165.231&port=443&secret=eedb90c023c0d4c88896496f718461762c7777772e6d6963726f736f66742e636f6d"
     },
     {
-      "server": "srv-nluwze.mtshop.xyz",
+      "server": "barsik.subaru-volga.com",
       "port": 443,
-      "ip": "5.222.42.135",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 423,
+      "ip": "185.188.146.87",
+      "country": "Luxembourg",
+      "country_code": "LU",
+      "ping_ms": 415,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=srv-nluwze.mtshop.xyz&port=443&secret=ee83fdd427c925534b0b1ecda3c291b906646c2e676f6f676c652e636f6d"
+      "link": "https://t.me/proxy?server=barsik.subaru-volga.com&port=443&secret=ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c"
     },
     {
-      "server": "orchid.velvetwindow.cc",
+      "server": "crystalsierra.velvetwindow.cc",
       "port": 443,
       "ip": "193.23.212.237",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 480,
+      "ping_ms": 449,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=orchid.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946f72636869642e76656c76657477696e646f772e6363"
+      "link": "https://t.me/proxy?server=crystalsierra.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946372797374616c7369657272612e76656c76657477696e646f772e6363"
     },
     {
-      "server": "violetvalley.paperteapot.com",
+      "server": "dune.velvetwindow.cc",
       "port": 443,
       "ip": "193.23.212.237",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 480,
+      "ping_ms": 449,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=violetvalley.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9476696f6c657476616c6c65792e7061706572746561706f742e636f6d"
+      "link": "https://t.me/proxy?server=dune.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9464756e652e76656c76657477696e646f772e6363"
     },
     {
-      "server": "vega.paperteapot.com",
+      "server": "polar.velvetwindow.cc",
       "port": 443,
       "ip": "193.23.212.237",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 481,
+      "ping_ms": 450,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=vega.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94766567612e7061706572746561706f742e636f6d"
+      "link": "https://t.me/proxy?server=polar.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94706f6c61722e76656c76657477696e646f772e6363"
     },
     {
-      "server": "apex.telehelp.top",
+      "server": "polar.paperteapot.com",
       "port": 443,
-      "ip": "193.23.213.8",
+      "ip": "193.23.212.237",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 488,
+      "ping_ms": 450,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=apex.telehelp.top&port=443&secret=ee1a61b4dc45ac794038bb0bb26bcbd49d64726976652e676f6f676c652e636f6d"
+      "link": "https://t.me/proxy?server=polar.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94706f6c61722e7061706572746561706f742e636f6d"
+    },
+    {
+      "server": "sierra.velvetwindow.cc",
+      "port": 443,
+      "ip": "193.23.212.237",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 452,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=sierra.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c947369657272612e76656c76657477696e646f772e6363"
     }
   ]
 }
