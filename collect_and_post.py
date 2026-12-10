@@ -630,6 +630,35 @@ def save_output(passed: list[Proxy], selected: list[Proxy]) -> None:
         json.dump(payload, fh, ensure_ascii=False, indent=2)
 
 
+SEEN_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "seen_proxies.json")
+
+
+def proxy_seen_keys(proxy: Proxy) -> set[str]:
+    return {
+        f"{proxy.server.strip().rstrip('.').lower()}:{proxy.port}",
+        f"{proxy.ip.strip().lower()}:{proxy.port}",
+    }
+
+
+def load_seen() -> set[str]:
+    # Permanent history: every proxy ever posted, not just recent channel posts.
+    if not os.path.exists(SEEN_FILE):
+        return set()
+    with open(SEEN_FILE, encoding="utf-8") as fh:
+        data = json.load(fh)
+    if not isinstance(data, list):
+        raise ValueError(f"{SEEN_FILE} must contain a JSON list")
+    return {str(item) for item in data}
+
+
+def save_seen(seen: set[str]) -> None:
+    tmp = SEEN_FILE + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as fh:
+        json.dump(sorted(seen), fh, ensure_ascii=False, indent=2)
+        fh.write("\n")
+    os.replace(tmp, SEEN_FILE)
+
+
 async def main() -> None:
     async with httpx.AsyncClient(
         follow_redirects=True,
@@ -641,6 +670,9 @@ async def main() -> None:
         print(f"resolved public ip: {len(resolved)}")
         located = await geolocate(client, resolved)
         print(f"europe/americas: {len(located)}")
+        seen_ever = load_seen()
+        located = [p for p in located if not (proxy_seen_keys(p) & seen_ever)]
+        print(f"after seen-ever dedupe: {len(located)} (seen ever: {len(seen_ever)})")
         passed = await test_proxies(located)
         print(f"handshake passed: {len(passed)}")
         for kind in ("ee", "dd"):
@@ -669,9 +701,16 @@ async def main() -> None:
             and (p.server.strip().rstrip(".").lower(), str(p.port)) not in posted
             ]
             passed = fresh
+            seen_ever |= {f"{server}:{port}" for server, port in posted}
+            passed = [p for p in passed if not (proxy_seen_keys(p) & seen_ever)]
             print(f"after channel-history dedupe: {len(passed)} (posted pairs: {len(posted)})")
         except Exception as exc:
             print("history dedupe skipped:", exc)
+        if not passed:
+            if os.environ.get("DRY_RUN") != "1":
+                save_seen(seen_ever)
+            print("no new proxies; nothing posted")
+            return
         slot = int(time.time()) // 300  # چرخش هر پنج دقیقه
         selected = select_ten(passed, slot)
         save_output(passed, selected)
@@ -687,6 +726,9 @@ async def main() -> None:
             await asyncio.sleep(wait)
         message = build_message(selected, len(passed))
         await post_to_channel(client, message)
+        for proxy in selected:
+            seen_ever |= proxy_seen_keys(proxy)
+        save_seen(seen_ever)
         print(f"posted {len(selected)} proxies to channel")
 
 
