@@ -1,106 +1,106 @@
 {
-  "generated_at": "2026-12-10T04:44:41.672981+00:00",
-  "passed": 284,
+  "generated_at": "2026-12-10T04:49:29.780111+00:00",
+  "passed": 266,
   "selected": [
     {
-      "server": "together-for-iran.jetish.info",
+      "server": "rightel.ir-mci.ir-irancell.ir.the-nice-mtproto.info",
       "port": 88,
-      "ip": "83.243.86.228",
+      "ip": "83.243.86.232",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 260,
+      "ping_ms": 276,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=together-for-iran.jetish.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e696d656469612e737465616d706f77657265642e636f6d"
+      "link": "https://t.me/proxy?server=rightel.ir-mci.ir-irancell.ir.the-nice-mtproto.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e697374617469632e666172616b61762e636f6d"
     },
     {
-      "server": "ai.kerfilia.info",
-      "port": 6775,
-      "ip": "185.84.156.40",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 282,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=ai.kerfilia.info&port=6775&secret=eee9a4f23b1d768c04a8d7f39120ca5b6e626973636f7474692e79656b74616e65742e636f6d"
-    },
-    {
-      "server": "79.137.196.223",
-      "port": 14443,
-      "ip": "79.137.196.223",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 289,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=79.137.196.223&port=14443&secret=ee9e28cf588967add684c5e759fea036d47777772e636c6f7564666c6172652e636f6d"
-    },
-    {
-      "server": "13.140.208.52",
+      "server": "194.146.12.253",
       "port": 8443,
-      "ip": "13.140.208.52",
+      "ip": "194.146.12.253",
       "country": "France",
       "country_code": "FR",
-      "ping_ms": 298,
+      "ping_ms": 295,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=13.140.208.52&port=8443&secret=eef84c24eeb7071949f2322e46382f702c636c6f7564666c6172652e636f6d"
-    },
-    {
-      "server": "athematic.mydriasis.paco.steatoma.warring.lamidix.com",
-      "port": 1450,
-      "ip": "88.198.67.154",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 327,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=athematic.mydriasis.paco.steatoma.warring.lamidix.com&port=1450&secret=eec94ed77bf66cc3866481beb8cff1fdf0647a656e2e7275"
+      "link": "https://t.me/proxy?server=194.146.12.253&port=8443&secret=ee4cdc677c2048afa846136f4a70c05e827777772e6461726b646570742e73746f7265"
     },
     {
       "server": "79.137.196.223",
-      "port": 2053,
+      "port": 11443,
       "ip": "79.137.196.223",
       "country": "The Netherlands",
       "country_code": "NL",
-      "ping_ms": 334,
+      "ping_ms": 303,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=79.137.196.223&port=2053&secret=eeee1701dff011da0ee1313d584fc565187777772e636c6f7564666c6172652e636f6d"
+      "link": "https://t.me/proxy?server=79.137.196.223&port=11443&secret=ee8a160975fad14b21992a65e0db4b7cfa7777772e636c6f7564666c6172652e636f6d"
     },
     {
-      "server": "132.243.255.213",
+      "server": "79.137.196.223",
+      "port": 20443,
+      "ip": "79.137.196.223",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 304,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=79.137.196.223&port=20443&secret=ee19cebd24e6780701cc9839053c6da7677777772e636c6f7564666c6172652e636f6d"
+    },
+    {
+      "server": "185.166.214.158",
       "port": 8443,
-      "ip": "132.243.255.213",
-      "country": "Italy",
-      "country_code": "IT",
-      "ping_ms": 337,
+      "ip": "185.166.214.158",
+      "country": "Spain",
+      "country_code": "ES",
+      "ping_ms": 365,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=132.243.255.213&port=8443&secret=ee1cb716c75f62f696a1b8381a2261db637777772e7477697463682e7476"
+      "link": "https://t.me/proxy?server=185.166.214.158&port=8443&secret=ee7df267fe48b21537dd516ef91256edf67777772e6170706c652e636f6d"
     },
     {
-      "server": "uk-02.rrhosting.eu",
-      "port": 7960,
-      "ip": "5.199.2.10",
-      "country": "United Kingdom",
-      "country_code": "GB",
-      "ping_ms": 351,
+      "server": "62.238.63.128",
+      "port": 2053,
+      "ip": "62.238.63.128",
+      "country": "Finland",
+      "country_code": "FI",
+      "ping_ms": 396,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=uk-02.rrhosting.eu&port=7960&secret=ee6670c1d7f2cb97920f59142e6044d4567777772e676f6f676c652e636f6d"
+      "link": "https://t.me/proxy?server=62.238.63.128&port=2053&secret=eee321fe5a93ea7ebe35e4aef538b65a83736c6173686e6572642e636f6d"
     },
     {
-      "server": "kvas.kemerovo.online",
+      "server": "deto84.larchmere.xyz",
       "port": 8443,
-      "ip": "185.188.146.87",
-      "country": "Luxembourg",
-      "country_code": "LU",
-      "ping_ms": 448,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=kvas.kemerovo.online&port=8443&secret=ee888877776666555544443333222211117474322e6d79726b612e6469676974616c"
-    },
-    {
-      "server": "zephyr.velvetoak.work",
-      "port": 8443,
-      "ip": "193.23.212.48",
+      "ip": "193.23.212.174",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 471,
+      "ping_ms": 439,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=zephyr.velvetoak.work&port=8443&secret=eee37d2ac00492bf7c77672c84a4a00c43786170692e6f7a6f6e2e7275"
+      "link": "https://t.me/proxy?server=deto84.larchmere.xyz&port=8443&secret=ee3295597e6c795e6a1a4b0a1231aec821786170692e6f7a6f6e2e7275"
+    },
+    {
+      "server": "redflag.yazaebalsyadelatproxy.com",
+      "port": 443,
+      "ip": "80.47.31.53",
+      "country": "Poland",
+      "country_code": "PL",
+      "ping_ms": 442,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.com&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363"
+    },
+    {
+      "server": "yazaebalsyadelatproxy.uk",
+      "port": 443,
+      "ip": "80.47.31.53",
+      "country": "Poland",
+      "country_code": "PL",
+      "ping_ms": 443,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=yazaebalsyadelatproxy.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f7275737369616e2d616e696d616c732e7275"
+    },
+    {
+      "server": "wolf.driftquill.click",
+      "port": 8443,
+      "ip": "193.23.213.238",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 445,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=wolf.driftquill.click&port=8443&secret=ee3af44f54fb6bb24e664d38ffb1a78119706574726f766963682e7275"
     }
   ]
 }
