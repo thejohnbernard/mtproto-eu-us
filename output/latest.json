@@ -1,66 +1,36 @@
 {
-  "generated_at": "2026-12-10T05:29:28.419886+00:00",
-  "passed": 6,
+  "generated_at": "2026-12-10T05:34:29.809833+00:00",
+  "passed": 74,
   "selected": [
     {
-      "server": "45.159.210.88",
+      "server": "ruby.heronglade.space",
+      "port": 443,
+      "ip": "193.23.213.75",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 455,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=ruby.heronglade.space&port=443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d786170692e6f7a6f6e2e7275"
+    },
+    {
+      "server": "silk.kelpmoor.xyz",
+      "port": 443,
+      "ip": "193.23.213.43",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 467,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=silk.kelpmoor.xyz&port=443&secret=eefd7fd1e8f728bad75c6c2cbf71854a52617669746f2e7275"
+    },
+    {
+      "server": "193.23.213.135",
       "port": 8443,
-      "ip": "45.159.210.88",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 658,
+      "ip": "193.23.213.135",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 494,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=45.159.210.88&port=8443&secret=ee249ff03ce9d855dcbadbbd17e7fba3a879616e6465782e7275"
-    },
-    {
-      "server": "portfolio.hrscp.net",
-      "port": 8443,
-      "ip": "188.68.202.239",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 678,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=portfolio.hrscp.net&port=8443&secret=ee07955a5d55074ab555484463a3f2ceca706f7274666f6c696f2e68727363702e6e6574"
-    },
-    {
-      "server": "cdnpulse.org",
-      "port": 443,
-      "ip": "139.100.192.26",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 706,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=cdnpulse.org&port=443&secret=ee7e185e117250b203d3b1524c9199e5b0686f66662e7275"
-    },
-    {
-      "server": "cdnbarrel.org",
-      "port": 443,
-      "ip": "136.234.95.187",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 719,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=cdnbarrel.org&port=443&secret=ee7e417407b715ff26d9fafff34e31a33b686f66662e7275"
-    },
-    {
-      "server": "edgespindle.org",
-      "port": 443,
-      "ip": "136.234.93.51",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 727,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=edgespindle.org&port=443&secret=eebec6acb2a5464709485d7cbeedd8612b686f66662e7275"
-    },
-    {
-      "server": "82.202.238.110",
-      "port": 443,
-      "ip": "82.202.238.110",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 795,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=82.202.238.110&port=443&secret=eef006c9ff8ab93b0505b6179c8d4dba1079616e6465782e7275"
+      "link": "https://t.me/proxy?server=193.23.213.135&port=8443&secret=ee69ddd419c3b2269c2959013a2265f734786170692e6f7a6f6e2e7275"
     }
   ]
 }
