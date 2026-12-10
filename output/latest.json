@@ -1,106 +1,106 @@
 {
-  "generated_at": "2026-12-10T23:24:34.551848+00:00",
-  "passed": 929,
+  "generated_at": "2026-12-10T23:29:39.342028+00:00",
+  "passed": 925,
   "selected": [
     {
-      "server": "51.158.202.129",
-      "port": 443,
-      "ip": "51.158.202.129",
+      "server": "00j5.masi.ir.he6fhd.ru",
+      "port": 8443,
+      "ip": "172.235.171.24",
       "country": "The Netherlands",
       "country_code": "NL",
-      "ping_ms": 182,
+      "ping_ms": 225,
       "kind": "dd",
-      "link": "https://t.me/proxy?server=51.158.202.129&port=443&secret=dd083fe0c452e2407d835537872f097c54"
+      "link": "https://t.me/proxy?server=00j5.masi.ir.he6fhd.ru&port=8443&secret=dd104462821249bd7ac519130220c25d09"
     },
     {
-      "server": "95.85.231.170",
+      "server": "201.79.136.110",
       "port": 443,
-      "ip": "95.85.231.170",
+      "ip": "201.79.136.110",
+      "country": "United States",
+      "country_code": "US",
+      "ping_ms": 233,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=201.79.136.110&port=443&secret=eeeb8cd153b40903f81f32e663ecb082e87777772e636c6f7564666c6172652e636f6d"
+    },
+    {
+      "server": "103.161.35.23",
+      "port": 443,
+      "ip": "103.161.35.23",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 247,
+      "kind": "dd",
+      "link": "https://t.me/proxy?server=103.161.35.23&port=443&secret=dd79e7010200010007f0030386e24c3add"
+    },
+    {
+      "server": "178.83.45.111",
+      "port": 2096,
+      "ip": "178.83.45.111",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 205,
+      "ping_ms": 248,
       "kind": "dd",
-      "link": "https://t.me/proxy?server=95.85.231.170&port=443&secret=ddcea8e7046ec9938ff48bee49cc3ef048"
+      "link": "https://t.me/proxy?server=178.83.45.111&port=2096&secret=ddb0b01e0802ecfca5f42b4c9d439ae0d8"
     },
     {
-      "server": "85.17.89.193",
+      "server": "89.167.57.165.sslip.io",
       "port": 443,
-      "ip": "85.17.89.193",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 280,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=85.17.89.193&port=443&secret=ee76f6583e6b509d946c56287a9ca59dc362726f7773696e672e79616e6465782e636f6d"
-    },
-    {
-      "server": "5.222.99.162",
-      "port": 8443,
-      "ip": "5.222.99.162",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 290,
-      "kind": "dd",
-      "link": "https://t.me/proxy?server=5.222.99.162&port=8443&secret=dd1603010200010001fc030386e24c3add"
-    },
-    {
-      "server": "reboot.tikla.info",
-      "port": 443,
-      "ip": "213.202.255.41",
+      "ip": "89.167.57.165",
       "country": "Germany",
       "country_code": "DE",
       "ping_ms": 296,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=reboot.tikla.info&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d"
+      "kind": "dd",
+      "link": "https://t.me/proxy?server=89.167.57.165.sslip.io&port=443&secret=dda7baebc03d052682327df716cc54ae6a"
     },
     {
-      "server": "bb.ew-n.xyz",
-      "port": 8443,
-      "ip": "193.124.91.18",
+      "server": "t.meow-network.com",
+      "port": 443,
+      "ip": "68.164.56.186",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "ping_ms": 335,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=t.meow-network.com&port=443&secret=ee5622e11fff3e49bcc85280197a6106b5742e6d656f772d6e6574776f726b2e636f6d"
+    },
+    {
+      "server": "mtproto.online",
+      "port": 443,
+      "ip": "37.59.127.96",
+      "country": "France",
+      "country_code": "FR",
+      "ping_ms": 378,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=mtproto.online&port=443&secret=ee139e0ee36150c1ea3bf299796586b5457777772e7674622e7275"
+    },
+    {
+      "server": "178.104.89.21",
+      "port": 443,
+      "ip": "178.104.89.21",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 305,
+      "ping_ms": 398,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=bb.ew-n.xyz&port=8443&secret=ee5d1b98ffa9c654ee8d2c63a2bd4d9df962622e65772d6e2e78797a"
+      "link": "https://t.me/proxy?server=178.104.89.21&port=443&secret=eed88db99ee3721f0fcb40a4ff63b5cd28646967696b616c612e636f6d"
     },
     {
-      "server": "89.127.201.206",
+      "server": "po.lock1.app",
       "port": 443,
-      "ip": "89.127.201.206",
-      "country": "Sweden",
-      "country_code": "SE",
-      "ping_ms": 352,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=89.127.201.206&port=443&secret=ee02ad2cb059cc54486e3499efc3170e2c7777772e617669746f2e7275"
-    },
-    {
-      "server": "srv-anviee.iriririririririr.shop",
-      "port": 443,
-      "ip": "5.222.62.181",
+      "ip": "13.140.199.176",
       "country": "Finland",
       "country_code": "FI",
-      "ping_ms": 401,
+      "ping_ms": 460,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=srv-anviee.iriririririririr.shop&port=443&secret=ee4983ba462c49fe3e6d4a9c1b17f7b2e9646c2e676f6f676c652e636f6d"
+      "link": "https://t.me/proxy?server=po.lock1.app&port=443&secret=ee1c770940ea7b3d67be7ecd6e24b8ca54706574726f766963682e7275"
     },
     {
-      "server": "max.kimt.click",
+      "server": "reborn.rebirthconnect.com",
       "port": 443,
-      "ip": "23.164.244.242",
-      "country": "United States",
-      "country_code": "US",
-      "ping_ms": 559,
+      "ip": "80.47.239.229",
+      "country": "Finland",
+      "country_code": "FI",
+      "ping_ms": 873,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=max.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b"
-    },
-    {
-      "server": "m2.badwwiwn.win",
-      "port": 443,
-      "ip": "51.250.72.41",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 809,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=m2.badwwiwn.win&port=443&secret=eed2331bea788cb6fbec8a0e0fe4b17c80706574726f766963682e7275"
+      "link": "https://t.me/proxy?server=reborn.rebirthconnect.com&port=443&secret=eeabb5c5430f2510e43863f9b6284f97b37265626f726e2e72656269727468636f6e6e6563742e636f6d"
     }
   ]
 }
