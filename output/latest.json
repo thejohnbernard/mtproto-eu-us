@@ -1,106 +1,106 @@
 {
-  "generated_at": "2026-12-11T16:29:51.810632+00:00",
-  "passed": 853,
+  "generated_at": "2026-12-11T16:34:50.213808+00:00",
+  "passed": 871,
   "selected": [
     {
-      "server": "178.83.46.152",
+      "server": "178.83.45.123",
       "port": 2096,
-      "ip": "178.83.46.152",
+      "ip": "178.83.45.123",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 204,
+      "ping_ms": 271,
       "kind": "dd",
-      "link": "https://t.me/proxy?server=178.83.46.152&port=2096&secret=ddecbb0697c3bdd4e860763efe82000862"
+      "link": "https://t.me/proxy?server=178.83.45.123&port=2096&secret=dd5538216a732dd18cb688396a28c74441"
     },
     {
-      "server": "85.17.89.193",
+      "server": "ir.planet35.cn",
       "port": 443,
-      "ip": "85.17.89.193",
+      "ip": "5.222.71.53",
+      "country": "Finland",
+      "country_code": "FI",
+      "ping_ms": 319,
+      "kind": "dd",
+      "link": "https://t.me/proxy?server=ir.planet35.cn&port=443&secret=dda82bcf83d534acdd8da024b03aef270f"
+    },
+    {
+      "server": "yastatic.co.uk",
+      "port": 443,
+      "ip": "217.71.204.39",
+      "country": "Spain",
+      "country_code": "ES",
+      "ping_ms": 380,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=yastatic.co.uk&port=443&secret=ee4d529b445ca1cfa716b340ef99877570727a796d68702e79617374617469632e6e6574"
+    },
+    {
+      "server": "2.27.12.116",
+      "port": 443,
+      "ip": "2.27.12.116",
       "country": "The Netherlands",
       "country_code": "NL",
-      "ping_ms": 275,
+      "ping_ms": 486,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=85.17.89.193&port=443&secret=ee76f6583e6b509d946c56287a9ca59dc362726f7773696e672e79616e6465782e636f6d"
+      "link": "https://t.me/proxy?server=2.27.12.116&port=443&secret=ee19130c695cf699d93f5a31ecf380d4426d742e736b6f746f62617a2e7275"
     },
     {
-      "server": "ams2.tlgfast.com",
+      "server": "89.108.71.59",
       "port": 443,
-      "ip": "51.158.213.119",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 283,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=ams2.tlgfast.com&port=443&secret=ee2a4905e52c0b5fa1b009ec835de0e9b6616d73322e746c67666173742e636f6d"
-    },
-    {
-      "server": "ravan-sayeh.ravangroup.xyz",
-      "port": 443,
-      "ip": "5.222.80.14",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 339,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=ravan-sayeh.ravangroup.xyz&port=443&secret=ee92fd0c5958376269ef294bd3bffa8e5e7777772e636c6f7564666c6172652e636f6d"
-    },
-    {
-      "server": "87.58.149.247",
-      "port": 443,
-      "ip": "87.58.149.247",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 340,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=87.58.149.247&port=443&secret=eeaaa7b0dbdfce2f2a3e7bc5563c900e297777772e636c6f7564666c6172652e636f6d"
-    },
-    {
-      "server": "193.23.212.161",
-      "port": 8443,
-      "ip": "193.23.212.161",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 475,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=193.23.212.161&port=8443&secret=ee845ff639d9f01634c9f1c4dfb079b29264726976652e676f6f676c652e636f6d"
-    },
-    {
-      "server": "191.44.90.128",
-      "port": 8443,
-      "ip": "191.44.90.128",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 478,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=191.44.90.128&port=8443&secret=eecb0a865fc8ad867218577c385baba8cb64726976652e676f6f676c652e636f6d"
-    },
-    {
-      "server": "lastochka.cloud",
-      "port": 443,
-      "ip": "136.234.93.43",
+      "ip": "89.108.71.59",
       "country": "Russia",
       "country_code": "RU",
-      "ping_ms": 650,
+      "ping_ms": 512,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=lastochka.cloud&port=443&secret=eedc90f69e2749ebd0d019a5c8e6dfec2b686f66662e7275"
+      "link": "https://t.me/proxy?server=89.108.71.59&port=443&secret=ee00d85706e58f9b5ead3b6c8a08d984df636c6f75642e6d61696c2e7275"
     },
     {
-      "server": "38.173.252.136",
+      "server": "cdnpulse.org",
       "port": 443,
-      "ip": "38.173.252.136",
-      "country": "United States",
-      "country_code": "US",
-      "ping_ms": 883,
+      "ip": "87.228.38.193",
+      "country": "Russia",
+      "country_code": "RU",
+      "ping_ms": 622,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=38.173.252.136&port=443&secret=ee287b474ca46299cf0dce2cff069564887777772e69626d2e636f6d"
+      "link": "https://t.me/proxy?server=cdnpulse.org&port=443&secret=ee7e185e117250b203d3b1524c9199e5b0686f66662e7275"
     },
     {
-      "server": "arrivals.fibrogenesis.mescal.pinoywebtv.com",
-      "port": 443,
-      "ip": "188.40.167.64",
+      "server": "193.23.212.174",
+      "port": 8443,
+      "ip": "193.23.212.174",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 911,
+      "ping_ms": 650,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=arrivals.fibrogenesis.mescal.pinoywebtv.com&port=443&secret=ee9353377ad19057817fbb0fbb759cb677647a656e2e7275"
+      "link": "https://t.me/proxy?server=193.23.212.174&port=8443&secret=ee1c0302da542b3dbfa43927dfa654feaf64726976652e676f6f676c652e636f6d"
+    },
+    {
+      "server": "cdncove.com",
+      "port": 443,
+      "ip": "136.234.92.28",
+      "country": "Russia",
+      "country_code": "RU",
+      "ping_ms": 794,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=cdncove.com&port=443&secret=eea9bf6807ab1fccfb24817bcb05189bf3686f66662e7275"
+    },
+    {
+      "server": "aaa.pikov.online",
+      "port": 443,
+      "ip": "31.59.140.221",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 795,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=aaa.pikov.online&port=443&secret=eef5e5f9cdd1221f3e3664ab39ee24a8186161612e70696b6f762e6f6e6c696e65"
+    },
+    {
+      "server": "became.dissenter.houseless.observed.reminiscent.ugara.net",
+      "port": 18384,
+      "ip": "88.198.67.154",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 1042,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=became.dissenter.houseless.observed.reminiscent.ugara.net&port=18384&secret=ee6d51b6b69a15c40867d5c588bfd0a96b647a656e2e7275"
     }
   ]
 }
