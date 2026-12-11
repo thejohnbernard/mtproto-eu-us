@@ -1,106 +1,106 @@
 {
-  "generated_at": "2026-12-11T00:29:40.080356+00:00",
-  "passed": 925,
+  "generated_at": "2026-12-11T00:34:45.017127+00:00",
+  "passed": 924,
   "selected": [
     {
-      "server": "165.245.171.178",
+      "server": "connect.lero.one",
       "port": 443,
-      "ip": "165.245.171.178",
+      "ip": "45.86.67.68",
       "country": "United States",
       "country_code": "US",
-      "ping_ms": 145,
+      "ping_ms": 270,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=165.245.171.178&port=443&secret=ee1c805a7c9bc646dba4cc4f5585e1e9307777772e636c6f7564666c6172652e636f6d"
+      "link": "https://t.me/proxy?server=connect.lero.one&port=443&secret=ee2f25099ee2913cd5796afa4482c0bca46d2e6265626f6f2e7275"
     },
     {
-      "server": "free.tprox.net",
+      "server": "217.60.252.225",
       "port": 443,
-      "ip": "51.159.64.87",
+      "ip": "217.60.252.225",
       "country": "France",
       "country_code": "FR",
-      "ping_ms": 198,
+      "ping_ms": 279,
       "kind": "dd",
-      "link": "https://t.me/proxy?server=free.tprox.net&port=443&secret=dd583de2881533667b60a718e9bf8049e9"
+      "link": "https://t.me/proxy?server=217.60.252.225&port=443&secret=dddf3b8a760a51f2fd7c24f8a2fc26327f"
     },
     {
-      "server": "full-vasl.ir-xyz.gdhbvjshjrf.info",
-      "port": 88,
-      "ip": "83.243.86.244",
+      "server": "ai.kerfilia.info",
+      "port": 6775,
+      "ip": "185.84.156.40",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 414,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=ai.kerfilia.info&port=6775&secret=eee9a4f23b1d768c04a8d7f39120ca5b6e626973636f7474692e79656b74616e65742e636f6d"
+    },
+    {
+      "server": "159.195.209.67",
+      "port": 443,
+      "ip": "159.195.209.67",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 291,
+      "ping_ms": 433,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=full-vasl.ir-xyz.gdhbvjshjrf.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e69626973636f7474692e79656b74616e65742e636f6d"
+      "link": "https://t.me/proxy?server=159.195.209.67&port=443&secret=ee4fb200efee69e1483217f47443884045706574726f766963682e7275"
     },
     {
-      "server": "tnnls.k.vu",
+      "server": "77.68.127.249",
       "port": 443,
-      "ip": "144.31.230.138",
-      "country": "Sweden",
-      "country_code": "SE",
-      "ping_ms": 370,
+      "ip": "77.68.127.249",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "ping_ms": 462,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=tnnls.k.vu&port=443&secret=eefcbdb7ddc543db19046e07a2861cf5ee746e6e6c732e6b2e7675"
+      "link": "https://t.me/proxy?server=77.68.127.249&port=443&secret=eedc71b3ae61f57a23d2e9d5de575d388f7474742e676f6f646d632e6f7267"
     },
     {
-      "server": "212.147.241.136",
-      "port": 443,
-      "ip": "212.147.241.136",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 382,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=212.147.241.136&port=443&secret=eeed0542373d8297f689458ff7dd1a4ba87777772e636c6f7564666c6172652e636f6d"
-    },
-    {
-      "server": "ru-download.antenna-mzt.live",
-      "port": 443,
-      "ip": "135.126.42.170",
-      "country": "Poland",
-      "country_code": "PL",
-      "ping_ms": 383,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=ru-download.antenna-mzt.live&port=443&secret=eef97c7439529552d91724a5156037228c72752d646f776e6c6f61642e616e74656e6e612d6d7a742e6c697665"
-    },
-    {
-      "server": "srv-nluwze.mtshop.xyz",
-      "port": 443,
-      "ip": "5.222.42.135",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 404,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=srv-nluwze.mtshop.xyz&port=443&secret=ee83fdd427c925534b0b1ecda3c291b906646c2e676f6f676c652e636f6d"
-    },
-    {
-      "server": "kite.heronglade.space",
-      "port": 443,
-      "ip": "193.23.212.83",
+      "server": "2.31.216.173",
+      "port": 2525,
+      "ip": "2.31.216.173",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 452,
+      "ping_ms": 467,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=kite.heronglade.space&port=443&secret=eef34d88320a4d0b6e8aaf11541681dd7c706574726f766963682e7275"
+      "link": "https://t.me/proxy?server=2.31.216.173&port=2525&secret=ee2e93e3cff9cc36c0d735b6a42495020a7777772e636c6f7564666c6172652e636f6d"
     },
     {
-      "server": "gold.armyane.top",
+      "server": "79.137.196.223",
       "port": 443,
-      "ip": "193.23.212.11",
+      "ip": "79.137.196.223",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 470,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=79.137.196.223&port=443&secret=eeee525b778775d1c3b1e2beb8af08e2017777772e636c6f7564666c6172652e636f6d"
+    },
+    {
+      "server": "193.163.203.247",
+      "port": 443,
+      "ip": "193.163.203.247",
+      "country": "Russia",
+      "country_code": "RU",
+      "ping_ms": 596,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=193.163.203.247&port=443&secret=eeedc92b816769e7ca95e42be4ae45eac53139332e31"
+    },
+    {
+      "server": "193.23.212.127",
+      "port": 8443,
+      "ip": "193.23.212.127",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 454,
+      "ping_ms": 647,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=gold.armyane.top&port=443&secret=eea4595c00493e530161a6e25a9cef8ccb676f6c642e61726d79616e652e746f70"
+      "link": "https://t.me/proxy?server=193.23.212.127&port=8443&secret=eee37d2ac00492bf7c77672c84a4a00c43786170692e6f7a6f6e2e7275"
     },
     {
-      "server": "irl.firemedia.digital",
+      "server": "45.12.238.22",
       "port": 443,
-      "ip": "194.195.94.45",
-      "country": "Latvia",
-      "country_code": "LV",
-      "ping_ms": 699,
+      "ip": "45.12.238.22",
+      "country": "Russia",
+      "country_code": "RU",
+      "ping_ms": 838,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=irl.firemedia.digital&port=443&secret=eeadd144b0531c1a9f5947e3cb29dc4fd569726c2e666972656d656469612e6469676974616c"
+      "link": "https://t.me/proxy?server=45.12.238.22&port=443&secret=eea339ca5cc76d3f7946a1356a63f0947d6d2e6265626f6f2e7275"
     }
   ]
 }
