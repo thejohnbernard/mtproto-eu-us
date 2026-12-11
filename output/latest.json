@@ -1,106 +1,106 @@
 {
-  "generated_at": "2026-12-11T08:19:42.081340+00:00",
-  "passed": 911,
+  "generated_at": "2026-12-11T08:24:51.636300+00:00",
+  "passed": 903,
   "selected": [
     {
-      "server": "66.206.25.194",
+      "server": "201.79.136.110",
       "port": 443,
-      "ip": "66.206.25.194",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 281,
-      "kind": "dd",
-      "link": "https://t.me/proxy?server=66.206.25.194&port=443&secret=ddc2100744c7c9f87ce4c23e061499cd04"
-    },
-    {
-      "server": "darkdept.store",
-      "port": 8443,
-      "ip": "194.146.12.253",
-      "country": "France",
-      "country_code": "FR",
-      "ping_ms": 387,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=darkdept.store&port=8443&secret=ee4cdc677c2048afa846136f4a70c05e827777772e6461726b646570742e73746f7265"
-    },
-    {
-      "server": "anchor.driftquill.click",
-      "port": 443,
-      "ip": "193.23.213.208",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 521,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=anchor.driftquill.click&port=443&secret=ee0e2327b9decafd82d7ea2050f293458d6c69746536342e73697465"
-    },
-    {
-      "server": "191.44.90.143",
-      "port": 443,
-      "ip": "191.44.90.143",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 550,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=191.44.90.143&port=443&secret=ee24c8636b7e946779a023ee708370719b6e79706f39342e6d6f73737772656e2e766970"
-    },
-    {
-      "server": "5.42.114.210",
-      "port": 443,
-      "ip": "5.42.114.210",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 571,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=5.42.114.210&port=443&secret=ee853c6d9722a3789f8533cd9dd0baec1b7777772e617669746f2e7275"
-    },
-    {
-      "server": "4x4.subaru-volga.com",
-      "port": 443,
-      "ip": "45.82.160.107",
-      "country": "Luxembourg",
-      "country_code": "LU",
-      "ping_ms": 598,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=4x4.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c"
-    },
-    {
-      "server": "git.zhaopn.xyz",
-      "port": 443,
-      "ip": "37.128.165.166",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 668,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=git.zhaopn.xyz&port=443&secret=ee22b3c977c97a3a27c585479d4952c0646769742e7a68616f706e2e78797a"
-    },
-    {
-      "server": "objectpeak.org",
-      "port": 443,
-      "ip": "136.234.95.224",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 766,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=objectpeak.org&port=443&secret=ee15d9244d7aa802e81b1736133fe059c5686f66662e7275"
-    },
-    {
-      "server": "cdn.turboass.live",
-      "port": 443,
-      "ip": "141.229.57.144",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 771,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=cdn.turboass.live&port=443&secret=ee51116f4018a2b3dfc9bda286c52afe9f656467652e747572626f6173732e6c697665"
-    },
-    {
-      "server": "38.173.252.136",
-      "port": 443,
-      "ip": "38.173.252.136",
+      "ip": "201.79.136.110",
       "country": "United States",
       "country_code": "US",
-      "ping_ms": 931,
+      "ping_ms": 290,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=38.173.252.136&port=443&secret=ee287b474ca46299cf0dce2cff069564887777772e69626d2e636f6d"
+      "link": "https://t.me/proxy?server=201.79.136.110&port=443&secret=eeeb8cd153b40903f81f32e663ecb082e87777772e636c6f7564666c6172652e636f6d"
+    },
+    {
+      "server": "quackton.life",
+      "port": 443,
+      "ip": "94.177.122.180",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 417,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=quackton.life&port=443&secret=ee65fc7553a1f5ca8b50b71c015b38722479616e6465782e7275"
+    },
+    {
+      "server": "media.komkmkonid.online",
+      "port": 443,
+      "ip": "2.31.244.127",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 428,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=media.komkmkonid.online&port=443&secret=ee99a1783b986d3a89662ffaf8ad827a596d656469612e6b6f6d6b6d6b6f6e69642e6f6e6c696e65"
+    },
+    {
+      "server": "87.58.149.247",
+      "port": 443,
+      "ip": "87.58.149.247",
+      "country": "Finland",
+      "country_code": "FI",
+      "ping_ms": 466,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=87.58.149.247&port=443&secret=eeaaa7b0dbdfce2f2a3e7bc5563c900e297777772e636c6f7564666c6172652e636f6d"
+    },
+    {
+      "server": "46.62.132.241",
+      "port": 443,
+      "ip": "46.62.132.241",
+      "country": "Finland",
+      "country_code": "FI",
+      "ping_ms": 474,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=46.62.132.241&port=443&secret=eeae762d0e4d199c7a7085525d37e230c97777772e636c6f7564666c6172652e636f6d"
+    },
+    {
+      "server": "static.b-telega.shop",
+      "port": 443,
+      "ip": "80.240.97.43",
+      "country": "Luxembourg",
+      "country_code": "LU",
+      "ping_ms": 514,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=static.b-telega.shop&port=443&secret=ee9a3f90be73d8392fd072f9860a2699de7374617469632e622d74656c6567612e73686f70"
+    },
+    {
+      "server": "192.109.10.241",
+      "port": 443,
+      "ip": "192.109.10.241",
+      "country": "Romania",
+      "country_code": "RO",
+      "ping_ms": 545,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=192.109.10.241&port=443&secret=ee9b8da45e9bdc4ff98ef523e2b01e5d557570646174652e6d6963726f736f66742e636f6d"
+    },
+    {
+      "server": "ainewsland-5fb65bb7.nip.io",
+      "port": 443,
+      "ip": "95.182.91.183",
+      "country": "United States",
+      "country_code": "US",
+      "ping_ms": 547,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=ainewsland-5fb65bb7.nip.io&port=443&secret=ee79ccfe82d6c32872d2e16ca6db950ac17777772e62696e672e636f6d"
+    },
+    {
+      "server": "rubywinter.silkgalaxy.click",
+      "port": 443,
+      "ip": "193.23.212.73",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 567,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=rubywinter.silkgalaxy.click&port=443&secret=eed22d2bd417f77da839bd92a4a00f0cab7275627977696e7465722e73696c6b67616c6178792e636c69636b"
+    },
+    {
+      "server": "191.44.90.11",
+      "port": 443,
+      "ip": "191.44.90.11",
+      "country": "Finland",
+      "country_code": "FI",
+      "ping_ms": 610,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=191.44.90.11&port=443&secret=eef767ebee5708dadc985d58ad6e04560664726976652e676f6f676c652e636f6d"
     }
   ]
 }
