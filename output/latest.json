@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-11T17:34:47.767102+00:00",
-  "passed": 876,
+  "generated_at": "2026-12-11T17:39:45.241580+00:00",
+  "passed": 898,
   "selected": [
-    {
-      "server": "tg.creds.vip",
-      "port": 38443,
-      "ip": "212.47.236.50",
-      "country": "France",
-      "country_code": "FR",
-      "ping_ms": 321,
-      "kind": "dd",
-      "link": "https://t.me/proxy?server=tg.creds.vip&port=38443&secret=ddca11911c0de0faffec7edbada55cab1e"
-    },
     {
       "server": "87.248.149.218",
       "port": 8880,
       "ip": "87.248.149.218",
       "country": "The Netherlands",
       "country_code": "NL",
-      "ping_ms": 322,
+      "ping_ms": 234,
       "kind": "dd",
       "link": "https://t.me/proxy?server=87.248.149.218&port=8880&secret=dd1603010200010001fc030386e24c3add"
+    },
+    {
+      "server": "tg.creds.vip",
+      "port": 38443,
+      "ip": "151.115.61.136",
+      "country": "Poland",
+      "country_code": "PL",
+      "ping_ms": 317,
+      "kind": "dd",
+      "link": "https://t.me/proxy?server=tg.creds.vip&port=38443&secret=ddca11911c0de0faffec7edbada55cab1e"
     },
     {
       "server": "89.124.251.222",
@@ -28,7 +28,7 @@
       "ip": "89.124.251.222",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 509,
+      "ping_ms": 348,
       "kind": "ee",
       "link": "https://t.me/proxy?server=89.124.251.222&port=2053&secret=ee5c8c238fef9401005843352628295dad7777772e636c6f7564666c6172652e636f6d"
     },
@@ -38,7 +38,7 @@
       "ip": "2.31.211.225",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 556,
+      "ping_ms": 409,
       "kind": "ee",
       "link": "https://t.me/proxy?server=2.31.211.225&port=33579&secret=ee098d8bbc6193e128f0ba94dd61cd49267777772e636c6f7564666c6172652e636f6d"
     },
@@ -48,19 +48,9 @@
       "ip": "192.109.10.208",
       "country": "Romania",
       "country_code": "RO",
-      "ping_ms": 616,
+      "ping_ms": 431,
       "kind": "ee",
       "link": "https://t.me/proxy?server=192.109.10.208&port=443&secret=eecf23d1fcf928bfbfcd72dfcf8c770cc17570646174652e6d6963726f736f66742e636f6d"
-    },
-    {
-      "server": "teledomen.lol",
-      "port": 443,
-      "ip": "5.188.179.196",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 689,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=teledomen.lol&port=443&secret=ee47865459ee8e60d17b7374b5c7b53d086d6170792e636f6d"
     },
     {
       "server": "lunar.velvetoak.work",
@@ -68,19 +58,19 @@
       "ip": "193.23.212.65",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 751,
+      "ping_ms": 513,
       "kind": "ee",
       "link": "https://t.me/proxy?server=lunar.velvetoak.work&port=443&secret=ee2b6eb790d613a1725557ce33b9a87b307777772e676f6f676c652e636f6d"
     },
     {
-      "server": "82.202.238.110",
+      "server": "mkima.davay.click",
       "port": 443,
-      "ip": "82.202.238.110",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 906,
+      "ip": "141.229.38.175",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 615,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=82.202.238.110&port=443&secret=eef006c9ff8ab93b0505b6179c8d4dba1079616e6465782e7275"
+      "link": "https://t.me/proxy?server=mkima.davay.click&port=443&secret=ee39300be14c4d54704c92416d555fa7026d6b696d612e64617661792e636c69636b"
     },
     {
       "server": "4x4.subaru-volga.com",
@@ -88,7 +78,7 @@
       "ip": "85.234.66.41",
       "country": "Portugal",
       "country_code": "PT",
-      "ping_ms": 920,
+      "ping_ms": 679,
       "kind": "ee",
       "link": "https://t.me/proxy?server=4x4.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c"
     },
@@ -98,9 +88,19 @@
       "ip": "149.33.15.248",
       "country": "Switzerland",
       "country_code": "CH",
-      "ping_ms": 944,
+      "ping_ms": 679,
       "kind": "ee",
       "link": "https://t.me/proxy?server=pupupu.honeydrinksomewine.com&port=443&secret=ee24ae105d5d7f7840f182c8a1180ec5d47075707570752e686f6e65796472696e6b736f6d6577696e652e636f6d"
+    },
+    {
+      "server": "kima.rabotaet.online",
+      "port": 443,
+      "ip": "23.164.244.161",
+      "country": "United States",
+      "country_code": "US",
+      "ping_ms": 775,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=kima.rabotaet.online&port=443&secret=ee12e7e5f961f258b04af168a1cba6318a6b696d612e7261626f746165742e6f6e6c696e65"
     }
   ]
 }
