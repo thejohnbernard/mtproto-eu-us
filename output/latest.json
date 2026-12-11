@@ -1,106 +1,106 @@
 {
-  "generated_at": "2026-12-11T18:04:48.377301+00:00",
-  "passed": 876,
+  "generated_at": "2026-12-11T18:09:50.213238+00:00",
+  "passed": 863,
   "selected": [
     {
-      "server": "165.245.171.178",
-      "port": 443,
-      "ip": "165.245.171.178",
-      "country": "United States",
-      "country_code": "US",
-      "ping_ms": 199,
+      "server": "best.ir.agrescjarkahdgs.info",
+      "port": 88,
+      "ip": "83.243.86.232",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 450,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=165.245.171.178&port=443&secret=ee1c805a7c9bc646dba4cc4f5585e1e9307777772e636c6f7564666c6172652e636f6d"
+      "link": "https://t.me/proxy?server=best.ir.agrescjarkahdgs.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e6961626364656667682e696a"
     },
     {
-      "server": "ir.planet35.cn",
+      "server": "85.17.89.193",
       "port": 443,
-      "ip": "62.238.78.202",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 281,
-      "kind": "dd",
-      "link": "https://t.me/proxy?server=ir.planet35.cn&port=443&secret=dda82bcf83d534acdd8da024b03aef270f"
-    },
-    {
-      "server": "mtp.webvirt.cloud",
-      "port": 443,
-      "ip": "191.44.123.141",
+      "ip": "85.17.89.193",
       "country": "The Netherlands",
       "country_code": "NL",
-      "ping_ms": 309,
+      "ping_ms": 464,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=mtp.webvirt.cloud&port=443&secret=ee938dd87467bc49301de2e9765cf20f4374656c2e776562766972742e636c6f7564"
+      "link": "https://t.me/proxy?server=85.17.89.193&port=443&secret=ee76f6583e6b509d946c56287a9ca59dc362726f7773696e672e79616e6465782e636f6d"
     },
     {
-      "server": "139.162.185.240",
+      "server": "unlimited.maxvpn.me",
       "port": 443,
-      "ip": "139.162.185.240",
+      "ip": "185.211.79.120",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 464,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=unlimited.maxvpn.me&port=443&secret=eee613e5ad5a715b314a795b63ef63c0467777772e6d6963726f736f66742e636f6d"
+    },
+    {
+      "server": "jtproxy.life",
+      "port": 443,
+      "ip": "94.177.122.253",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 347,
+      "ping_ms": 506,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=139.162.185.240&port=443&secret=ee0c19d0d9e710accc359cdc2b1b3939ef3133392d3136322d3138352d3234302e6261636b6e616d652e696f"
+      "link": "https://t.me/proxy?server=jtproxy.life&port=443&secret=eef0050d30441bab41f60acae779df0c40766473696e612e7275"
     },
     {
-      "server": "54.93.154.243",
+      "server": "87.58.149.247",
       "port": 443,
-      "ip": "54.93.154.243",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 349,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=54.93.154.243&port=443&secret=eea960c627c9977dcc34bf38a92785a1d97777772e6177732e636f6d"
-    },
-    {
-      "server": "46.62.132.241",
-      "port": 443,
-      "ip": "46.62.132.241",
+      "ip": "87.58.149.247",
       "country": "Finland",
       "country_code": "FI",
-      "ping_ms": 414,
+      "ping_ms": 537,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=46.62.132.241&port=443&secret=eeae762d0e4d199c7a7085525d37e230c97777772e636c6f7564666c6172652e636f6d"
+      "link": "https://t.me/proxy?server=87.58.149.247&port=443&secret=eeaaa7b0dbdfce2f2a3e7bc5563c900e297777772e636c6f7564666c6172652e636f6d"
     },
     {
-      "server": "82.39.165.231",
+      "server": "rudmoain.co.uk",
       "port": 443,
-      "ip": "82.39.165.231",
+      "ip": "65.109.216.145",
+      "country": "Finland",
+      "country_code": "FI",
+      "ping_ms": 541,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=rudmoain.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
+    },
+    {
+      "server": "topaz.kelpmoor.xyz",
+      "port": 8443,
+      "ip": "193.23.212.133",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 420,
+      "ping_ms": 663,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=82.39.165.231&port=443&secret=eedb90c023c0d4c88896496f718461762c7777772e6d6963726f736f66742e636f6d"
+      "link": "https://t.me/proxy?server=topaz.kelpmoor.xyz&port=8443&secret=eef5ee6a178ac47a38df0cf8dbb619d5f46f7a6f6e2e7275"
     },
     {
-      "server": "5.42.114.210",
+      "server": "38.173.252.175",
       "port": 443,
-      "ip": "5.42.114.210",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 509,
+      "ip": "38.173.252.175",
+      "country": "United States",
+      "country_code": "US",
+      "ping_ms": 795,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=5.42.114.210&port=443&secret=ee853c6d9722a3789f8533cd9dd0baec1b7777772e617669746f2e7275"
+      "link": "https://t.me/proxy?server=38.173.252.175&port=443&secret=ee287b474ca46299cf0dce2cff069564887777772e69626d2e636f6d"
     },
     {
-      "server": "teledomen.lol",
+      "server": "5.160.131.77",
       "port": 443,
-      "ip": "92.38.137.51",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 721,
+      "ip": "5.160.131.77",
+      "country": "Isle of Man",
+      "country_code": "IM",
+      "ping_ms": 938,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=teledomen.lol&port=443&secret=ee47865459ee8e60d17b7374b5c7b53d086d6170792e636f6d"
+      "link": "https://t.me/proxy?server=5.160.131.77&port=443&secret=eec51d2f370af4249771b2fef43df676ad7777772e636c6f7564666c6172652e636f6d"
     },
     {
-      "server": "151.248.116.149",
+      "server": "cdnbarrel.org",
       "port": 443,
-      "ip": "151.248.116.149",
+      "ip": "136.234.92.203",
       "country": "Russia",
       "country_code": "RU",
-      "ping_ms": 1225,
+      "ping_ms": 990,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=151.248.116.149&port=443&secret=ee00d85706e58f9b5ead3b6c8a08d984df636c6f75642e6d61696c2e7275"
+      "link": "https://t.me/proxy?server=cdnbarrel.org&port=443&secret=ee7e417407b715ff26d9fafff34e31a33b686f66662e7275"
     }
   ]
 }
