@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T17:04:46.651960+00:00",
-  "passed": 853,
+  "generated_at": "2026-12-11T17:09:47.526849+00:00",
+  "passed": 858,
   "selected": [
     {
       "server": "89.167.57.165.sslip.io",
@@ -8,7 +8,7 @@
       "ip": "89.167.57.165",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 254,
+      "ping_ms": 328,
       "kind": "dd",
       "link": "https://t.me/proxy?server=89.167.57.165.sslip.io&port=443&secret=dda7baebc03d052682327df716cc54ae6a"
     },
@@ -18,7 +18,7 @@
       "ip": "144.31.214.17",
       "country": "France",
       "country_code": "FR",
-      "ping_ms": 314,
+      "ping_ms": 398,
       "kind": "ee",
       "link": "https://t.me/proxy?server=144.31.214.17&port=12443&secret=ee58aba87ec920b3890dd18ebf4ec5bf4c6672312e616e6b6f76706e2e6f6e6c696e65"
     },
@@ -28,39 +28,9 @@
       "ip": "84.22.148.129",
       "country": "Sweden",
       "country_code": "SE",
-      "ping_ms": 343,
+      "ping_ms": 452,
       "kind": "ee",
       "link": "https://t.me/proxy?server=mt-sw.alex-photo-notes.pl&port=443&secret=eeee677bf5d2356b3744e1208cc35d70887777772e676f6f676c652e636f6d"
-    },
-    {
-      "server": "static.antenna-mzt.live",
-      "port": 443,
-      "ip": "135.126.43.175",
-      "country": "Poland",
-      "country_code": "PL",
-      "ping_ms": 359,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=static.antenna-mzt.live&port=443&secret=ee5a42e3752e724f2fdae9c117e7f076fe73746f72652e737465616d706f77657265642e636f6d"
-    },
-    {
-      "server": "tnnls.k.vu",
-      "port": 443,
-      "ip": "144.31.230.138",
-      "country": "Sweden",
-      "country_code": "SE",
-      "ping_ms": 481,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=tnnls.k.vu&port=443&secret=eefcbdb7ddc543db19046e07a2861cf5ee746e6e6c732e6b2e7675"
-    },
-    {
-      "server": "cdnmarina.com",
-      "port": 443,
-      "ip": "139.100.202.54",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 562,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=cdnmarina.com&port=443&secret=ee1cb0e93889a416870dfa31b58f59f4bd686f66662e7275"
     },
     {
       "server": "summit.tealbriar.xyz",
@@ -68,19 +38,19 @@
       "ip": "193.23.212.97",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 599,
+      "ping_ms": 578,
       "kind": "ee",
       "link": "https://t.me/proxy?server=summit.tealbriar.xyz&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275"
     },
     {
-      "server": "reborn.rebirthconnect.com",
+      "server": "tnnls.k.vu",
       "port": 443,
-      "ip": "80.47.227.139",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 687,
+      "ip": "144.31.230.138",
+      "country": "Sweden",
+      "country_code": "SE",
+      "ping_ms": 606,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=reborn.rebirthconnect.com&port=443&secret=eeabb5c5430f2510e43863f9b6284f97b37265626f726e2e72656269727468636f6e6e6563742e636f6d"
+      "link": "https://t.me/proxy?server=tnnls.k.vu&port=443&secret=eefcbdb7ddc543db19046e07a2861cf5ee746e6e6c732e6b2e7675"
     },
     {
       "server": "ripo43.mosswren.vip",
@@ -88,19 +58,49 @@
       "ip": "193.23.212.245",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 708,
+      "ping_ms": 612,
       "kind": "ee",
       "link": "https://t.me/proxy?server=ripo43.mosswren.vip&port=443&secret=eecd7b5204a28b47f7cc34c673574336087269706f34332e6d6f73737772656e2e766970"
     },
     {
+      "server": "static.antenna-mzt.live",
+      "port": 443,
+      "ip": "135.126.43.175",
+      "country": "Poland",
+      "country_code": "PL",
+      "ping_ms": 720,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=static.antenna-mzt.live&port=443&secret=ee5a42e3752e724f2fdae9c117e7f076fe73746f72652e737465616d706f77657265642e636f6d"
+    },
+    {
+      "server": "cdnmarina.com",
+      "port": 443,
+      "ip": "139.100.202.54",
+      "country": "Russia",
+      "country_code": "RU",
+      "ping_ms": 860,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=cdnmarina.com&port=443&secret=ee1cb0e93889a416870dfa31b58f59f4bd686f66662e7275"
+    },
+    {
       "server": "irl.firemedia.digital",
       "port": 443,
-      "ip": "31.56.177.197",
-      "country": "Latvia",
-      "country_code": "LV",
-      "ping_ms": 721,
+      "ip": "13.140.195.188",
+      "country": "Finland",
+      "country_code": "FI",
+      "ping_ms": 873,
       "kind": "ee",
       "link": "https://t.me/proxy?server=irl.firemedia.digital&port=443&secret=eeadd144b0531c1a9f5947e3cb29dc4fd569726c2e666972656d656469612e6469676974616c"
+    },
+    {
+      "server": "www.zone51.website",
+      "port": 443,
+      "ip": "64.111.93.153",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 1198,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=www.zone51.website&port=443&secret=ee3c3e7fd2980e2b3c5d8ffaf8bf4caffa7777772e7a6f6e6535312e77656273697465"
     }
   ]
 }
