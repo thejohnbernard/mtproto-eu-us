@@ -1,106 +1,106 @@
 {
-  "generated_at": "2026-12-11T10:09:50.675084+00:00",
-  "passed": 879,
+  "generated_at": "2026-12-11T10:14:41.856697+00:00",
+  "passed": 896,
   "selected": [
     {
-      "server": "165.245.171.178",
-      "port": 443,
-      "ip": "165.245.171.178",
-      "country": "United States",
-      "country_code": "US",
-      "ping_ms": 301,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=165.245.171.178&port=443&secret=ee1c805a7c9bc646dba4cc4f5585e1e9307777772e636c6f7564666c6172652e636f6d"
-    },
-    {
-      "server": "ams2.tlgfast.com",
-      "port": 443,
-      "ip": "51.158.213.119",
+      "server": "17fh.masi.ir.he6fhd.ru",
+      "port": 8443,
+      "ip": "172.235.171.24",
       "country": "The Netherlands",
       "country_code": "NL",
-      "ping_ms": 432,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=ams2.tlgfast.com&port=443&secret=ee2a4905e52c0b5fa1b009ec835de0e9b6616d73322e746c67666173742e636f6d"
+      "ping_ms": 175,
+      "kind": "dd",
+      "link": "https://t.me/proxy?server=17fh.masi.ir.he6fhd.ru&port=8443&secret=dd104462821249bd7ac519130220c25d09"
     },
     {
-      "server": "media.komkmkonid.online",
+      "server": "103.161.35.23",
       "port": 443,
-      "ip": "2.31.244.127",
+      "ip": "103.161.35.23",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 196,
+      "kind": "dd",
+      "link": "https://t.me/proxy?server=103.161.35.23&port=443&secret=dd79e7010200010007f0030386e24c3add"
+    },
+    {
+      "server": "violetaspen24.kozow.com",
+      "port": 8443,
+      "ip": "212.73.134.142",
+      "country": "Bulgaria",
+      "country_code": "BG",
+      "ping_ms": 271,
+      "kind": "dd",
+      "link": "https://t.me/proxy?server=violetaspen24.kozow.com&port=8443&secret=dd10f459ef33bc435b640b639bada97438"
+    },
+    {
+      "server": "yastatic.co.uk",
+      "port": 443,
+      "ip": "93.189.89.81",
+      "country": "Spain",
+      "country_code": "ES",
+      "ping_ms": 307,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=yastatic.co.uk&port=443&secret=ee4d529b445ca1cfa716b340ef99877570727a796d68702e79617374617469632e6e6574"
+    },
+    {
+      "server": "de2.h1cloud.biz",
+      "port": 26100,
+      "ip": "169.40.37.216",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 481,
+      "ping_ms": 313,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=media.komkmkonid.online&port=443&secret=ee99a1783b986d3a89662ffaf8ad827a596d656469612e6b6f6d6b6d6b6f6e69642e6f6e6c696e65"
+      "link": "https://t.me/proxy?server=de2.h1cloud.biz&port=26100&secret=eef4a638641ac5dcc86a4dc0544c4942103135353738636d2e6465322e686f706e6f64652e696375"
     },
     {
-      "server": "medium.telehelp.top",
+      "server": "unlimited.maxvpn.me",
       "port": 443,
-      "ip": "193.23.213.121",
+      "ip": "185.211.79.120",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 329,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=unlimited.maxvpn.me&port=443&secret=eee613e5ad5a715b314a795b63ef63c0467777772e6d6963726f736f66742e636f6d"
+    },
+    {
+      "server": "connect.0xl1r.cfd",
+      "port": 853,
+      "ip": "144.31.128.55",
+      "country": "Sweden",
+      "country_code": "SE",
+      "ping_ms": 351,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=connect.0xl1r.cfd&port=853&secret=eea1f31ce5039ccb8331e906d5ab00a31777622e7275"
+    },
+    {
+      "server": "82.152.132.226",
+      "port": 443,
+      "ip": "82.152.132.226",
+      "country": "Romania",
+      "country_code": "RO",
+      "ping_ms": 406,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=82.152.132.226&port=443&secret=ee202340534d5d350b55734afc8630278e7570646174652e6d6963726f736f66742e636f6d"
+    },
+    {
+      "server": "193.23.212.107",
+      "port": 443,
+      "ip": "193.23.212.107",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 515,
+      "ping_ms": 498,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=medium.telehelp.top&port=443&secret=eeea7500a9c0f0ea17067f675842aeb1cb6d656469756d2e74656c6568656c702e746f70"
+      "link": "https://t.me/proxy?server=193.23.212.107&port=443&secret=ee4de8688eb87423566f7282cf0fa95452617669746f2e7275"
     },
     {
-      "server": "connect.lero.one",
+      "server": "bamboohollow.heronglade.space",
       "port": 443,
-      "ip": "45.86.67.68",
-      "country": "United States",
-      "country_code": "US",
-      "ping_ms": 609,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=connect.lero.one&port=443&secret=ee2f25099ee2913cd5796afa4482c0bca46d2e6265626f6f2e7275"
-    },
-    {
-      "server": "antenna-mzt.live",
-      "port": 443,
-      "ip": "135.126.43.175",
-      "country": "Poland",
-      "country_code": "PL",
-      "ping_ms": 656,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=antenna-mzt.live&port=443&secret=eeb9164a6d41fac22b4c88cc4c47e93000616e74656e6e612d6d7a742e6c697665"
-    },
-    {
-      "server": "petal.velvetwindow.cc",
-      "port": 443,
-      "ip": "193.23.212.206",
+      "ip": "193.23.212.214",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 664,
+      "ping_ms": 532,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=petal.velvetwindow.cc&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a1706574726f766963682e7275"
-    },
-    {
-      "server": "barsik.subaru-volga.com",
-      "port": 443,
-      "ip": "45.82.160.189",
-      "country": "Luxembourg",
-      "country_code": "LU",
-      "ping_ms": 719,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=barsik.subaru-volga.com&port=443&secret=ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c"
-    },
-    {
-      "server": "irl.firemedia.digital",
-      "port": 443,
-      "ip": "194.195.94.45",
-      "country": "Latvia",
-      "country_code": "LV",
-      "ping_ms": 1022,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=irl.firemedia.digital&port=443&secret=eeadd144b0531c1a9f5947e3cb29dc4fd569726c2e666972656d656469612e6469676974616c"
-    },
-    {
-      "server": "teledomen.lol",
-      "port": 443,
-      "ip": "92.38.137.127",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 1241,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=teledomen.lol&port=443&secret=ee47865459ee8e60d17b7374b5c7b53d086d6170792e636f6d"
+      "link": "https://t.me/proxy?server=bamboohollow.heronglade.space&port=443&secret=eecb583feec28443b065f8a1f3df502eea786170692e6f7a6f6e2e7275"
     }
   ]
 }
