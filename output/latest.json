@@ -1,106 +1,106 @@
 {
-  "generated_at": "2026-12-11T04:19:43.754390+00:00",
-  "passed": 928,
+  "generated_at": "2026-12-11T04:24:40.664594+00:00",
+  "passed": 934,
   "selected": [
     {
-      "server": "animeplus.mtpvideo.my",
+      "server": "torobchesho.co.uk",
       "port": 443,
-      "ip": "193.23.212.66",
+      "ip": "172.105.29.124",
+      "country": "Canada",
+      "country_code": "CA",
+      "ping_ms": 159,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=torobchesho.co.uk&port=443&secret=ee5f7ce28a2c4816c6c923dfd4d5630e01746f726f6263686573686f2e636f2e756b"
+    },
+    {
+      "server": "77.68.127.249",
+      "port": 443,
+      "ip": "77.68.127.249",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "ping_ms": 351,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=77.68.127.249&port=443&secret=eedc71b3ae61f57a23d2e9d5de575d388f7474742e676f6f646d632e6f7267"
+    },
+    {
+      "server": "178.104.89.21",
+      "port": 443,
+      "ip": "178.104.89.21",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 244,
-      "kind": "dd",
-      "link": "https://t.me/proxy?server=animeplus.mtpvideo.my&port=443&secret=dd616cf892574b078aab3f73e63b8b7df4"
+      "ping_ms": 417,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=178.104.89.21&port=443&secret=eed88db99ee3721f0fcb40a4ff63b5cd28646967696b616c612e636f6d"
     },
     {
-      "server": "proxy1.mtproto.world",
+      "server": "62.238.63.128",
+      "port": 2053,
+      "ip": "62.238.63.128",
+      "country": "Finland",
+      "country_code": "FI",
+      "ping_ms": 442,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=62.238.63.128&port=2053&secret=eee321fe5a93ea7ebe35e4aef538b65a83736c6173686e6572642e636f6d"
+    },
+    {
+      "server": "sudega30.ashwren.xyz",
       "port": 443,
-      "ip": "85.93.6.151",
+      "ip": "193.23.212.163",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 280,
+      "ping_ms": 539,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=proxy1.mtproto.world&port=443&secret=eebaed438d54fe5055290134740fe38b467777772e6769746875622e636f6d"
+      "link": "https://t.me/proxy?server=sudega30.ashwren.xyz&port=443&secret=eee1d528d13649f8288c1ea7898787b48662726f777365722e79616e6465782e7275"
     },
     {
-      "server": "156.229.167.222",
-      "port": 5201,
-      "ip": "156.229.167.222",
-      "country": "United States",
-      "country_code": "US",
-      "ping_ms": 315,
+      "server": "193.23.212.161",
+      "port": 8443,
+      "ip": "193.23.212.161",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 541,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=156.229.167.222&port=5201&secret=ee3a51554a1c8542cc36572fd59c2f63f4617a7572652e6d6963726f736f66742e636f6d"
+      "link": "https://t.me/proxy?server=193.23.212.161&port=8443&secret=ee845ff639d9f01634c9f1c4dfb079b29264726976652e676f6f676c652e636f6d"
     },
     {
-      "server": "144.31.214.17",
-      "port": 12443,
-      "ip": "144.31.214.17",
-      "country": "France",
-      "country_code": "FR",
-      "ping_ms": 330,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=144.31.214.17&port=12443&secret=ee58aba87ec920b3890dd18ebf4ec5bf4c6672312e616e6b6f76706e2e6f6e6c696e65"
-    },
-    {
-      "server": "www.zone51.website",
+      "server": "barsik.subaru-volga.com",
       "port": 443,
-      "ip": "162.252.199.181",
+      "ip": "45.82.160.230",
+      "country": "Luxembourg",
+      "country_code": "LU",
+      "ping_ms": 584,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=barsik.subaru-volga.com&port=443&secret=ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c"
+    },
+    {
+      "server": "cdncove.com",
+      "port": 443,
+      "ip": "136.234.93.57",
+      "country": "Russia",
+      "country_code": "RU",
+      "ping_ms": 692,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=cdncove.com&port=443&secret=eea9bf6807ab1fccfb24817bcb05189bf3686f66662e7275"
+    },
+    {
+      "server": "95.163.236.56",
+      "port": 443,
+      "ip": "95.163.236.56",
+      "country": "Russia",
+      "country_code": "RU",
+      "ping_ms": 781,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=95.163.236.56&port=443&secret=ee90f3ca65ce6606b319b500da14b0de0874676261736531382e64796e752e6e6574"
+    },
+    {
+      "server": "valenki.kemerovo.online",
+      "port": 443,
+      "ip": "206.188.196.232",
       "country": "The Netherlands",
       "country_code": "NL",
-      "ping_ms": 384,
+      "ping_ms": 1232,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=www.zone51.website&port=443&secret=ee3c3e7fd2980e2b3c5d8ffaf8bf4caffa7777772e7a6f6e6535312e77656273697465"
-    },
-    {
-      "server": "193.23.212.185",
-      "port": 8443,
-      "ip": "193.23.212.185",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 479,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=193.23.212.185&port=8443&secret=eee6c322fc58a6c7f5dd43477556c25c38786170692e6f7a6f6e2e7275"
-    },
-    {
-      "server": "shared3.ddproxy.xyz",
-      "port": 443,
-      "ip": "141.133.197.59",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 561,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=shared3.ddproxy.xyz&port=443&secret=eedddddddddddddddddddddddddddddddd6d2e6265626f6f2e7275"
-    },
-    {
-      "server": "cdncoast.com",
-      "port": 443,
-      "ip": "136.234.93.114",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 569,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=cdncoast.com&port=443&secret=eea0802366dd565a104bdfb2f9e390c2d4686f66662e7275"
-    },
-    {
-      "server": "38.173.252.175",
-      "port": 443,
-      "ip": "38.173.252.175",
-      "country": "United States",
-      "country_code": "US",
-      "ping_ms": 913,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=38.173.252.175&port=443&secret=ee287b474ca46299cf0dce2cff069564887777772e69626d2e636f6d"
-    },
-    {
-      "server": "objectpeak.org",
-      "port": 443,
-      "ip": "136.234.94.205",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 1093,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=objectpeak.org&port=443&secret=ee15d9244d7aa802e81b1736133fe059c5686f66662e7275"
+      "link": "https://t.me/proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65"
     }
   ]
 }
