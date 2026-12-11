@@ -1,106 +1,106 @@
 {
-  "generated_at": "2026-12-11T20:29:40.883553+00:00",
-  "passed": 870,
+  "generated_at": "2026-12-11T20:34:54.225004+00:00",
+  "passed": 864,
   "selected": [
     {
-      "server": "tg4.quki-hub.com",
-      "port": 9443,
-      "ip": "72.56.94.135",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 241,
-      "kind": "dd",
-      "link": "https://t.me/proxy?server=tg4.quki-hub.com&port=9443&secret=dd58737358dee675be48618b79ece66f8c"
-    },
-    {
-      "server": "mt.wexproxy.com",
-      "port": 8443,
-      "ip": "87.58.201.74",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 279,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=mt.wexproxy.com&port=8443&secret=ee426fd6b96aaad73409bacd2b4653be47636c6f7564666c6172652e636f6d"
-    },
-    {
-      "server": "po.lock1.app",
+      "server": "165.245.161.252",
       "port": 443,
-      "ip": "31.187.73.18",
-      "country": "United Kingdom",
-      "country_code": "GB",
-      "ping_ms": 282,
+      "ip": "165.245.161.252",
+      "country": "United States",
+      "country_code": "US",
+      "ping_ms": 255,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=po.lock1.app&port=443&secret=ee1c770940ea7b3d67be7ecd6e24b8ca54706574726f766963682e7275"
+      "link": "https://t.me/proxy?server=165.245.161.252&port=443&secret=ee8e2967cbb062e33bbcf5f9ff0af093bb7777772e636c6f7564666c6172652e636f6d"
     },
     {
-      "server": "ams2.tlgfast.com",
+      "server": "165.245.163.52",
       "port": 443,
-      "ip": "51.158.213.119",
-      "country": "The Netherlands",
-      "country_code": "NL",
+      "ip": "165.245.163.52",
+      "country": "United States",
+      "country_code": "US",
+      "ping_ms": 261,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=165.245.163.52&port=443&secret=eebd7794daf123f06abdf6364d24138ec67777772e636c6f7564666c6172652e636f6d"
+    },
+    {
+      "server": "ir.planet35.com",
+      "port": 443,
+      "ip": "138.201.81.37",
+      "country": "Germany",
+      "country_code": "DE",
       "ping_ms": 283,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=ams2.tlgfast.com&port=443&secret=ee2a4905e52c0b5fa1b009ec835de0e9b6616d73322e746c67666173742e636f6d"
+      "kind": "dd",
+      "link": "https://t.me/proxy?server=ir.planet35.com&port=443&secret=dd9abba50e5313be58e5e1c7a2858b0376"
     },
     {
-      "server": "5.231.223.143",
+      "server": "tango.paperteapot.com",
       "port": 443,
-      "ip": "5.231.223.143",
+      "ip": "193.23.212.155",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 332,
+      "ping_ms": 642,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=5.231.223.143&port=443&secret=ee148b1a33caf4cee0db22e25afc3fe94664652d6369782e6e6574"
+      "link": "https://t.me/proxy?server=tango.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9474616e676f2e7061706572746561706f742e636f6d"
     },
     {
-      "server": "srv-nluwze.mtshop.xyz",
+      "server": "plum.velvetwindow.cc",
       "port": 443,
-      "ip": "5.222.42.135",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 387,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=srv-nluwze.mtshop.xyz&port=443&secret=ee83fdd427c925534b0b1ecda3c291b906646c2e676f6f676c652e636f6d"
-    },
-    {
-      "server": "s2.forwardmt.com",
-      "port": 2087,
-      "ip": "65.109.214.58",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 426,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=s2.forwardmt.com&port=2087&secret=ee9a65cb7efd7a4f5b4bf87b6c5de26931636c6f7564666c6172652e636f6d"
-    },
-    {
-      "server": "polar.tealbriar.xyz",
-      "port": 8443,
-      "ip": "193.23.212.252",
+      "ip": "193.23.212.143",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 489,
+      "ping_ms": 642,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=polar.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f64726976652e676f6f676c652e636f6d"
+      "link": "https://t.me/proxy?server=plum.velvetwindow.cc&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a1706574726f766963682e7275"
     },
     {
-      "server": "193.23.212.161",
-      "port": 8443,
-      "ip": "193.23.212.161",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 491,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=193.23.212.161&port=8443&secret=ee845ff639d9f01634c9f1c4dfb079b29264726976652e676f6f676c652e636f6d"
-    },
-    {
-      "server": "n872988.lumenpost.top",
+      "server": "ultraproxy.shop",
       "port": 443,
-      "ip": "62.113.95.211",
+      "ip": "153.51.166.215",
       "country": "Russia",
       "country_code": "RU",
-      "ping_ms": 939,
+      "ping_ms": 649,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=n872988.lumenpost.top&port=443&secret=ee64d43c980c08b82856137ac74cb331fb6d2e6c756d656e706f73742e746f70"
+      "link": "https://t.me/proxy?server=ultraproxy.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275"
+    },
+    {
+      "server": "n391810.tidalcache.com",
+      "port": 443,
+      "ip": "153.76.117.111",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 746,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=n391810.tidalcache.com&port=443&secret=ee5c89ab20266ce759f96a0745b63d7cdf656467652e746964616c63616368652e636f6d"
+    },
+    {
+      "server": "mkima.davay.click",
+      "port": 443,
+      "ip": "141.229.38.145",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 847,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=mkima.davay.click&port=443&secret=ee39300be14c4d54704c92416d555fa7026d6b696d612e64617661792e636c69636b"
+    },
+    {
+      "server": "pupupu.honeydrinksomewine.com",
+      "port": 443,
+      "ip": "149.33.15.248",
+      "country": "Switzerland",
+      "country_code": "CH",
+      "ping_ms": 898,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=pupupu.honeydrinksomewine.com&port=443&secret=ee24ae105d5d7f7840f182c8a1180ec5d47075707570752e686f6e65796472696e6b736f6d6577696e652e636f6d"
+    },
+    {
+      "server": "www.zone51.website",
+      "port": 443,
+      "ip": "216.203.20.70",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 1165,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=www.zone51.website&port=443&secret=ee3c3e7fd2980e2b3c5d8ffaf8bf4caffa7777772e7a6f6e6535312e77656273697465"
     }
   ]
 }
