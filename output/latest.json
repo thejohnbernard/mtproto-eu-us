@@ -1,106 +1,106 @@
 {
-  "generated_at": "2026-12-11T00:09:42.489613+00:00",
-  "passed": 923,
+  "generated_at": "2026-12-11T00:14:35.943401+00:00",
+  "passed": 927,
   "selected": [
     {
-      "server": "t.dorvaz.ir",
-      "port": 2,
-      "ip": "5.222.88.183",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 385,
+      "server": "109.70.73.163",
+      "port": 443,
+      "ip": "109.70.73.163",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 180,
       "kind": "dd",
-      "link": "https://t.me/proxy?server=t.dorvaz.ir&port=2&secret=ddf6cc1cfbb67fd1dafdcca3248e0a3d24"
+      "link": "https://t.me/proxy?server=109.70.73.163&port=443&secret=dde89ca75f454fe469592e3d9ad578e493"
     },
     {
-      "server": "mt.wexproxy.com",
-      "port": 8443,
-      "ip": "87.58.201.74",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 447,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=mt.wexproxy.com&port=8443&secret=ee426fd6b96aaad73409bacd2b4653be47636c6f7564666c6172652e636f6d"
-    },
-    {
-      "server": "5.231.240.201",
+      "server": "54.93.154.243",
       "port": 443,
-      "ip": "5.231.240.201",
+      "ip": "54.93.154.243",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 464,
+      "ping_ms": 287,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=5.231.240.201&port=443&secret=ee60949de0752f4dfd4cfe0d596197ff6d7777772e6769746875622e636f6d"
+      "link": "https://t.me/proxy?server=54.93.154.243&port=443&secret=eea960c627c9977dcc34bf38a92785a1d97777772e6177732e636f6d"
     },
     {
-      "server": "tg4.quki-hub.com",
-      "port": 9443,
-      "ip": "72.56.94.135",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 472,
+      "server": "139.162.185.240",
+      "port": 443,
+      "ip": "139.162.185.240",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 298,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=139.162.185.240&port=443&secret=ee0c19d0d9e710accc359cdc2b1b3939ef3133392d3136322d3138352d3234302e6261636b6e616d652e696f"
+    },
+    {
+      "server": "tg.danvork.su",
+      "port": 443,
+      "ip": "166.0.28.182",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 319,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=tg.danvork.su&port=443&secret=ee91c2a0aabb2de7154e28b743607b92b074672e64616e766f726b2e7375"
+    },
+    {
+      "server": "109.196.100.70",
+      "port": 443,
+      "ip": "109.196.100.70",
+      "country": "Russia",
+      "country_code": "RU",
+      "ping_ms": 321,
       "kind": "dd",
-      "link": "https://t.me/proxy?server=tg4.quki-hub.com&port=9443&secret=dd58737358dee675be48618b79ece66f8c"
+      "link": "https://t.me/proxy?server=109.196.100.70&port=443&secret=dd9d137443c118caab90485732ae358230"
     },
     {
-      "server": "190.2.144.63",
+      "server": "matrixxx.vip",
       "port": 443,
-      "ip": "190.2.144.63",
+      "ip": "93.77.169.229",
+      "country": "Russia",
+      "country_code": "RU",
+      "ping_ms": 533,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=matrixxx.vip&port=443&secret=eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970"
+    },
+    {
+      "server": "194.67.65.203",
+      "port": 443,
+      "ip": "194.67.65.203",
+      "country": "Russia",
+      "country_code": "RU",
+      "ping_ms": 546,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=194.67.65.203&port=443&secret=ee0c928886ffbc1501abee382d6e9306fc74672e6465767374616b652e7370616365"
+    },
+    {
+      "server": "154.36.144.181",
+      "port": 443,
+      "ip": "154.36.144.181",
+      "country": "United States",
+      "country_code": "US",
+      "ping_ms": 575,
+      "kind": "dd",
+      "link": "https://t.me/proxy?server=154.36.144.181&port=443&secret=dd324a3ddbf7ab0169f193aeb9ca9ae671"
+    },
+    {
+      "server": "www.zone51.website",
+      "port": 443,
+      "ip": "162.252.199.181",
       "country": "The Netherlands",
       "country_code": "NL",
-      "ping_ms": 473,
+      "ping_ms": 583,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=190.2.144.63&port=443&secret=eea3c15217ac9f487f3a9c2a1cab661ebb7777772e676f6f676c652e636f6d"
+      "link": "https://t.me/proxy?server=www.zone51.website&port=443&secret=ee3c3e7fd2980e2b3c5d8ffaf8bf4caffa7777772e7a6f6e6535312e77656273697465"
     },
     {
-      "server": "185.166.214.158",
-      "port": 8443,
-      "ip": "185.166.214.158",
-      "country": "Spain",
-      "country_code": "ES",
-      "ping_ms": 526,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=185.166.214.158&port=8443&secret=ee7df267fe48b21537dd516ef91256edf67777772e6170706c652e636f6d"
-    },
-    {
-      "server": "s2.forwardmt.com",
-      "port": 2087,
-      "ip": "65.109.214.58",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 567,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=s2.forwardmt.com&port=2087&secret=ee9a65cb7efd7a4f5b4bf87b6c5de26931636c6f7564666c6172652e636f6d"
-    },
-    {
-      "server": "static.b-telega.shop",
+      "server": "38.173.252.136",
       "port": 443,
-      "ip": "80.240.97.43",
-      "country": "Luxembourg",
-      "country_code": "LU",
-      "ping_ms": 616,
+      "ip": "38.173.252.136",
+      "country": "United States",
+      "country_code": "US",
+      "ping_ms": 893,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=static.b-telega.shop&port=443&secret=ee9a3f90be73d8392fd072f9860a2699de7374617469632e622d74656c6567612e73686f70"
-    },
-    {
-      "server": "shared3.ddproxy.xyz",
-      "port": 443,
-      "ip": "92.243.74.110",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 633,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=shared3.ddproxy.xyz&port=443&secret=eedddddddddddddddddddddddddddddddd6d2e6265626f6f2e7275"
-    },
-    {
-      "server": "apollo.hollowfern.sbs",
-      "port": 8443,
-      "ip": "193.23.212.200",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 668,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=apollo.hollowfern.sbs&port=8443&secret=ee3af44f54fb6bb24e664d38ffb1a7811964726976652e676f6f676c652e636f6d"
+      "link": "https://t.me/proxy?server=38.173.252.136&port=443&secret=ee287b474ca46299cf0dce2cff069564887777772e69626d2e636f6d"
     }
   ]
 }
