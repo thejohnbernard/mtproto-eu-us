@@ -1,106 +1,106 @@
 {
-  "generated_at": "2026-12-11T15:04:51.431061+00:00",
-  "passed": 854,
+  "generated_at": "2026-12-11T15:10:01.817029+00:00",
+  "passed": 867,
   "selected": [
     {
-      "server": "torobchesho.co.uk",
-      "port": 443,
-      "ip": "172.105.29.124",
-      "country": "Canada",
-      "country_code": "CA",
-      "ping_ms": 262,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=torobchesho.co.uk&port=443&secret=ee5f7ce28a2c4816c6c923dfd4d5630e01746f726f6263686573686f2e636f2e756b"
-    },
-    {
-      "server": "violetaspen24.kozow.com",
-      "port": 8443,
-      "ip": "212.73.134.142",
-      "country": "Bulgaria",
-      "country_code": "BG",
-      "ping_ms": 386,
-      "kind": "dd",
-      "link": "https://t.me/proxy?server=violetaspen24.kozow.com&port=8443&secret=dd10f459ef33bc435b640b639bada97438"
-    },
-    {
-      "server": "82.148.226.155",
-      "port": 443,
-      "ip": "82.148.226.155",
-      "country": "Sweden",
-      "country_code": "SE",
-      "ping_ms": 506,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=82.148.226.155&port=443&secret=ee7dadca552dbc36e5de367d30366060d97777772e636c6f7564666c6172652e636f6d"
-    },
-    {
-      "server": "crocus.ostrogoth.pediment.pinoyteleseryeonline.com",
-      "port": 443,
-      "ip": "188.40.167.64",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 537,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=crocus.ostrogoth.pediment.pinoyteleseryeonline.com&port=443&secret=ee8c97ed759de7fecd4028237e8639fa6a647a656e2e7275"
-    },
-    {
-      "server": "viny19.kelpmoor.xyz",
-      "port": 443,
-      "ip": "193.23.213.245",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 671,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=viny19.kelpmoor.xyz&port=443&secret=ee71184e2ac505ed5840dd5a00da3318f36f7a6f6e2e7275"
-    },
-    {
-      "server": "38.173.252.175",
-      "port": 443,
-      "ip": "38.173.252.175",
+      "server": "216.36.108.1",
+      "port": 5201,
+      "ip": "216.36.108.1",
       "country": "United States",
       "country_code": "US",
-      "ping_ms": 741,
+      "ping_ms": 243,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=38.173.252.175&port=443&secret=ee287b474ca46299cf0dce2cff069564887777772e69626d2e636f6d"
+      "link": "https://t.me/proxy?server=216.36.108.1&port=5201&secret=ee497495a13920f0f753e80925c6f9c840617a7572652e6d6963726f736f66742e636f6d"
     },
     {
-      "server": "anchor.driftquill.click",
+      "server": "95.179.255.101",
       "port": 443,
-      "ip": "193.23.213.208",
+      "ip": "95.179.255.101",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 796,
+      "ping_ms": 429,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=anchor.driftquill.click&port=443&secret=ee0e2327b9decafd82d7ea2050f293458d6c69746536342e73697465"
+      "link": "https://t.me/proxy?server=95.179.255.101&port=443&secret=ee7a6047adf345e77b0fcb75c92485211a7777772e6d6f7a696c6c612e6f7267"
     },
     {
-      "server": "m3.badwwiwn.win",
-      "port": 443,
-      "ip": "62.84.126.112",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 1020,
+      "server": "31.57.250.144",
+      "port": 2053,
+      "ip": "31.57.250.144",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 445,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=m3.badwwiwn.win&port=443&secret=eeaa3dafa086fdedb3ba008f1d59a24f7a6d61782e7275"
+      "link": "https://t.me/proxy?server=31.57.250.144&port=2053&secret=ee2814374ffaea8e31bc5a78ea4e775c91646c2e676f6f676c652e636f6d"
     },
     {
-      "server": "m2.badwwiwn.win",
-      "port": 443,
-      "ip": "51.250.72.78",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 1061,
+      "server": "uk-02.rrhosting.eu",
+      "port": 7960,
+      "ip": "5.199.2.10",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "ping_ms": 496,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=m2.badwwiwn.win&port=443&secret=eed2331bea788cb6fbec8a0e0fe4b17c80706574726f766963682e7275"
+      "link": "https://t.me/proxy?server=uk-02.rrhosting.eu&port=7960&secret=ee6670c1d7f2cb97920f59142e6044d4567777772e676f6f676c652e636f6d"
     },
     {
-      "server": "cdnreef.com",
+      "server": "this-is.fastnet-vpn.xyz",
+      "port": 4443,
+      "ip": "2.26.5.160",
+      "country": "Poland",
+      "country_code": "PL",
+      "ping_ms": 516,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=this-is.fastnet-vpn.xyz&port=4443&secret=ee466f3ef394f7c682a47b604deda898ea746869732d69732e666173746e65742d76706e2e78797a"
+    },
+    {
+      "server": "193.23.213.135",
+      "port": 8443,
+      "ip": "193.23.213.135",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 658,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=193.23.213.135&port=8443&secret=ee69ddd419c3b2269c2959013a2265f734786170692e6f7a6f6e2e7275"
+    },
+    {
+      "server": "151.248.116.149",
       "port": 443,
-      "ip": "87.228.113.191",
+      "ip": "151.248.116.149",
       "country": "Russia",
       "country_code": "RU",
-      "ping_ms": 1178,
+      "ping_ms": 666,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=cdnreef.com&port=443&secret=ee96241d36a66d29c9e5d94ab66867c209686f66662e7275"
+      "link": "https://t.me/proxy?server=151.248.116.149&port=443&secret=ee00d85706e58f9b5ead3b6c8a08d984df636c6f75642e6d61696c2e7275"
+    },
+    {
+      "server": "193.23.212.16",
+      "port": 8443,
+      "ip": "193.23.212.16",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 670,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=193.23.212.16&port=8443&secret=eef32039221f9a0a89f18c7388f97f8a39706574726f766963682e7275"
+    },
+    {
+      "server": "www.zone51.website",
+      "port": 443,
+      "ip": "199.91.221.237",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 719,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=www.zone51.website&port=443&secret=ee3c3e7fd2980e2b3c5d8ffaf8bf4caffa7777772e7a6f6e6535312e77656273697465"
+    },
+    {
+      "server": "api-endpoint.burgerking.fun",
+      "port": 4443,
+      "ip": "48.102.207.246",
+      "country": "Poland",
+      "country_code": "PL",
+      "ping_ms": 956,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=api-endpoint.burgerking.fun&port=4443&secret=eef4070d44706a556df403944c7c8aa8236170692d656e64706f696e742e6275726765726b696e672e66756e"
     }
   ]
 }
