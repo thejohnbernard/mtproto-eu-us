@@ -1,106 +1,106 @@
 {
-  "generated_at": "2026-12-11T14:19:40.171235+00:00",
-  "passed": 902,
+  "generated_at": "2026-12-11T14:24:40.172958+00:00",
+  "passed": 892,
   "selected": [
     {
-      "server": "165.245.163.52",
+      "server": "165.245.161.252",
       "port": 443,
-      "ip": "165.245.163.52",
+      "ip": "165.245.161.252",
       "country": "United States",
       "country_code": "US",
-      "ping_ms": 124,
+      "ping_ms": 213,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=165.245.163.52&port=443&secret=eebd7794daf123f06abdf6364d24138ec67777772e636c6f7564666c6172652e636f6d"
+      "link": "https://t.me/proxy?server=165.245.161.252&port=443&secret=ee8e2967cbb062e33bbcf5f9ff0af093bb7777772e636c6f7564666c6172652e636f6d"
     },
     {
-      "server": "45.56.72.215",
-      "port": 4366,
-      "ip": "45.56.72.215",
-      "country": "United States",
-      "country_code": "US",
-      "ping_ms": 182,
+      "server": "5.222.88.183",
+      "port": 2,
+      "ip": "5.222.88.183",
+      "country": "Finland",
+      "country_code": "FI",
+      "ping_ms": 293,
       "kind": "dd",
-      "link": "https://t.me/proxy?server=45.56.72.215&port=4366&secret=dd344818749bd7ac519130220c25d09000"
+      "link": "https://t.me/proxy?server=5.222.88.183&port=2&secret=ddf6cc1cfbb67fd1dafdcca3248e0a3d24"
     },
     {
-      "server": "t.meow-network.com",
+      "server": "exp.proxy.digitalresistance.dog",
       "port": 443,
-      "ip": "68.164.56.186",
+      "ip": "194.221.184.3",
       "country": "United Kingdom",
       "country_code": "GB",
-      "ping_ms": 271,
+      "ping_ms": 314,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=t.meow-network.com&port=443&secret=ee5622e11fff3e49bcc85280197a6106b5742e6d656f772d6e6574776f726b2e636f6d"
+      "link": "https://t.me/proxy?server=exp.proxy.digitalresistance.dog&port=443&secret=eed41d8cd98f00b204e9800998ecf8322e7777772e676f6f676c652e636f6d"
     },
     {
-      "server": "mo.lock1.app",
-      "port": 8080,
-      "ip": "31.187.73.232",
-      "country": "United Kingdom",
-      "country_code": "GB",
-      "ping_ms": 277,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=mo.lock1.app&port=8080&secret=eebe6d4f6c02e438a11fa22bf503491e90706574726f766963682e7275"
-    },
-    {
-      "server": "2.31.216.173",
-      "port": 2525,
-      "ip": "2.31.216.173",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 320,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=2.31.216.173&port=2525&secret=ee2e93e3cff9cc36c0d735b6a42495020a7777772e636c6f7564666c6172652e636f6d"
-    },
-    {
-      "server": "cosmo.tealbriar.xyz",
+      "server": "gervulspa.1moviedl.buzz",
       "port": 8443,
-      "ip": "193.23.212.97",
+      "ip": "45.76.84.145",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 472,
+      "ping_ms": 333,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=cosmo.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f706574726f766963682e7275"
+      "link": "https://t.me/proxy?server=gervulspa.1moviedl.buzz&port=8443&secret=eef7e1e9f09052535fba87c66d0ac53eff7777772e636c6f7564666c6172652e636f6d"
     },
     {
-      "server": "haven.tealbriar.xyz",
+      "server": "apple.salamcloud.net",
+      "port": 443,
+      "ip": "65.109.184.171",
+      "country": "Finland",
+      "country_code": "FI",
+      "ping_ms": 423,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=apple.salamcloud.net&port=443&secret=eed4a3eba2048f3cca4da991e0e4707ba3636c6f7564636f6e766572742e636f6d"
+    },
+    {
+      "server": "ppl.vpnpplvpn.top",
       "port": 8443,
-      "ip": "193.23.212.140",
+      "ip": "186.246.4.174",
+      "country": "Russia",
+      "country_code": "RU",
+      "ping_ms": 465,
+      "kind": "dd",
+      "link": "https://t.me/proxy?server=ppl.vpnpplvpn.top&port=8443&secret=ddbd7949ea22934a3af773233bd1e6cd87"
+    },
+    {
+      "server": "mtpvideo.my",
+      "port": 443,
+      "ip": "193.23.212.79",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 476,
+      "ping_ms": 509,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=haven.tealbriar.xyz&port=8443&secret=ee161a50ae8c2609a3df6daa30ca2dfb9f786170692e6f7a6f6e2e7275"
+      "link": "https://t.me/proxy?server=mtpvideo.my&port=443&secret=ee616cf892574b078aab3f73e63b8b7df4786170692e6f7a6f6e2e7275"
     },
     {
-      "server": "lastochka.love",
-      "port": 443,
-      "ip": "136.234.94.186",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 1100,
+      "server": "193.23.212.185",
+      "port": 8443,
+      "ip": "193.23.212.185",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 518,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=lastochka.love&port=443&secret=eecb0a02b1b5ce0e27138307ccf416856e686f66662e7275"
+      "link": "https://t.me/proxy?server=193.23.212.185&port=8443&secret=eee6c322fc58a6c7f5dd43477556c25c38786170692e6f7a6f6e2e7275"
     },
     {
-      "server": "n25dfae.lumenpost.top",
+      "server": "redflag.yazaebalsyadelatproxy.com",
       "port": 443,
-      "ip": "62.113.95.103",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 1181,
+      "ip": "80.47.31.6",
+      "country": "Poland",
+      "country_code": "PL",
+      "ping_ms": 529,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=n25dfae.lumenpost.top&port=443&secret=ee64d43c980c08b82856137ac74cb331fb6d2e6c756d656e706f73742e746f70"
+      "link": "https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.com&port=443&secret=ee69e899d89ec68e220ca177557322b27f724564466c41672e79417a416542614c73596144654c615470526f58792e6343"
     },
     {
-      "server": "matrixxx.vip",
+      "server": "cdnbarrel.org",
       "port": 443,
-      "ip": "93.77.168.3",
+      "ip": "136.234.94.118",
       "country": "Russia",
       "country_code": "RU",
-      "ping_ms": 1373,
+      "ping_ms": 689,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=matrixxx.vip&port=443&secret=eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970"
+      "link": "https://t.me/proxy?server=cdnbarrel.org&port=443&secret=ee7e417407b715ff26d9fafff34e31a33b686f66662e7275"
     }
   ]
 }
