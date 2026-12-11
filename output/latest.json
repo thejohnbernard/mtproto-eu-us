@@ -1,106 +1,106 @@
 {
-  "generated_at": "2026-12-11T01:24:33.895332+00:00",
-  "passed": 933,
+  "generated_at": "2026-12-11T01:29:38.420776+00:00",
+  "passed": 932,
   "selected": [
     {
-      "server": "ec2-3-149-86-139.us-east-2.compute.amazonaws.com",
-      "port": 8443,
-      "ip": "3.149.86.139",
+      "server": "66.63.162.192",
+      "port": 9443,
+      "ip": "66.63.162.192",
       "country": "United States",
       "country_code": "US",
-      "ping_ms": 161,
+      "ping_ms": 220,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=ec2-3-149-86-139.us-east-2.compute.amazonaws.com&port=8443&secret=ee7f19d4230173736615aca50d4a67aeaa7370656564746573742e6e6574"
+      "link": "https://t.me/proxy?server=66.63.162.192&port=9443&secret=eeaf476670f9161514e051899e390297aa7777772e636c6f7564666c6172652e636f6d"
     },
     {
-      "server": "144.31.214.17",
-      "port": 12443,
-      "ip": "144.31.214.17",
-      "country": "France",
-      "country_code": "FR",
-      "ping_ms": 297,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=144.31.214.17&port=12443&secret=ee58aba87ec920b3890dd18ebf4ec5bf4c6672312e616e6b6f76706e2e6f6e6c696e65"
-    },
-    {
-      "server": "crocus.ostrogoth.pediment.pinoyteleseryeonline.com",
+      "server": "190.2.144.63",
       "port": 443,
-      "ip": "188.40.167.64",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 320,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=crocus.ostrogoth.pediment.pinoyteleseryeonline.com&port=443&secret=ee8c97ed759de7fecd4028237e8639fa6a647a656e2e7275"
-    },
-    {
-      "server": "156.229.167.222",
-      "port": 5201,
-      "ip": "156.229.167.222",
-      "country": "United States",
-      "country_code": "US",
-      "ping_ms": 323,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=156.229.167.222&port=5201&secret=ee3a51554a1c8542cc36572fd59c2f63f4617a7572652e6d6963726f736f66742e636f6d"
-    },
-    {
-      "server": "5.231.223.143",
-      "port": 443,
-      "ip": "5.231.223.143",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 346,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=5.231.223.143&port=443&secret=ee148b1a33caf4cee0db22e25afc3fe94664652d6369782e6e6574"
-    },
-    {
-      "server": "13.61.74.249",
-      "port": 8443,
-      "ip": "13.61.74.249",
-      "country": "Sweden",
-      "country_code": "SE",
-      "ping_ms": 362,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=13.61.74.249&port=8443&secret=eec3ea1bb7b5e1a1ee5f9d46e097c8bd0f7777772e636c6f7564666c6172652e636f6d"
-    },
-    {
-      "server": "62.238.63.128",
-      "port": 2053,
-      "ip": "62.238.63.128",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 377,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=62.238.63.128&port=2053&secret=eee321fe5a93ea7ebe35e4aef538b65a83736c6173686e6572642e636f6d"
-    },
-    {
-      "server": "bamboohollow.heronglade.space",
-      "port": 443,
-      "ip": "193.23.212.177",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 484,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=bamboohollow.heronglade.space&port=443&secret=eecb583feec28443b065f8a1f3df502eea786170692e6f7a6f6e2e7275"
-    },
-    {
-      "server": "aaa.pikov.online",
-      "port": 443,
-      "ip": "31.59.140.106",
+      "ip": "190.2.144.63",
       "country": "The Netherlands",
       "country_code": "NL",
-      "ping_ms": 567,
+      "ping_ms": 290,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=aaa.pikov.online&port=443&secret=eef5e5f9cdd1221f3e3664ab39ee24a8186161612e70696b6f762e6f6e6c696e65"
+      "link": "https://t.me/proxy?server=190.2.144.63&port=443&secret=eea3c15217ac9f487f3a9c2a1cab661ebb7777772e676f6f676c652e636f6d"
     },
     {
-      "server": "matrixxx.wtf",
+      "server": "quackton.life",
       "port": 443,
-      "ip": "93.77.168.71",
+      "ip": "94.177.122.180",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 292,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=quackton.life&port=443&secret=ee65fc7553a1f5ca8b50b71c015b38722479616e6465782e7275"
+    },
+    {
+      "server": "89.124.95.185",
+      "port": 8443,
+      "ip": "89.124.95.185",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 343,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=89.124.95.185&port=8443&secret=ee6403877430086085167456439119957338392e3132342e39352e313835"
+    },
+    {
+      "server": "s2.forwardmt.com",
+      "port": 2087,
+      "ip": "65.109.214.58",
+      "country": "Finland",
+      "country_code": "FI",
+      "ping_ms": 393,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=s2.forwardmt.com&port=2087&secret=ee9a65cb7efd7a4f5b4bf87b6c5de26931636c6f7564666c6172652e636f6d"
+    },
+    {
+      "server": "static.b-telega.shop",
+      "port": 443,
+      "ip": "80.240.97.43",
+      "country": "Luxembourg",
+      "country_code": "LU",
+      "ping_ms": 404,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=static.b-telega.shop&port=443&secret=ee9a3f90be73d8392fd072f9860a2699de7374617469632e622d74656c6567612e73686f70"
+    },
+    {
+      "server": "flint.lanternmoss.top",
+      "port": 8443,
+      "ip": "193.23.212.200",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 475,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=flint.lanternmoss.top&port=8443&secret=eed5271bbef4df19dbd7f5b2e1907af6a7706574726f766963682e7275"
+    },
+    {
+      "server": "cdn.turboass.live",
+      "port": 443,
+      "ip": "141.229.57.144",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 595,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=cdn.turboass.live&port=443&secret=ee51116f4018a2b3dfc9bda286c52afe9f656467652e747572626f6173732e6c697665"
+    },
+    {
+      "server": "shared3.ddproxy.xyz",
+      "port": 443,
+      "ip": "141.133.197.59",
       "country": "Russia",
       "country_code": "RU",
-      "ping_ms": 1312,
+      "ping_ms": 612,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=matrixxx.wtf&port=443&secret=ee9250b2b65b8921d01a306376fc2dd2ca6d617472697878782e777466"
+      "link": "https://t.me/proxy?server=shared3.ddproxy.xyz&port=443&secret=eedddddddddddddddddddddddddddddddd6d2e6265626f6f2e7275"
+    },
+    {
+      "server": "m2.badwwiwn.win",
+      "port": 443,
+      "ip": "62.84.117.150",
+      "country": "Russia",
+      "country_code": "RU",
+      "ping_ms": 785,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=m2.badwwiwn.win&port=443&secret=eed2331bea788cb6fbec8a0e0fe4b17c80706574726f766963682e7275"
     }
   ]
 }
