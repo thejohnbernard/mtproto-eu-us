@@ -1,106 +1,106 @@
 {
-  "generated_at": "2026-12-12T05:14:49.668444+00:00",
-  "passed": 1003,
+  "generated_at": "2026-12-12T05:19:42.900359+00:00",
+  "passed": 1004,
   "selected": [
     {
-      "server": "156.229.160.116",
-      "port": 5203,
-      "ip": "156.229.160.116",
-      "country": "United States",
-      "country_code": "US",
-      "ping_ms": 221,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=156.229.160.116&port=5203&secret=eea09f796ed6891c5b7afb9d9019e9a350617a7572652e6d6963726f736f66742e636f6d"
-    },
-    {
-      "server": "51.158.202.129",
-      "port": 443,
-      "ip": "51.158.202.129",
+      "server": "1234d.masi.ir.he6fhd.ru",
+      "port": 8443,
+      "ip": "172.233.46.45",
       "country": "The Netherlands",
       "country_code": "NL",
-      "ping_ms": 301,
+      "ping_ms": 200,
       "kind": "dd",
-      "link": "https://t.me/proxy?server=51.158.202.129&port=443&secret=dd083fe0c452e2407d835537872f097c54"
+      "link": "https://t.me/proxy?server=1234d.masi.ir.he6fhd.ru&port=8443&secret=dd104462821249bd7ac519130220c25d09"
     },
     {
-      "server": "139.162.185.240",
+      "server": "103.161.35.23",
       "port": 443,
-      "ip": "139.162.185.240",
+      "ip": "103.161.35.23",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 217,
+      "kind": "dd",
+      "link": "https://t.me/proxy?server=103.161.35.23&port=443&secret=dd79e7010200010007f0030386e24c3add"
+    },
+    {
+      "server": "156.229.164.62",
+      "port": 5202,
+      "ip": "156.229.164.62",
+      "country": "United States",
+      "country_code": "US",
+      "ping_ms": 282,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=156.229.164.62&port=5202&secret=ee6ca8e315abf7fb512ec858e61679a9e8617a7572652e6d6963726f736f66742e636f6d"
+    },
+    {
+      "server": "54.93.154.243",
+      "port": 443,
+      "ip": "54.93.154.243",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 469,
+      "ping_ms": 316,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=139.162.185.240&port=443&secret=ee0c19d0d9e710accc359cdc2b1b3939ef3133392d3136322d3138352d3234302e6261636b6e616d652e696f"
+      "link": "https://t.me/proxy?server=54.93.154.243&port=443&secret=eea960c627c9977dcc34bf38a92785a1d97777772e6177732e636f6d"
     },
     {
-      "server": "89.127.201.206",
+      "server": "he.de-fa.1.mtproto.ru",
       "port": 443,
-      "ip": "89.127.201.206",
-      "country": "Sweden",
-      "country_code": "SE",
-      "ping_ms": 559,
+      "ip": "149.202.227.152",
+      "country": "France",
+      "country_code": "FR",
+      "ping_ms": 331,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=89.127.201.206&port=443&secret=ee02ad2cb059cc54486e3499efc3170e2c7777772e617669746f2e7275"
+      "link": "https://t.me/proxy?server=he.de-fa.1.mtproto.ru&port=443&secret=ee2111222233334444555566667777888862726f777365722e79616e6465782e636f6d"
     },
     {
-      "server": "teledomen.lol",
+      "server": "217.138.215.102",
       "port": 443,
-      "ip": "92.38.137.153",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 661,
+      "ip": "217.138.215.102",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 332,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=teledomen.lol&port=443&secret=ee47865459ee8e60d17b7374b5c7b53d086d6170792e636f6d"
+      "link": "https://t.me/proxy?server=217.138.215.102&port=443&secret=ee8357954a3df5c26e32a7b8a7978c3f107777772e636974696c696e6b2e7275"
     },
     {
-      "server": "valenki.kemerovo.online",
-      "port": 443,
-      "ip": "185.188.146.27",
-      "country": "Luxembourg",
-      "country_code": "LU",
-      "ping_ms": 674,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65"
-    },
-    {
-      "server": "mt5.telehelp.one",
-      "port": 443,
-      "ip": "135.126.94.166",
+      "server": "95.85.229.133",
+      "port": 8443,
+      "ip": "95.85.229.133",
       "country": "Poland",
       "country_code": "PL",
-      "ping_ms": 732,
+      "ping_ms": 373,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=mt5.telehelp.one&port=443&secret=eecdd44ace463aa631c24cfdd953e7c5c36d74352e74656c6568656c702e6f6e65"
+      "link": "https://t.me/proxy?server=95.85.229.133&port=8443&secret=ee41e92aedf3d52bd47aa08c1c8faedc3e7777772e796f74612e7275"
     },
     {
-      "server": "kite.heronglade.space",
+      "server": "antenna-mzt.live",
       "port": 443,
-      "ip": "135.126.94.138",
+      "ip": "135.126.42.190",
       "country": "Poland",
       "country_code": "PL",
-      "ping_ms": 741,
+      "ping_ms": 412,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=kite.heronglade.space&port=443&secret=eef34d88320a4d0b6e8aaf11541681dd7c706574726f766963682e7275"
+      "link": "https://t.me/proxy?server=antenna-mzt.live&port=443&secret=eeb9164a6d41fac22b4c88cc4c47e93000616e74656e6e612d6d7a742e6c697665"
     },
     {
-      "server": "82.202.238.110",
+      "server": "37.27.38.205",
       "port": 443,
-      "ip": "82.202.238.110",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 816,
+      "ip": "37.27.38.205",
+      "country": "Finland",
+      "country_code": "FI",
+      "ping_ms": 418,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=82.202.238.110&port=443&secret=eef006c9ff8ab93b0505b6179c8d4dba1079616e6465782e7275"
+      "link": "https://t.me/proxy?server=37.27.38.205&port=443&secret=ee9d659fc2ae43e0b8323c082960233d7b7777772e636c6f7564666c6172652e636f6d"
     },
     {
-      "server": "kima.rabotaet.online",
+      "server": "82.39.165.231",
       "port": 443,
-      "ip": "36.255.122.238",
-      "country": "Kosovo",
-      "country_code": "XK",
-      "ping_ms": 865,
+      "ip": "82.39.165.231",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 427,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=kima.rabotaet.online&port=443&secret=ee12e7e5f961f258b04af168a1cba6318a6b696d612e7261626f746165742e6f6e6c696e65"
+      "link": "https://t.me/proxy?server=82.39.165.231&port=443&secret=eedb90c023c0d4c88896496f718461762c7777772e6d6963726f736f66742e636f6d"
     }
   ]
 }
