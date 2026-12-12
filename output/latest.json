@@ -1,106 +1,106 @@
 {
-  "generated_at": "2026-12-12T04:30:04.494461+00:00",
-  "passed": 998,
+  "generated_at": "2026-12-12T04:34:46.252241+00:00",
+  "passed": 1000,
   "selected": [
     {
-      "server": "free.tprox.net",
-      "port": 443,
-      "ip": "51.159.64.87",
-      "country": "France",
-      "country_code": "FR",
-      "ping_ms": 279,
+      "server": "tg.creds.vip",
+      "port": 38443,
+      "ip": "151.115.61.136",
+      "country": "Poland",
+      "country_code": "PL",
+      "ping_ms": 367,
       "kind": "dd",
-      "link": "https://t.me/proxy?server=free.tprox.net&port=443&secret=dd583de2881533667b60a718e9bf8049e9"
+      "link": "https://t.me/proxy?server=tg.creds.vip&port=38443&secret=ddca11911c0de0faffec7edbada55cab1e"
     },
     {
-      "server": "87.248.149.218",
-      "port": 8880,
-      "ip": "87.248.149.218",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 282,
-      "kind": "dd",
-      "link": "https://t.me/proxy?server=87.248.149.218&port=8880&secret=dd1603010200010001fc030386e24c3add"
-    },
-    {
-      "server": "85.17.89.193",
+      "server": "79.137.196.223",
       "port": 443,
-      "ip": "85.17.89.193",
+      "ip": "79.137.196.223",
       "country": "The Netherlands",
       "country_code": "NL",
-      "ping_ms": 405,
+      "ping_ms": 526,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=85.17.89.193&port=443&secret=ee76f6583e6b509d946c56287a9ca59dc362726f7773696e672e79616e6465782e636f6d"
+      "link": "https://t.me/proxy?server=79.137.196.223&port=443&secret=eeee525b778775d1c3b1e2beb8af08e2017777772e636c6f7564666c6172652e636f6d"
     },
     {
-      "server": "ai.kerfilia.info",
-      "port": 6775,
-      "ip": "185.84.156.40",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 413,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=ai.kerfilia.info&port=6775&secret=eee9a4f23b1d768c04a8d7f39120ca5b6e626973636f7474692e79656b74616e65742e636f6d"
-    },
-    {
-      "server": "95.179.255.101",
+      "server": "5.42.114.210",
       "port": 443,
-      "ip": "95.179.255.101",
+      "ip": "5.42.114.210",
+      "country": "Russia",
+      "country_code": "RU",
+      "ping_ms": 614,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=5.42.114.210&port=443&secret=ee853c6d9722a3789f8533cd9dd0baec1b7777772e617669746f2e7275"
+    },
+    {
+      "server": "45.159.210.88",
+      "port": 8443,
+      "ip": "45.159.210.88",
+      "country": "Russia",
+      "country_code": "RU",
+      "ping_ms": 651,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=45.159.210.88&port=8443&secret=ee249ff03ce9d855dcbadbbd17e7fba3a879616e6465782e7275"
+    },
+    {
+      "server": "rubywinter.silkgalaxy.click",
+      "port": 443,
+      "ip": "193.23.212.250",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 428,
+      "ping_ms": 692,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=95.179.255.101&port=443&secret=ee7a6047adf345e77b0fcb75c92485211a7777772e6d6f7a696c6c612e6f7267"
+      "link": "https://t.me/proxy?server=rubywinter.silkgalaxy.click&port=443&secret=eed22d2bd417f77da839bd92a4a00f0cab7275627977696e7465722e73696c6b67616c6178792e636c69636b"
     },
     {
-      "server": "87.58.149.247",
+      "server": "193.23.213.241",
       "port": 443,
-      "ip": "87.58.149.247",
+      "ip": "193.23.213.241",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 693,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=193.23.213.241&port=443&secret=ee2b12b38a52dd2f28634ffe2c615f7165617669746f2e7275"
+    },
+    {
+      "server": "2.27.12.116",
+      "port": 443,
+      "ip": "2.27.12.116",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 700,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=2.27.12.116&port=443&secret=ee19130c695cf699d93f5a31ecf380d4426d742e736b6f746f62617a2e7275"
+    },
+    {
+      "server": "gold.armyane.top",
+      "port": 443,
+      "ip": "135.126.94.181",
+      "country": "Poland",
+      "country_code": "PL",
+      "ping_ms": 724,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=gold.armyane.top&port=443&secret=ee4b2b5b804e548dc3898aafa349210169676f6c642e61726d79616e652e746f70"
+    },
+    {
+      "server": "191.44.90.11",
+      "port": 443,
+      "ip": "191.44.90.11",
       "country": "Finland",
       "country_code": "FI",
-      "ping_ms": 490,
+      "ping_ms": 735,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=87.58.149.247&port=443&secret=eeaaa7b0dbdfce2f2a3e7bc5563c900e297777772e636c6f7564666c6172652e636f6d"
+      "link": "https://t.me/proxy?server=191.44.90.11&port=443&secret=eef767ebee5708dadc985d58ad6e04560664726976652e676f6f676c652e636f6d"
     },
     {
-      "server": "wbs.regmail.org",
+      "server": "aaa.pikov.online",
       "port": 443,
-      "ip": "31.70.89.136",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 504,
+      "ip": "31.59.140.221",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 1159,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=wbs.regmail.org&port=443&secret=ee5610dcb9c93a1c5dd38d965b0462ad2c7762732e7265676d61696c2e6f7267"
-    },
-    {
-      "server": "192.109.10.208",
-      "port": 443,
-      "ip": "192.109.10.208",
-      "country": "Romania",
-      "country_code": "RO",
-      "ping_ms": 543,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=192.109.10.208&port=443&secret=eecf23d1fcf928bfbfcd72dfcf8c770cc17570646174652e6d6963726f736f66742e636f6d"
-    },
-    {
-      "server": "meadowriver.heronglade.space",
-      "port": 443,
-      "ip": "135.126.94.139",
-      "country": "Poland",
-      "country_code": "PL",
-      "ping_ms": 638,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=meadowriver.heronglade.space&port=443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d786170692e6f7a6f6e2e7275"
-    },
-    {
-      "server": "opal.baysolar.click",
-      "port": 443,
-      "ip": "135.126.94.106",
-      "country": "Poland",
-      "country_code": "PL",
-      "ping_ms": 642,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=opal.baysolar.click&port=443&secret=ee35b77f4185bde986b7b7eb06888207b66f70616c2e626179736f6c61722e636c69636b"
+      "link": "https://t.me/proxy?server=aaa.pikov.online&port=443&secret=eef5e5f9cdd1221f3e3664ab39ee24a8186161612e70696b6f762e6f6e6c696e65"
     }
   ]
 }
