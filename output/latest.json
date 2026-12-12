@@ -1,106 +1,106 @@
 {
-  "generated_at": "2026-12-12T16:09:46.814114+00:00",
-  "passed": 876,
+  "generated_at": "2026-12-12T16:14:48.852911+00:00",
+  "passed": 694,
   "selected": [
     {
-      "server": "violetaspen24.kozow.com",
-      "port": 8443,
-      "ip": "212.73.134.142",
-      "country": "Bulgaria",
-      "country_code": "BG",
-      "ping_ms": 274,
-      "kind": "dd",
-      "link": "https://t.me/proxy?server=violetaspen24.kozow.com&port=8443&secret=dd10f459ef33bc435b640b639bada97438"
+      "server": "165.245.163.52",
+      "port": 443,
+      "ip": "165.245.163.52",
+      "country": "United States",
+      "country_code": "US",
+      "ping_ms": 130,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=165.245.163.52&port=443&secret=eebd7794daf123f06abdf6364d24138ec67777772e636c6f7564666c6172652e636f6d"
     },
     {
-      "server": "54.93.154.243",
+      "server": "172.233.46.33",
+      "port": 8443,
+      "ip": "172.233.46.33",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 174,
+      "kind": "dd",
+      "link": "https://t.me/proxy?server=172.233.46.33&port=8443&secret=dd104462821249bd7ac519130220c25d09"
+    },
+    {
+      "server": "rasm.tigerdr.info",
       "port": 443,
-      "ip": "54.93.154.243",
+      "ip": "213.202.255.41",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 274,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=rasm.tigerdr.info&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d"
+    },
+    {
+      "server": "89.167.57.165.sslip.io",
+      "port": 443,
+      "ip": "89.167.57.165",
       "country": "Germany",
       "country_code": "DE",
       "ping_ms": 277,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=54.93.154.243&port=443&secret=eea960c627c9977dcc34bf38a92785a1d97777772e6177732e636f6d"
+      "kind": "dd",
+      "link": "https://t.me/proxy?server=89.167.57.165.sslip.io&port=443&secret=dda7baebc03d052682327df716cc54ae6a"
     },
     {
-      "server": "185.214.101.204",
+      "server": "156.229.167.222",
+      "port": 5201,
+      "ip": "156.229.167.222",
+      "country": "United States",
+      "country_code": "US",
+      "ping_ms": 324,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=156.229.167.222&port=5201&secret=ee3a51554a1c8542cc36572fd59c2f63f4617a7572652e6d6963726f736f66742e636f6d"
+    },
+    {
+      "server": "13.61.74.249",
       "port": 8443,
-      "ip": "185.214.101.204",
-      "country": "Spain",
-      "country_code": "ES",
-      "ping_ms": 279,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=185.214.101.204&port=8443&secret=ee4a5fca6f70a8d6f40d48660c7ab8f16c7777772e636c6f7564666c6172652e636f6d"
-    },
-    {
-      "server": "proxy1.mtproto.world",
-      "port": 443,
-      "ip": "85.93.6.151",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 283,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=proxy1.mtproto.world&port=443&secret=eebaed438d54fe5055290134740fe38b467777772e6769746875622e636f6d"
-    },
-    {
-      "server": "start.mooogame.tech",
-      "port": 9443,
-      "ip": "13.51.8.86",
+      "ip": "13.61.74.249",
       "country": "Sweden",
       "country_code": "SE",
-      "ping_ms": 338,
+      "ping_ms": 370,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=start.mooogame.tech&port=9443&secret=ee8f88a10800af6f60e5066669b7d667f5646c2e676f6f676c652e636f6d"
+      "link": "https://t.me/proxy?server=13.61.74.249&port=8443&secret=eec3ea1bb7b5e1a1ee5f9d46e097c8bd0f7777772e636c6f7564666c6172652e636f6d"
     },
     {
-      "server": "77.68.127.249",
+      "server": "rade61.quillmarsh.xyz",
       "port": 443,
-      "ip": "77.68.127.249",
-      "country": "United Kingdom",
-      "country_code": "GB",
-      "ping_ms": 341,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=77.68.127.249&port=443&secret=eedc71b3ae61f57a23d2e9d5de575d388f7474742e676f6f646d632e6f7267"
-    },
-    {
-      "server": "212.147.241.136",
-      "port": 443,
-      "ip": "212.147.241.136",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 376,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=212.147.241.136&port=443&secret=eeed0542373d8297f689458ff7dd1a4ba87777772e636c6f7564666c6172652e636f6d"
-    },
-    {
-      "server": "oak.jlpokcu-6e3-cmc.ink",
-      "port": 8443,
-      "ip": "135.126.94.216",
+      "ip": "135.126.94.49",
       "country": "Poland",
       "country_code": "PL",
-      "ping_ms": 484,
+      "ping_ms": 873,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=oak.jlpokcu-6e3-cmc.ink&port=8443&secret=ee153287e1a9edcc07a2448bc5734c6d4f6f616b2e6a6c706f6b63752d3665332d636d632e696e6b"
+      "link": "https://t.me/proxy?server=rade61.quillmarsh.xyz&port=443&secret=eef24fdea024acae793e6ce811aae865a5786170692e6f7a6f6e2e7275"
     },
     {
-      "server": "193.23.212.179",
+      "server": "visu60.sorrelbay.xyz",
       "port": 443,
-      "ip": "193.23.212.179",
+      "ip": "135.126.94.126",
+      "country": "Poland",
+      "country_code": "PL",
+      "ping_ms": 949,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=visu60.sorrelbay.xyz&port=443&secret=ee779e9f58a7841578350dfd6d464f462062726f777365722e79616e6465782e7275"
+    },
+    {
+      "server": "www.zone51.online",
+      "port": 443,
+      "ip": "199.217.98.79",
+      "country": "United States",
+      "country_code": "US",
+      "ping_ms": 1258,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=www.zone51.online&port=443&secret=eefaf243dd3c6f6d19c3d1feb60c85b0237777772e7a6f6e6535312e6f6e6c696e65"
+    },
+    {
+      "server": "arrivals.fibrogenesis.mescal.pinoywebtv.com",
+      "port": 443,
+      "ip": "188.40.167.64",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 508,
+      "ping_ms": 1463,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=193.23.212.179&port=443&secret=eecb583feec28443b065f8a1f3df502eea786170692e6f7a6f6e2e7275"
-    },
-    {
-      "server": "rubywinter.silkgalaxy.click",
-      "port": 443,
-      "ip": "135.126.94.86",
-      "country": "Poland",
-      "country_code": "PL",
-      "ping_ms": 1337,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=rubywinter.silkgalaxy.click&port=443&secret=eed22d2bd417f77da839bd92a4a00f0cab7275627977696e7465722e73696c6b67616c6178792e636c69636b"
+      "link": "https://t.me/proxy?server=arrivals.fibrogenesis.mescal.pinoywebtv.com&port=443&secret=ee9353377ad19057817fbb0fbb759cb677647a656e2e7275"
     }
   ]
 }
