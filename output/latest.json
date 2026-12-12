@@ -1,106 +1,106 @@
 {
-  "generated_at": "2026-12-12T10:14:44.406741+00:00",
-  "passed": 867,
+  "generated_at": "2026-12-12T10:19:47.349550+00:00",
+  "passed": 861,
   "selected": [
     {
-      "server": "89.167.57.165.sslip.io",
-      "port": 443,
-      "ip": "89.167.57.165",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 309,
-      "kind": "dd",
-      "link": "https://t.me/proxy?server=89.167.57.165.sslip.io&port=443&secret=dda7baebc03d052682327df716cc54ae6a"
+      "server": "156.229.160.116",
+      "port": 5203,
+      "ip": "156.229.160.116",
+      "country": "United States",
+      "country_code": "US",
+      "ping_ms": 274,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=156.229.160.116&port=5203&secret=eea09f796ed6891c5b7afb9d9019e9a350617a7572652e6d6963726f736f66742e636f6d"
     },
     {
-      "server": "violetaspen24.kozow.com",
+      "server": "156.229.164.62",
+      "port": 5202,
+      "ip": "156.229.164.62",
+      "country": "United States",
+      "country_code": "US",
+      "ping_ms": 275,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=156.229.164.62&port=5202&secret=ee6ca8e315abf7fb512ec858e61679a9e8617a7572652e6d6963726f736f66742e636f6d"
+    },
+    {
+      "server": "54.93.154.243",
+      "port": 443,
+      "ip": "54.93.154.243",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 360,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=54.93.154.243&port=443&secret=eea960c627c9977dcc34bf38a92785a1d97777772e6177732e636f6d"
+    },
+    {
+      "server": "best.ir.agrescjarkahdgs.info",
+      "port": 88,
+      "ip": "83.243.86.228",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 360,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=best.ir.agrescjarkahdgs.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e6961626364656667682e696a"
+    },
+    {
+      "server": "159.195.209.67",
+      "port": 443,
+      "ip": "159.195.209.67",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 404,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=159.195.209.67&port=443&secret=ee4fb200efee69e1483217f47443884045706574726f766963682e7275"
+    },
+    {
+      "server": "95.85.229.133",
       "port": 8443,
-      "ip": "212.73.134.142",
-      "country": "Bulgaria",
-      "country_code": "BG",
-      "ping_ms": 310,
-      "kind": "dd",
-      "link": "https://t.me/proxy?server=violetaspen24.kozow.com&port=8443&secret=dd10f459ef33bc435b640b639bada97438"
-    },
-    {
-      "server": "217.138.215.102",
-      "port": 443,
-      "ip": "217.138.215.102",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 347,
+      "ip": "95.85.229.133",
+      "country": "Poland",
+      "country_code": "PL",
+      "ping_ms": 406,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=217.138.215.102&port=443&secret=ee8357954a3df5c26e32a7b8a7978c3f107777772e636974696c696e6b2e7275"
+      "link": "https://t.me/proxy?server=95.85.229.133&port=8443&secret=ee41e92aedf3d52bd47aa08c1c8faedc3e7777772e796f74612e7275"
     },
     {
-      "server": "139.162.185.240",
+      "server": "hel-hi.co.uk",
       "port": 443,
-      "ip": "139.162.185.240",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 391,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=139.162.185.240&port=443&secret=ee0c19d0d9e710accc359cdc2b1b3939ef3133392d3136322d3138352d3234302e6261636b6e616d652e696f"
-    },
-    {
-      "server": "37.27.38.205",
-      "port": 443,
-      "ip": "37.27.38.205",
+      "ip": "65.109.184.240",
       "country": "Finland",
       "country_code": "FI",
-      "ping_ms": 425,
+      "ping_ms": 521,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=37.27.38.205&port=443&secret=ee9d659fc2ae43e0b8323c082960233d7b7777772e636c6f7564666c6172652e636f6d"
+      "link": "https://t.me/proxy?server=hel-hi.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
     },
     {
-      "server": "uk-02.rrhosting.eu",
-      "port": 7960,
-      "ip": "5.199.2.10",
-      "country": "United Kingdom",
-      "country_code": "GB",
-      "ping_ms": 436,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=uk-02.rrhosting.eu&port=7960&secret=ee6670c1d7f2cb97920f59142e6044d4567777772e676f6f676c652e636f6d"
-    },
-    {
-      "server": "teledomen.lol",
+      "server": "n391810.tidalcache.com",
       "port": 443,
-      "ip": "92.38.137.77",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 532,
+      "ip": "82.38.67.15",
+      "country": "Italy",
+      "country_code": "IT",
+      "ping_ms": 641,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=teledomen.lol&port=443&secret=ee47865459ee8e60d17b7374b5c7b53d086d6170792e636f6d"
+      "link": "https://t.me/proxy?server=n391810.tidalcache.com&port=443&secret=ee5c89ab20266ce759f96a0745b63d7cdf656467652e746964616c63616368652e636f6d"
     },
     {
-      "server": "valenki.kemerovo.online",
+      "server": "neka57.mossharbor.xyz",
       "port": 443,
-      "ip": "185.188.146.80",
-      "country": "Luxembourg",
-      "country_code": "LU",
-      "ping_ms": 551,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65"
-    },
-    {
-      "server": "violet.driftquill.click",
-      "port": 8443,
-      "ip": "135.126.94.146",
+      "ip": "135.126.94.49",
       "country": "Poland",
       "country_code": "PL",
-      "ping_ms": 552,
+      "ping_ms": 864,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=violet.driftquill.click&port=8443&secret=ee977c97eaf119ffd95640c032a56c5b9f706574726f766963682e7275"
+      "link": "https://t.me/proxy?server=neka57.mossharbor.xyz&port=443&secret=eefd9a9e2ac2851ddc327fe5971e25a87d6e656b6135372e6d6f7373686172626f722e78797a"
     },
     {
-      "server": "connect.mishutkin.click",
+      "server": "lte.mishutkin.click",
       "port": 443,
-      "ip": "135.126.95.135",
+      "ip": "135.126.95.131",
       "country": "Poland",
       "country_code": "PL",
-      "ping_ms": 1064,
+      "ping_ms": 898,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=connect.mishutkin.click&port=443&secret=ee43b48df152c2246a45ec2f88ea52877264726976652e676f6f676c652e636f6d"
+      "link": "https://t.me/proxy?server=lte.mishutkin.click&port=443&secret=ee67af30bbe3543b32fd7b6966a61417e26c74652e6d69736875746b696e2e636c69636b"
     }
   ]
 }
