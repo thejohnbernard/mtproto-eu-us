@@ -1,106 +1,106 @@
 {
-  "generated_at": "2026-12-12T04:54:47.600187+00:00",
-  "passed": 1006,
+  "generated_at": "2026-12-12T04:59:43.242791+00:00",
+  "passed": 1000,
   "selected": [
     {
-      "server": "216.36.108.1",
-      "port": 5201,
-      "ip": "216.36.108.1",
-      "country": "United States",
-      "country_code": "US",
-      "ping_ms": 232,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=216.36.108.1&port=5201&secret=ee497495a13920f0f753e80925c6f9c840617a7572652e6d6963726f736f66742e636f6d"
-    },
-    {
-      "server": "31.57.250.144",
-      "port": 2053,
-      "ip": "31.57.250.144",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 418,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=31.57.250.144&port=2053&secret=ee2814374ffaea8e31bc5a78ea4e775c91646c2e676f6f676c652e636f6d"
-    },
-    {
-      "server": "free-vpn-maxvpn.maxvpn.me",
-      "port": 2053,
-      "ip": "185.211.79.120",
-      "country": "The Netherlands",
-      "country_code": "NL",
-      "ping_ms": 422,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=free-vpn-maxvpn.maxvpn.me&port=2053&secret=eee613e5ad5a715b314a795b63ef63c0467777772e676f6f676c652e636f6d"
-    },
-    {
-      "server": "po.lock1.app",
+      "server": "89.167.57.165.sslip.io",
       "port": 443,
-      "ip": "13.140.86.119",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 515,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=po.lock1.app&port=443&secret=ee1c770940ea7b3d67be7ecd6e24b8ca54706574726f766963682e7275"
-    },
-    {
-      "server": "5.231.240.201",
-      "port": 443,
-      "ip": "5.231.240.201",
+      "ip": "89.167.57.165",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 521,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=5.231.240.201&port=443&secret=ee60949de0752f4dfd4cfe0d596197ff6d7777772e6769746875622e636f6d"
+      "ping_ms": 306,
+      "kind": "dd",
+      "link": "https://t.me/proxy?server=89.167.57.165.sslip.io&port=443&secret=dda7baebc03d052682327df716cc54ae6a"
     },
     {
-      "server": "132.243.255.213",
-      "port": 8443,
-      "ip": "132.243.255.213",
-      "country": "Italy",
-      "country_code": "IT",
-      "ping_ms": 544,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=132.243.255.213&port=8443&secret=ee1cb716c75f62f696a1b8381a2261db637777772e7477697463682e7476"
-    },
-    {
-      "server": "srv-tjbysr.mangaradar.shop",
-      "port": 443,
-      "ip": "5.222.66.157",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 546,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=srv-tjbysr.mangaradar.shop&port=443&secret=eeb7954a8260a8a93d5f1c2b3eb1567df7646c2e676f6f676c652e636f6d"
-    },
-    {
-      "server": "193.23.212.107",
-      "port": 443,
-      "ip": "193.23.212.107",
+      "server": "persian.gulf.ir.olsjddhf.info",
+      "port": 88,
+      "ip": "83.243.86.97",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 710,
+      "ping_ms": 334,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=193.23.212.107&port=443&secret=ee4de8688eb87423566f7282cf0fa95452617669746f2e7275"
+      "link": "https://t.me/proxy?server=persian.gulf.ir.olsjddhf.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e696d656469612e737465616d706f77657265642e636f6d"
     },
     {
-      "server": "tango.paperteapot.com",
+      "server": "this-is.fastnet-vpn.xyz",
+      "port": 4443,
+      "ip": "2.26.5.160",
+      "country": "Poland",
+      "country_code": "PL",
+      "ping_ms": 428,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=this-is.fastnet-vpn.xyz&port=4443&secret=ee466f3ef394f7c682a47b604deda898ea746869732d69732e666173746e65742d76706e2e78797a"
+    },
+    {
+      "server": "kalalida.ir",
       "port": 443,
-      "ip": "135.126.94.55",
-      "country": "Poland",
-      "country_code": "PL",
-      "ping_ms": 733,
+      "ip": "65.109.219.124",
+      "country": "Finland",
+      "country_code": "FI",
+      "ping_ms": 441,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=tango.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9474616e676f2e7061706572746561706f742e636f6d"
+      "link": "https://t.me/proxy?server=kalalida.ir&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
     },
     {
-      "server": "violet.tealbriar.xyz",
-      "port": 8443,
-      "ip": "135.126.94.218",
+      "server": "connect.lero.one",
+      "port": 443,
+      "ip": "83.141.82.41",
+      "country": "Austria",
+      "country_code": "AT",
+      "ping_ms": 501,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=connect.lero.one&port=443&secret=ee2f25099ee2913cd5796afa4482c0bca46d2e6265626f6f2e7275"
+    },
+    {
+      "server": "151.248.116.149",
+      "port": 443,
+      "ip": "151.248.116.149",
+      "country": "Russia",
+      "country_code": "RU",
+      "ping_ms": 518,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=151.248.116.149&port=443&secret=ee00d85706e58f9b5ead3b6c8a08d984df636c6f75642e6d61696c2e7275"
+    },
+    {
+      "server": "www.tgda.best",
+      "port": 443,
+      "ip": "193.149.129.126",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 588,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=www.tgda.best&port=443&secret=ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374"
+    },
+    {
+      "server": "api-endpoint.burgerking.fun",
+      "port": 4443,
+      "ip": "48.102.207.246",
       "country": "Poland",
       "country_code": "PL",
-      "ping_ms": 747,
+      "ping_ms": 847,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=violet.tealbriar.xyz&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275"
+      "link": "https://t.me/proxy?server=api-endpoint.burgerking.fun&port=4443&secret=eef4070d44706a556df403944c7c8aa8236170692d656e64706f696e742e6275726765726b696e672e66756e"
+    },
+    {
+      "server": "m.lumenpost.top",
+      "port": 443,
+      "ip": "62.113.95.51",
+      "country": "Russia",
+      "country_code": "RU",
+      "ping_ms": 1042,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=m.lumenpost.top&port=443&secret=eeadb7cfebd78712e71db745c9da7281b16d2e6c756d656e706f73742e746f70"
+    },
+    {
+      "server": "matrixxx.vip",
+      "port": 443,
+      "ip": "93.77.169.228",
+      "country": "Russia",
+      "country_code": "RU",
+      "ping_ms": 1426,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=matrixxx.vip&port=443&secret=eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970"
     }
   ]
 }
