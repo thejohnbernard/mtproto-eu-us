@@ -1,106 +1,106 @@
 {
-  "generated_at": "2026-12-12T00:54:49.455451+00:00",
-  "passed": 937,
+  "generated_at": "2026-12-12T00:59:39.874094+00:00",
+  "passed": 942,
   "selected": [
     {
-      "server": "66.63.162.192",
-      "port": 9443,
-      "ip": "66.63.162.192",
-      "country": "United States",
-      "country_code": "US",
-      "ping_ms": 243,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=66.63.162.192&port=9443&secret=eeaf476670f9161514e051899e390297aa7777772e636c6f7564666c6172652e636f6d"
-    },
-    {
-      "server": "connect.lero.one",
-      "port": 443,
-      "ip": "45.86.68.167",
-      "country": "United States",
-      "country_code": "US",
-      "ping_ms": 346,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=connect.lero.one&port=443&secret=ee2f25099ee2913cd5796afa4482c0bca46d2e6265626f6f2e7275"
-    },
-    {
-      "server": "proxy1.mtproto.world",
-      "port": 443,
-      "ip": "85.93.6.151",
+      "server": "best.ir.agrescjarkahdgs.info",
+      "port": 88,
+      "ip": "83.243.86.97",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 492,
+      "ping_ms": 258,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=proxy1.mtproto.world&port=443&secret=eebaed438d54fe5055290134740fe38b467777772e6769746875622e636f6d"
+      "link": "https://t.me/proxy?server=best.ir.agrescjarkahdgs.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e6961626364656667682e696a"
     },
     {
-      "server": "62.238.63.128",
-      "port": 2053,
-      "ip": "62.238.63.128",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 534,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=62.238.63.128&port=2053&secret=eee321fe5a93ea7ebe35e4aef538b65a83736c6173686e6572642e636f6d"
-    },
-    {
-      "server": "srv-nluwze.mtshop.xyz",
-      "port": 443,
-      "ip": "5.222.42.135",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 545,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=srv-nluwze.mtshop.xyz&port=443&secret=ee83fdd427c925534b0b1ecda3c291b906646c2e676f6f676c652e636f6d"
-    },
-    {
-      "server": "45.159.210.88",
+      "server": "gervulspa.1moviedl.buzz",
       "port": 8443,
-      "ip": "45.159.210.88",
+      "ip": "45.76.84.145",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 291,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=gervulspa.1moviedl.buzz&port=8443&secret=eef7e1e9f09052535fba87c66d0ac53eff7777772e636c6f7564666c6172652e636f6d"
+    },
+    {
+      "server": "144.31.214.17",
+      "port": 12443,
+      "ip": "144.31.214.17",
+      "country": "France",
+      "country_code": "FR",
+      "ping_ms": 299,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=144.31.214.17&port=12443&secret=ee58aba87ec920b3890dd18ebf4ec5bf4c6672312e616e6b6f76706e2e6f6e6c696e65"
+    },
+    {
+      "server": "13.140.208.52",
+      "port": 8443,
+      "ip": "13.140.208.52",
+      "country": "France",
+      "country_code": "FR",
+      "ping_ms": 317,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=13.140.208.52&port=8443&secret=eef84c24eeb7071949f2322e46382f702c636c6f7564666c6172652e636f6d"
+    },
+    {
+      "server": "beest-sellerst.co.uk",
+      "port": 443,
+      "ip": "65.109.189.124",
+      "country": "Finland",
+      "country_code": "FI",
+      "ping_ms": 391,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=beest-sellerst.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
+    },
+    {
+      "server": "89.108.71.59",
+      "port": 443,
+      "ip": "89.108.71.59",
       "country": "Russia",
       "country_code": "RU",
-      "ping_ms": 668,
+      "ping_ms": 414,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=45.159.210.88&port=8443&secret=ee249ff03ce9d855dcbadbbd17e7fba3a879616e6465782e7275"
+      "link": "https://t.me/proxy?server=89.108.71.59&port=443&secret=ee00d85706e58f9b5ead3b6c8a08d984df636c6f75642e6d61696c2e7275"
     },
     {
-      "server": "plum.velvetwindow.cc",
+      "server": "45.67.217.181",
       "port": 443,
-      "ip": "193.23.212.143",
+      "ip": "45.67.217.181",
+      "country": "France",
+      "country_code": "FR",
+      "ping_ms": 424,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=45.67.217.181&port=443&secret=ee3b9d9072bf6fde24084b8f73fc2a13c97777772e636c6f7564666c6172652e636f6d"
+    },
+    {
+      "server": "nyto59.mosswren.vip",
+      "port": 443,
+      "ip": "193.23.213.152",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 706,
+      "ping_ms": 480,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=plum.velvetwindow.cc&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a1706574726f766963682e7275"
+      "link": "https://t.me/proxy?server=nyto59.mosswren.vip&port=443&secret=eefd9a9e2ac2851ddc327fe5971e25a87d6e79746f35392e6d6f73737772656e2e766970"
     },
     {
-      "server": "fast.proxynet.tech",
+      "server": "barsik.subaru-volga.com",
       "port": 443,
-      "ip": "193.23.213.89",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 708,
+      "ip": "85.234.66.91",
+      "country": "Portugal",
+      "country_code": "PT",
+      "ping_ms": 549,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=fast.proxynet.tech&port=443&secret=ee08787a2b7fd3220d9d35679aab082cab666173742e70726f78796e65742e74656368"
+      "link": "https://t.me/proxy?server=barsik.subaru-volga.com&port=443&secret=ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c"
     },
     {
-      "server": "blaze.tealbriar.xyz",
-      "port": 8443,
-      "ip": "191.44.90.79",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 723,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=blaze.tealbriar.xyz&port=8443&secret=ee7809adb838f02953d8f53df91d2e4b35706574726f766963682e7275"
-    },
-    {
-      "server": "video.files-converter.sbs",
+      "server": "www.tgda.best",
       "port": 443,
-      "ip": "155.212.209.13",
-      "country": "Russia",
-      "country_code": "RU",
-      "ping_ms": 1063,
+      "ip": "193.149.129.126",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 603,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=video.files-converter.sbs&port=443&secret=eecc6c38cca0e0e5c7ff707b294da56601766964656f2e66696c65732d636f6e7665727465722e736273"
+      "link": "https://t.me/proxy?server=www.tgda.best&port=443&secret=ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374"
     }
   ]
 }
