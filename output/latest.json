@@ -1,106 +1,106 @@
 {
-  "generated_at": "2026-12-12T04:04:42.972832+00:00",
-  "passed": 965,
+  "generated_at": "2026-12-12T04:09:46.334412+00:00",
+  "passed": 980,
   "selected": [
     {
-      "server": "165.245.163.52",
+      "server": "165.245.161.252",
       "port": 443,
-      "ip": "165.245.163.52",
+      "ip": "165.245.161.252",
       "country": "United States",
       "country_code": "US",
-      "ping_ms": 115,
+      "ping_ms": 359,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=165.245.163.52&port=443&secret=eebd7794daf123f06abdf6364d24138ec67777772e636c6f7564666c6172652e636f6d"
+      "link": "https://t.me/proxy?server=165.245.161.252&port=443&secret=ee8e2967cbb062e33bbcf5f9ff0af093bb7777772e636c6f7564666c6172652e636f6d"
     },
     {
-      "server": "18.203.83.89",
-      "port": 49006,
-      "ip": "18.203.83.89",
-      "country": "Ireland",
-      "country_code": "IE",
-      "ping_ms": 224,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=18.203.83.89&port=49006&secret=ee71930045b72061b0f735dd53cffa23637777772e706c61792e676f6f676c652e636f6d"
-    },
-    {
-      "server": "ir.planet35.cn",
+      "server": "exp.proxy.digitalresistance.dog",
       "port": 443,
-      "ip": "62.238.78.202",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 257,
-      "kind": "dd",
-      "link": "https://t.me/proxy?server=ir.planet35.cn&port=443&secret=dda82bcf83d534acdd8da024b03aef270f"
-    },
-    {
-      "server": "144.31.214.17",
-      "port": 12443,
-      "ip": "144.31.214.17",
-      "country": "France",
-      "country_code": "FR",
-      "ping_ms": 300,
+      "ip": "194.221.184.3",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "ping_ms": 502,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=144.31.214.17&port=12443&secret=ee58aba87ec920b3890dd18ebf4ec5bf4c6672312e616e6b6f76706e2e6f6e6c696e65"
+      "link": "https://t.me/proxy?server=exp.proxy.digitalresistance.dog&port=443&secret=eed41d8cd98f00b204e9800998ecf8322e7777772e676f6f676c652e636f6d"
     },
     {
-      "server": "13.140.208.52",
+      "server": "mt.wexproxy.com",
       "port": 8443,
-      "ip": "13.140.208.52",
-      "country": "France",
-      "country_code": "FR",
-      "ping_ms": 301,
+      "ip": "87.58.201.74",
+      "country": "The Netherlands",
+      "country_code": "NL",
+      "ping_ms": 525,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=13.140.208.52&port=8443&secret=eef84c24eeb7071949f2322e46382f702c636c6f7564666c6172652e636f6d"
+      "link": "https://t.me/proxy?server=mt.wexproxy.com&port=8443&secret=ee426fd6b96aaad73409bacd2b4653be47636c6f7564666c6172652e636f6d"
     },
     {
-      "server": "gervulspa.1moviedl.buzz",
+      "server": "became.dissenter.houseless.observed.reminiscent.ugara.net",
+      "port": 18384,
+      "ip": "88.198.67.154",
+      "country": "Germany",
+      "country_code": "DE",
+      "ping_ms": 536,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=became.dissenter.houseless.observed.reminiscent.ugara.net&port=18384&secret=ee6d51b6b69a15c40867d5c588bfd0a96b647a656e2e7275"
+    },
+    {
+      "server": "46.62.132.241",
+      "port": 443,
+      "ip": "46.62.132.241",
+      "country": "Finland",
+      "country_code": "FI",
+      "ping_ms": 554,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=46.62.132.241&port=443&secret=eeae762d0e4d199c7a7085525d37e230c97777772e636c6f7564666c6172652e636f6d"
+    },
+    {
+      "server": "portfolio.hrscp.net",
       "port": 8443,
-      "ip": "45.76.84.145",
+      "ip": "188.68.202.239",
+      "country": "Russia",
+      "country_code": "RU",
+      "ping_ms": 681,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=portfolio.hrscp.net&port=8443&secret=ee07955a5d55074ab555484463a3f2ceca706f7274666f6c696f2e68727363702e6e6574"
+    },
+    {
+      "server": "lastochka.cloud",
+      "port": 443,
+      "ip": "136.234.93.204",
+      "country": "Russia",
+      "country_code": "RU",
+      "ping_ms": 694,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=lastochka.cloud&port=443&secret=eedc90f69e2749ebd0d019a5c8e6dfec2b686f66662e7275"
+    },
+    {
+      "server": "193.23.212.185",
+      "port": 8443,
+      "ip": "193.23.212.185",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 320,
+      "ping_ms": 717,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=gervulspa.1moviedl.buzz&port=8443&secret=eef7e1e9f09052535fba87c66d0ac53eff7777772e636c6f7564666c6172652e636f6d"
+      "link": "https://t.me/proxy?server=193.23.212.185&port=8443&secret=eee6c322fc58a6c7f5dd43477556c25c38786170692e6f7a6f6e2e7275"
     },
     {
-      "server": "arrivals.fibrogenesis.mescal.pinoywebtv.com",
-      "port": 443,
-      "ip": "188.40.167.64",
+      "server": "rizolo89.sorrelbay.xyz",
+      "port": 8443,
+      "ip": "135.126.94.21",
+      "country": "Poland",
+      "country_code": "PL",
+      "ping_ms": 740,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=rizolo89.sorrelbay.xyz&port=8443&secret=ee71184e2ac505ed5840dd5a00da3318f3617669746f2e7275"
+    },
+    {
+      "server": "193.23.212.7",
+      "port": 8443,
+      "ip": "193.23.212.7",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 329,
+      "ping_ms": 750,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=arrivals.fibrogenesis.mescal.pinoywebtv.com&port=443&secret=ee9353377ad19057817fbb0fbb759cb677647a656e2e7275"
-    },
-    {
-      "server": "ivorydelta.baysolar.click",
-      "port": 443,
-      "ip": "191.44.90.144",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 436,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=ivorydelta.baysolar.click&port=443&secret=eeb9478930caeb94cf2d4cc1841cc587bf69766f727964656c74612e626179736f6c61722e636c69636b"
-    },
-    {
-      "server": "mobile.mishutkin.click",
-      "port": 443,
-      "ip": "193.23.212.118",
-      "country": "Germany",
-      "country_code": "DE",
-      "ping_ms": 447,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=mobile.mishutkin.click&port=443&secret=eed052c02f3e13fa55568670fa5df149086d6f62696c652e6d69736875746b696e2e636c69636b"
-    },
-    {
-      "server": "irl.firemedia.digital",
-      "port": 443,
-      "ip": "13.140.195.188",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 664,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=irl.firemedia.digital&port=443&secret=eeadd144b0531c1a9f5947e3cb29dc4fd569726c2e666972656d656469612e6469676974616c"
+      "link": "https://t.me/proxy?server=193.23.212.7&port=8443&secret=eedbace7941bf820ff0ea426e464021476706574726f766963682e7275"
     }
   ]
 }
