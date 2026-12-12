@@ -1,106 +1,106 @@
 {
-  "generated_at": "2026-12-12T14:24:41.717665+00:00",
-  "passed": 850,
+  "generated_at": "2026-12-12T14:29:42.870159+00:00",
+  "passed": 859,
   "selected": [
     {
-      "server": "66.63.162.192",
-      "port": 9443,
-      "ip": "66.63.162.192",
+      "server": "165.245.161.252",
+      "port": 443,
+      "ip": "165.245.161.252",
       "country": "United States",
       "country_code": "US",
-      "ping_ms": 226,
+      "ping_ms": 131,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=66.63.162.192&port=9443&secret=eeaf476670f9161514e051899e390297aa7777772e636c6f7564666c6172652e636f6d"
+      "link": "https://t.me/proxy?server=165.245.161.252&port=443&secret=ee8e2967cbb062e33bbcf5f9ff0af093bb7777772e636c6f7564666c6172652e636f6d"
     },
     {
-      "server": "exp.proxy.digitalresistance.dog",
+      "server": "mtproto.online",
       "port": 443,
-      "ip": "194.221.184.3",
+      "ip": "57.129.189.185",
       "country": "United Kingdom",
       "country_code": "GB",
       "ping_ms": 256,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=exp.proxy.digitalresistance.dog&port=443&secret=eed41d8cd98f00b204e9800998ecf8322e7777772e676f6f676c652e636f6d"
+      "link": "https://t.me/proxy?server=mtproto.online&port=443&secret=ee139e0ee36150c1ea3bf299796586b5457777772e7674622e7275"
     },
     {
-      "server": "ir.planet35.cn",
+      "server": "190.2.144.63",
       "port": 443,
-      "ip": "5.222.71.53",
-      "country": "Finland",
-      "country_code": "FI",
-      "ping_ms": 259,
-      "kind": "dd",
-      "link": "https://t.me/proxy?server=ir.planet35.cn&port=443&secret=dda82bcf83d534acdd8da024b03aef270f"
-    },
-    {
-      "server": "89.124.95.185",
-      "port": 8443,
-      "ip": "89.124.95.185",
+      "ip": "190.2.144.63",
       "country": "The Netherlands",
       "country_code": "NL",
-      "ping_ms": 271,
+      "ping_ms": 301,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=89.124.95.185&port=8443&secret=ee6403877430086085167456439119957338392e3132342e39352e313835"
+      "link": "https://t.me/proxy?server=190.2.144.63&port=443&secret=eea3c15217ac9f487f3a9c2a1cab661ebb7777772e676f6f676c652e636f6d"
     },
     {
-      "server": "full-vasl.ir-xyz.gdhbvjshjrf.info",
-      "port": 88,
-      "ip": "83.243.86.228",
+      "server": "144.31.214.17",
+      "port": 12443,
+      "ip": "144.31.214.17",
+      "country": "France",
+      "country_code": "FR",
+      "ping_ms": 305,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=144.31.214.17&port=12443&secret=ee58aba87ec920b3890dd18ebf4ec5bf4c6672312e616e6b6f76706e2e6f6e6c696e65"
+    },
+    {
+      "server": "5.231.223.143",
+      "port": 443,
+      "ip": "5.231.223.143",
       "country": "Germany",
       "country_code": "DE",
-      "ping_ms": 276,
+      "ping_ms": 337,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=full-vasl.ir-xyz.gdhbvjshjrf.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e697374617469632e666172616b61762e636f6d"
+      "link": "https://t.me/proxy?server=5.231.223.143&port=443&secret=ee148b1a33caf4cee0db22e25afc3fe94664652d6369782e6e6574"
     },
     {
-      "server": "rudmoain.co.uk",
-      "port": 443,
-      "ip": "65.109.218.95",
+      "server": "62.238.63.128",
+      "port": 2053,
+      "ip": "62.238.63.128",
       "country": "Finland",
       "country_code": "FI",
-      "ping_ms": 372,
+      "ping_ms": 371,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=rudmoain.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
+      "link": "https://t.me/proxy?server=62.238.63.128&port=2053&secret=eee321fe5a93ea7ebe35e4aef538b65a83736c6173686e6572642e636f6d"
     },
     {
-      "server": "kanezo67.tidelark.cc",
+      "server": "ykima.davay.click",
       "port": 443,
-      "ip": "135.126.94.51",
+      "ip": "36.255.122.155",
+      "country": "Kosovo",
+      "country_code": "XK",
+      "ping_ms": 395,
+      "kind": "ee",
+      "link": "https://t.me/proxy?server=ykima.davay.click&port=443&secret=ee06dfdbdf271bab18c6b606484c237384796b696d612e64617661792e636c69636b"
+    },
+    {
+      "server": "gold.armyane.top",
+      "port": 443,
+      "ip": "135.126.94.25",
       "country": "Poland",
       "country_code": "PL",
-      "ping_ms": 441,
+      "ping_ms": 435,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=kanezo67.tidelark.cc&port=443&secret=eeae5ab45be1bccbba85eec21085b2fd206b616e657a6f36372e746964656c61726b2e6363"
+      "link": "https://t.me/proxy?server=gold.armyane.top&port=443&secret=ee3535bfd26c61dd9b3df0b5333586b92a676f6c642e61726d79616e652e746f70"
     },
     {
-      "server": "freeconnect.lol",
+      "server": "193.163.203.247",
       "port": 443,
-      "ip": "217.198.170.60",
+      "ip": "193.163.203.247",
       "country": "Russia",
       "country_code": "RU",
-      "ping_ms": 489,
+      "ping_ms": 435,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=freeconnect.lol&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275"
+      "link": "https://t.me/proxy?server=193.163.203.247&port=443&secret=eeedc92b816769e7ca95e42be4ae45eac53139332e31"
     },
     {
-      "server": "5.160.131.77",
-      "port": 443,
-      "ip": "5.160.131.77",
-      "country": "Isle of Man",
-      "country_code": "IM",
-      "ping_ms": 789,
-      "kind": "ee",
-      "link": "https://t.me/proxy?server=5.160.131.77&port=443&secret=eec51d2f370af4249771b2fef43df676ad7777772e636c6f7564666c6172652e636f6d"
-    },
-    {
-      "server": "medium.telehelp.top",
-      "port": 443,
-      "ip": "135.126.95.198",
+      "server": "drift.velvetwindow.cc",
+      "port": 8443,
+      "ip": "135.126.94.28",
       "country": "Poland",
       "country_code": "PL",
-      "ping_ms": 1393,
+      "ping_ms": 977,
       "kind": "ee",
-      "link": "https://t.me/proxy?server=medium.telehelp.top&port=443&secret=eeea7500a9c0f0ea17067f675842aeb1cb6d656469756d2e74656c6568656c702e746f70"
+      "link": "https://t.me/proxy?server=drift.velvetwindow.cc&port=8443&secret=eec1ab0b1065a44903830154f02147de2564726966742e76656c76657477696e646f772e6363"
     }
   ]
 }
